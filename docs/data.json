@@ -1,12 +1,12 @@
 {
-  "generated": "28. November 2026, 10:18 UTC",
+  "generated": "29. November 2026, 10:16 UTC",
   "ai_provider": "Claude Haiku 4.5",
   "categories": {
     "energie": {
       "label": "Energie & Energiewende",
       "icon": "⚡",
       "color": "#1a5c38",
-      "summary": "Die Steiermark baut ihre erneuerbaren Energiekapazitäten aus, wie der Start eines großflächigen Solarparks und die Erschließung von Windkraftpotenzialen zeigen, während gleichzeitig Gaspreise steigen und die Stromversorgungsinfrastruktur durch wiederholte Ausfälle unter Druck gerät. Die Energiewende erfordert somit parallel zum Ausbau grüner Energiequellen auch eine Modernisierung der Netzstabilität und eine gesellschaftliche Debatte über Landschaftsschutz versus Energieversorgungssicherheit.",
+      "summary": "Die Steiermark baut ihre erneuerbaren Energiekapazitäten mit großflächigen Photovoltaik- und Windkraftprojekten aus, während gleichzeitig die Gaspreise steigen und Versorgungssicherheit durch wiederkehrende Stromausfälle in einzelnen Regionen gefährdet wird. Die Energiewende erfordert eine Balance zwischen dem notwendigen Ausbau regenerativer Energiequellen und dem Schutz von Landschaft und Natur, wobei auch die Infrastrukturzuverlässigkeit verbessert werden muss.",
       "items": [
         {
           "title": "Elisabeth Obermann holt den Sieg beim „Elevator Pitch\" - wko.at",
@@ -62,7 +62,7 @@
       "label": "Wohnbau & Wohnförderung",
       "icon": "🏠",
       "color": "#c8102e",
-      "summary": "Das Land Steiermark investiert verstärkt in den sozialen Wohnbau und die Wohnförderung mit mehreren Millionen Euro in verschiedenen Bezirken wie Leoben und Leibnitz, um leistbares Wohnen und Sanierungen zu unterstützen. Gleichzeitig werden Diskussionen über neue Wohnbauprojekte auf Schulgeländen geführt und bestehende Gemeindebau-Bestände teilweise verkauft, wobei die Mietverträge für Bewohner erhalten bleiben.",
+      "summary": "Das Land Steiermark investiert verstärkt in den sozialen Wohnbau und die Wohnförderung mit mehreren Millionen Euro in verschiedenen Bezirken wie Leoben und Leibnitz, um leistbares Wohnen und Sanierungen zu unterstützen. Gleichzeitig werden Diskussionen über neue Wohnbauflächen geführt und bestehende Gemeindebauten wie in Kindberg unter Beibehaltung der Mietverträge weitergegeben.",
       "items": [
         {
           "title": "Diskussion um Wohnbau auf Schulgelände - steiermark.ORF.at",
@@ -106,13 +106,13 @@
       "label": "Technik & Normung",
       "icon": "🔧",
       "color": "#003399",
-      "summary": "Ich bin bereit, die Nachrichtentitel zusammenzufassen, aber ich sehe in deiner Anfrage nur einen Nachrichtentitel. Bitte stelle mir alle Nachrichtentitel zur Verfügung, die ich zusammenfassen soll, damit ich dir eine aussagekräftige Zusammenfassung in zwei prägnanten deutschen Sätzen geben kann.",
+      "summary": "Ich kann die Zusammenfassung leider nicht erstellen, da nur ein einzelner Nachrichtentitel vorhanden ist. Um zwei prägnante Sätze zu formulieren, benötige ich mehrere Nachrichtentitel zum Zusammenfassen. Bitte stellen Sie mir zusätzliche Nachrichtentitel zur Verfügung.",
       "items": [
         {
-          "title": "Diese Hartberger Firma hat den Überblick über alle Förderungen - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOY1FBSTNmN0IwTlJmOExtOXA5ZU9IaW9SYTZTaWdUQzl1bk10UG52WXJRUEtRbGFOeERkakNUZEp5VU02LTJKVGFqZEJFRng2Y25yT1EtWnpMc0xFMElKNnhPQ3IzNUlHQ0RRTEFxNHRodE9QR1JPcE9NWER2NkU5NUY5Tjl3WmRFRVNUcmlMY2JGSHRlZlB5OERjdm5GM2FoMWZfNTRveEtzRnBHVERweg?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "24. Nov 2026"
+          "title": "Kesseltausch Österreich: Förderhöhe 2026 und 2027 je Heizung - Wirtschaftsjournal",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MU25QeWd4TlAyNTJmUjhjcU53MFdnS0lCcUNackdRZ0FVNzBLSG5feVk3bTdHOHNZdDhtTDhDazR4OU9rNlNsZktIQW9sTTlZc0xJbC1WMjl2Ty1pRHc0TU1MNC1UbHc?oc=5",
+          "source": "Wirtschaftsjournal",
+          "date": "28. Nov 2026"
         }
       ]
     },
@@ -120,31 +120,19 @@
       "label": "Klimaschutz & Nachhaltigkeit",
       "icon": "🌿",
       "color": "#1a6b3c",
-      "summary": "Die Steiermark setzt auf umfassende Maßnahmen zur Sicherung der Energieversorgung von sozial benachteiligten Haushalten und zur Förderung der Biodiversität durch das Pflanzen heimischer Hecken. Gleichzeitig werden Initiativen zur Verbesserung des öffentlichen Raums und zur Stärkung der Katastrophenvorsorge vorangetrieben, um die Lebensqualität und Klimaresilience in der Region zu erhöhen.",
+      "summary": "Die Initiative \"SÖBA\" in der Region Leibnitz zeigt, dass Klimaschutz eine gesamtgesellschaftliche Aufgabe ist, die durch regionales Engagement konkrete Erfolge erzielen kann. Durch die Pflanzung heimischer Hecken in Kirchberg an der Raab wird gleichzeitig die Biodiversität gestärkt und ein wichtiger Beitrag zur CO2-Bindung sowie zum Schutz lokaler Ökosysteme geleistet.",
       "items": [
         {
-          "title": "Energie Steiermark und Caritas: Keine Stromabschaltungen im Winter, so hilft der Fonds - MeinBezirk.at",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUWVsMmU2cXROU3NYR0Z4SWZUdXprS0dFTHlMRDFpQ25TSm9TaEc4MkFqcmZjX1lPS2RwSUpVc2NMaXIxa1FFV2c4SThHdnZNUEJ6YUJPbFFkUW4zdnVEMlhxZWVaY1E0MDBITlQ3c0pyaG10MDBXSkxiZmpmU0FfbERZdXRIb1h1TnpDMkJRelROZWNwdl9HWmZqQm1Jbm85a0x6aVJaZHlhejJlVVE?oc=5",
+          "title": "Klimaschutz geht alle an: Wie die Initiative \"SÖBA\" die Region Leibnitz nachhaltig stärkt - MeinBezirk.at",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQN3Q0Q0hMVXdhdVd5azItQUx5WFVCT0FwVkE2ckxZUTQwREJDWnNvMmY1aDJmZjBxeEl2ZnFMdHZGb09aVk84d3pRUW82RC1kSDhncjVpYlU4SFV5anBhV0ZEMDhBcWZUbnZOYkl1bXN3N1hwRjEzc19tNVpGUEFzZjEyaVRwaGJTbnQwNVFrZ3lNUTVENGVTb3JhbW5vU0x0bFFGODBWUFhaNndIV2ZBOC1WMWhUaUFa?oc=5",
           "source": "MeinBezirk.at",
-          "date": "22. Nov 2026"
-        },
-        {
-          "title": "Sich wohlfühlen im öffentlichen Raum - Stadt Graz",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNXhnTDlZUU1TUzZIb2l0UWxJUFBLM2xHWl9NdVQweUtEa09IckdrNkpITFJ5RnpuaFI0Qnhtbms1dUFXV2owdHBQU2JnWURDblhET3N1eDg1M2JSRHNpdnZlN0NMd1pWS1dnbnNlMTNVX2tVQVNUQTFjXzFVVWJ5bE1YTlpDcnZrU2ZHdmJ5bl9VWmQ3eVVZ?oc=5",
-          "source": "Stadt Graz",
-          "date": "24. Nov 2026"
+          "date": "25. Nov 2026"
         },
         {
           "title": "Biodiversität gefördert: Heimische Hecken in Kirchberg an der Raab gepflanzt - MeinBezirk.at",
           "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd2VEX0dpSW5ZLVMyUkdrUFlZOTduUmRKdWhYMC0wN1dnQmdJVWM5TmpyYmJOeXNVQnp2amRnN3pZSzIza3BzdFJ4bERld21hZ1hTdEF5WDlLbUhZWVgzTURTUXM0X1ljTnVic1hGcW5KX2hKUUR3S25EM1NNbFZxalljX0pkUzZrTGVRbnlwN0hCNmhXNkxRamNPcHR0bERQLWEycGlqN2FzUDRYSlE4c1NrZUY?oc=5",
           "source": "MeinBezirk.at",
           "date": "27. Nov 2026"
-        },
-        {
-          "title": "Arbeitsgruppe in Graz empfiehlt inklusive Katastrophenschutzübungen - nachrichten.jetzt",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYXdPU09FanRjWkV6QlZvX05MSURCUVVCb3RiTjIyU0twbnRZTzRINEl1UjNiRUNIeGNEMEZXVXA2dVpoY0hEdF9RTmtwRXY5UTN6U0VIbzA0Sy1sUVlFd0c0Q2t2eWF1b21WRUlablJ3d0ktMHVsZnh2V1BMWlY5bHRSXzhLMHFrY2xyaVBmcjdvODE1Z1lxM3habUE2anJTYUVRWk93?oc=5",
-          "source": "nachrichten.jetzt",
-          "date": "24. Nov 2026"
         }
       ]
     },
@@ -152,19 +140,31 @@
       "label": "Förderungen",
       "icon": "💶",
       "color": "#7b4f12",
-      "summary": "Die Bundesregierung startet 2027 neue Förderungen für den Kesseltausch, um den Umstieg auf moderne Heizsysteme zu unterstützen. Der Rechnungshof kritisiert allerdings die bestehenden Heizungsförderungen als unübersichtlich, sozial untargeted und zu kostenintensiv.",
+      "summary": "Die österreichische Bundesförderung für Kesseltausch bietet 2026 und 2027 weiterhin finanzielle Unterstützung für Heizungswechsel, wobei der Rechnungshof jedoch erhebliche Mängel in der Transparenz, sozialen Treffsicherheit und Kosteneffizienz der Heizungsförderungen kritisiert. Das Land Steiermark investiert parallel 1,3 Millionen Euro in Wohnbauprojekte im Bezirk Leoben und orientiert sich dabei an bundesweiten Förderstandards wie der Bundesförderung für effiziente Gebäude.",
       "items": [
         {
-          "title": "Kesseltausch 2027: Neue Förderungen ab Jänner - austria.com",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1pRY3Vpd2t0b3NKMDVLOWdnRzJiQVdWQ3FZdFVJNXFQeXJ1RUtKTDRySzM1aHFxSnNJaTRxRUNzQnVsQk5YMTVpZ3hSbGhRUjVoRWRtTV9Hd2pBNXJZOFFEZ2puU1VMdVhRck4tVHdtcUJfZk9QdXFnS3ZjQ0ZtdGY1WlI4ZUxXWGwycGtSby0?oc=5",
-          "source": "austria.com",
-          "date": "23. Nov 2026"
+          "title": "Kesseltausch Österreich: Förderhöhe 2026 und 2027 je Heizung - Wirtschaftsjournal",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MU25QeWd4TlAyNTJmUjhjcU53MFdnS0lCcUNackdRZ0FVNzBLSG5feVk3bTdHOHNZdDhtTDhDazR4OU9rNlNsZktIQW9sTTlZc0xJbC1WMjl2Ty1pRHc0TU1MNC1UbHc?oc=5",
+          "source": "Wirtschaftsjournal",
+          "date": "28. Nov 2026"
         },
         {
           "title": "Unübersichtlich, sozial nicht treffsicher, ausgabenintensiv: Rechnungshof bemängelt Heizungsförderungen - HLK",
           "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9tbGEyaFpUbHQwZXpMdk14anVvT2ZfRnFlbldDTnpEWlQ0WjhvMXB5dHl3NEVCMXJxVzdwUnZMWS0zN2dXVXFvYUcxVXEzVVVqU0R4ZkJfZDZBZ1ZvaXN4OW94OElHUXQzYmR5QUd3OUlkbnRrQXpIOE5jTQ?oc=5",
           "source": "HLK",
           "date": "23. Nov 2026"
+        },
+        {
+          "title": "Land macht 1,3 Millionen Euro für Wohnbau im Bezirk Leoben locker - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNWtXcUp4NXRxZWpWd3pqWlJVV2xtWmR4aTU2MkVvS1R3ZDNLQWI5b0ZwRXVvUEpnYUxDWDBwdHk2b1llSUtYbDY5VEFST1dNejZTcGYzUFdrWE15enBodVBJamNfeFlhMDlIQkk5Qy1pX2Ntd1YtdmNtWEhCVGttV2hDcFVIS04yRHVIczFkeXFzOV95QXhpOWR5dGw0dThHcWNlem4xalNuYUJoOEoxYkRn?oc=5",
+          "source": "Kleine Zeitung",
+          "date": "23. Nov 2026"
+        },
+        {
+          "title": "Bundesförderung für effiziente Gebäude (BEG) - Öko-Zentrum NRW",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbU5LWGR6TVc2MHRXcVc2NjJNdHBjX2xEdjlLVjlXWjFzZmdQaGNrZE5rWlE1dWVBelJYMm9iRWQwc1pLVVVrN0N3UklYOXA2VzJvSTRXT1d6UVNKMkIzWkxCX0c0YkZWR3pnYjEyWjVmYXFVdDhtT08xWjluZ0kxVzhTRjRyRTk1bFlmN0xVakhDQ0hwUkx3?oc=5",
+          "source": "Öko-Zentrum NRW",
+          "date": "26. Nov 2026"
         }
       ]
     }
