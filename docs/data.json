@@ -1,19 +1,13 @@
 {
-  "generated": "29. November 2026, 10:16 UTC",
+  "generated": "30. November 2026, 11:29 UTC",
   "ai_provider": "Claude Haiku 4.5",
   "categories": {
     "energie": {
       "label": "Energie & Energiewende",
       "icon": "⚡",
       "color": "#1a5c38",
-      "summary": "Die Steiermark baut ihre erneuerbaren Energiekapazitäten mit großflächigen Photovoltaik- und Windkraftprojekten aus, während gleichzeitig die Gaspreise steigen und Versorgungssicherheit durch wiederkehrende Stromausfälle in einzelnen Regionen gefährdet wird. Die Energiewende erfordert eine Balance zwischen dem notwendigen Ausbau regenerativer Energiequellen und dem Schutz von Landschaft und Natur, wobei auch die Infrastrukturzuverlässigkeit verbessert werden muss.",
+      "summary": "Die Steiermark steht vor widersprüchlichen Herausforderungen bei der Energiewende: Während neue Großprojekte wie der 30.000 m² Solarpark in Spital am Semmering die Stromerzeugung aus erneuerbaren Quellen vorantreiben, entstehen gleichzeitig Konflikte zwischen dem Ausbau von Wind- und Wasserkraft sowie dem Schutz von Landschaft und Natur. Parallel dazu verschärfen sich die Versorgungsprobleme durch steigende Gaspreise und häufige Stromausfälle in einzelnen Gemeinden, was die Notwendigkeit einer stabilen und effizienten Energieinfrastruktur unterstreicht.",
       "items": [
-        {
-          "title": "Elisabeth Obermann holt den Sieg beim „Elevator Pitch\" - wko.at",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeUNzZGFabml6RzV1TFB0TVQ4NWUxZ2lTUDJHZlVNTFNLNUw5SGZXWC1yaVp1NG5DY2E3RjZMWWEyYk92QVl2TjF1YnJVUWlBRi12MTF0Qk5HcEJ5TmoySHpodm9QXzhBS0VOYlNHR0tCcHNBV1dwVVQ3QjRfWElNdmhWSGZYSTJxZUlMLVY0R1NpX1VZ?oc=5",
-          "source": "wko.at",
-          "date": "27. Nov 2026"
-        },
         {
           "title": "Energie Steiermark und Graz: Gaspreise steigen mit Jahreswechsel - Kleine Zeitung",
           "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZ0xhQVdyLTI2MzhpV2ZDRUFjLUZRdzZETzZUb2M3UDB2QzRzcTI2cHF0U29ycE1uMFZkaUlySmc4WE00RHJMTmRFUTEzaFpKMEdlRENRLTVrclhzQlVOb3hqaGx2QUdvR1ZMUzJVNndJdG5Jd195X21NQUdZQ0dQU2paNTJ0bWg4U185MnJVS1o1TjBNRk9DT0V2RDk4R1FtOUNOTGRhdU8wNEt1TDV3?oc=5",
@@ -21,22 +15,10 @@
           "date": "26. Nov 2026"
         },
         {
-          "title": "„Langsam wird‘s ärgerlich“: Lieboch war schon wieder ohne Strom - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOR29IbmQ3c213YWR4ajJsdEZ0YzB5Umh5MEhDamVvQ1JfM2NxRkpZY3NNcVlkbi1mZl9jcHZUeWl5LUJhcVRQTE9BQmpkelo1YTBqd2lhZDgxdTEzSUp0bnV2NUpyVHBtUFJHTHQ3UGhNYnpYai1oYlYxZVZid2hMM2poeDNhV2JadmxJdDRsY09BOEEwa3NiTVZvYVcyRVJXZDlsWUJnTVJJQQ?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "25. Nov 2026"
-        },
-        {
-          "title": "Lieboch war zum dritten Mal seit Sonntag ohne Strom - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTjdPbkEwdGcxTzdCZ3RLd1hXYnVrY3h6ZEpqOUtvNk1pU2NLNlk1akpvMHV1NkFodmNjWG42Q3NDSTFuR0d4b184WHdQS0lJVVNFcXZtMk9IUWlGdzJXVkl6V0xDdEx3cC16eUhpNV9pNU1LQzcwT3hXWXR4bk8ybHJhdmhwdTZVZnNMZUxNMFBXX0ZzeXlDS1g3SkJQZw?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "27. Nov 2026"
-        },
-        {
-          "title": "Jetzt gibt es auch Stromprobleme in der Steiermark: Karte zeigt, wo - 5 Minuten",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPR1hHd2l4ZG83X2t2ZGRmQzN2MGJPVnZvMkhZVjNCMUxwMFQ3S0J5bGZMd0g3WUd1VzlIbTNHQmg3SWJoSllreHl2RUUtZFB0aVRDX0N6dVJJRnJlNTBGTUwtNDZ1Z3JGNW5wNmZZMkdVMDBPNlMxWWo3elN1YjBHaTk3NUI2M2FoU2NLSzR0bEZwVWg1aDVtc0hraG5YLTZiTmxBNU9CRC1uX1ZDLUZtSg?oc=5",
-          "source": "5 Minuten",
-          "date": "26. Nov 2026"
+          "title": "Stromausfälle häufen sich: Lieboch in Graz-Umgebung saß oft im Dunkeln - Der Grazer",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVVJOUGh5azF4YXU4MFFHSXc2VmcybGJsVGF5RklIOXNqbm9TYW1oZlVfVUo3aWNYc3RORTlUejgyS0xINDdycUtZbmxJTFBEVjBjRWdvSXdyVUFIUGRLN25IS1J1UlJlc3hzMFpmQV9IZEk0QXlOUEFxZnZWRHlOYlpQbXpPMm1YYjA5dHB3?oc=5",
+          "source": "Der Grazer",
+          "date": "29. Nov 2026"
         },
         {
           "title": "Start des 30.000 m² PV-Park in Spital am Semmering - Elektrobranche",
@@ -45,16 +27,28 @@
           "date": "24. Nov 2026"
         },
         {
+          "title": "Lieboch war zum dritten Mal seit Sonntag ohne Strom - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTjdPbkEwdGcxTzdCZ3RLd1hXYnVrY3h6ZEpqOUtvNk1pU2NLNlk1akpvMHV1NkFodmNjWG42Q3NDSTFuR0d4b184WHdQS0lJVVNFcXZtMk9IUWlGdzJXVkl6V0xDdEx3cC16eUhpNV9pNU1LQzcwT3hXWXR4bk8ybHJhdmhwdTZVZnNMZUxNMFBXX0ZzeXlDS1g3SkJQZw?oc=5",
+          "source": "Kleine Zeitung",
+          "date": "27. Nov 2026"
+        },
+        {
           "title": "Windkraft vs. Landschaftsbild und Natur: Freie Sicht auf unsere Berge auch in Zukunft - MeinBezirk.at",
           "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPa0RPd05XbWZrRnlNNHA5UHp6SU5UeDV4Y085b2NqTmppLUpwdV8tLW5kaXhjNFZxenpPZENxZkRkbmR6bVZjNGhRZWxrWHd0aXpCaHFiYkJJQUEyZHFQUm5qbU5PRTRNaGY4MmdRUjdxVUtuOGRoVl9NRG15Y2RTVVNBbmt4OEg0TlRMRnNERGY1Q3U2QXVQMFFnck5veF9qYU0wNDE3SWF5Tmt4bnd3?oc=5",
           "source": "MeinBezirk.at",
           "date": "26. Nov 2026"
         },
         {
-          "title": "Neue interaktive Karte zeigt Windkraftpotenzial in Österreich - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUnRTczNXeV9JM0NYclMyN21wMjYyeloycjJxS21QTGZ5cXVvbTY0TU1NM1ZuUFEyOEdzUjlNU2F3b1FKY1NIMFhYdi1kMEJxLWlmWDRudW9ESDJ2dUZvUlpyR3hDbUFlSlFsZFd5LTlmU1BMRWs0bnRuS3RvVHJiRnB4Y3V4OXlweGZKUGdvc3ZKQzVITlZEU210VXBGUGV6VzBBSjg0OVVxLU81?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "25. Nov 2026"
+          "title": "Energieversorgung: Aufstand gegen Kleinstwasserkraftwerke im Ennstal - FALTER",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOODN4LVVoTU04R3dVOUkzNUhRSDcxQzl1eG1oUjlEal9DQ0RGU2ZqSlNTYXNpRmxYUnpSb3hWenBibFhaWmt2V05wYWxrVEhJWVFleEFBcFJySkU3VWl1djVMNlhDT04wMkJESmZZZ3g4dFdVLVdvLS1MY2dOb0hfVzZNSmJyd2poU1hLMDhHdnlSdw?oc=5",
+          "source": "FALTER",
+          "date": "24. Nov 2026"
+        },
+        {
+          "title": "Gemeinde unter Schock - Tod durch Notstromgerät: Paar stirbt in Haus - Kronen Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1aLXRXSFNNRWZEU19qTDU4Y1cyaGluY00zYnNTRTFScVpadU03ZjdJbHhSd3BVTVp1MEVHaUo5bXpKdTZyQUZF?oc=5",
+          "source": "Kronen Zeitung",
+          "date": "29. Nov 2026"
         }
       ]
     },
@@ -62,7 +56,7 @@
       "label": "Wohnbau & Wohnförderung",
       "icon": "🏠",
       "color": "#c8102e",
-      "summary": "Das Land Steiermark investiert verstärkt in den sozialen Wohnbau und die Wohnförderung mit mehreren Millionen Euro in verschiedenen Bezirken wie Leoben und Leibnitz, um leistbares Wohnen und Sanierungen zu unterstützen. Gleichzeitig werden Diskussionen über neue Wohnbauflächen geführt und bestehende Gemeindebauten wie in Kindberg unter Beibehaltung der Mietverträge weitergegeben.",
+      "summary": "In der Steiermark werden verstärkt Flächen wie Schulgelände für Wohnbauprojekte diskutiert, während gleichzeitig erhebliche Förderungsmittel in den Ausbau von leistbarem Wohnen und Sanierungen fließen. Dabei spielen sowohl der Verkauf von Gemeindebau-Objekten mit Mieterschutz als auch umfassende Informationen zu verfügbaren Förderungen eine wichtige Rolle für die Entwicklung des sozialen Wohnbaus.",
       "items": [
         {
           "title": "Diskussion um Wohnbau auf Schulgelände - steiermark.ORF.at",
@@ -71,9 +65,15 @@
           "date": "27. Nov 2026"
         },
         {
-          "title": "Land macht 1,3 Millionen Euro für Wohnbau im Bezirk Leoben locker - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNWtXcUp4NXRxZWpWd3pqWlJVV2xtWmR4aTU2MkVvS1R3ZDNLQWI5b0ZwRXVvUEpnYUxDWDBwdHk2b1llSUtYbDY5VEFST1dNejZTcGYzUFdrWE15enBodVBJamNfeFlhMDlIQkk5Qy1pX2Ntd1YtdmNtWEhCVGttV2hDcFVIS04yRHVIczFkeXFzOV95QXhpOWR5dGw0dThHcWNlem4xalNuYUJoOEoxYkRn?oc=5",
-          "source": "Kleine Zeitung",
+          "title": "Förderung für Bezirk Leibnitz: 3,7 Millionen Euro fließen in leistbares Wohnen und Sanierungen - MeinBezirk.at",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSFBIUzZrOUQ4VjJSd1RrdVcwYkR3dDJiVUV3SEVnQ2F4T0NqV2FfZnZ4TUpKTDJEaVU0Y2pwTkRRdFBZNmxpQk40dWxsbjVKVE1iN0ZxRTVUVExuR0M1WTh3OHZvVzR3VTVlRkV4QUNjSGx2M0xWaHZfMFFIZ25KM2VuZUFFQ0I1Q2JMUVBnTEoweUxWRjRrV2dkaU40cC12RXdmblpfUEtSMHdpbkVLR0I0VE9CODg3?oc=5",
+          "source": "MeinBezirk.at",
+          "date": "23. Nov 2026"
+        },
+        {
+          "title": "Top-Themen: Diese News solltest du am 23. November wissen - MeinBezirk.at",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZVBQUHFzOUJZQmJXbDNsQ3ZBRW5mSXZYeGNjSEppeFpYWWdZVlhvMWZSYzlnazBjaXYzZjBfbGxyaHF0bmFaVmFQT3ZlWnUwX3FadkRTMENsNEJxenBIOVZwOGRlOE1STGwxZmY2Tm9KSURhY3N1T3h2YUQ4M2gtQXBKeHVhM2p4SjFOUnNpTGdTTVBKXzRDSkxiTWlMSjNtMmc?oc=5",
+          "source": "MeinBezirk.at",
           "date": "23. Nov 2026"
         },
         {
@@ -83,22 +83,10 @@
           "date": "27. Nov 2026"
         },
         {
-          "title": "Pizza-Date, Fitness und Fußpflege: „Mein Gemeindebau Österreich“ startet in neue Staffel - 5 Minuten",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVGVBMmFyclhIMnluUHE4RmtROUV1UXJGQU1WOHBTTXFnNGtpOW1EbS12VExIdHZ0YnUxMzhpWkRTMDRSeFgwekM4d29xb1V4bmpNak5laEljNXFqUGtzU2dETXZOWGVpYnRKMEVwWDk4cmxWVWUtNzljUGNQdEU0THQxbGc1Z0ZEeF9Ebkp2QklGcHZwTmNxNXpMaFJhYXMzYmFkTXFFY1BYMVNRWlc0d2lLUEp1UFB6a05pX0cxVnF4a0Y2WGRzZy1WVEV5RDA?oc=5",
-          "source": "5 Minuten",
-          "date": "26. Nov 2026"
-        },
-        {
           "title": "Diese Hartberger Firma hat den Überblick über alle Förderungen - Kleine Zeitung",
           "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOY1FBSTNmN0IwTlJmOExtOXA5ZU9IaW9SYTZTaWdUQzl1bk10UG52WXJRUEtRbGFOeERkakNUZEp5VU02LTJKVGFqZEJFRng2Y25yT1EtWnpMc0xFMElKNnhPQ3IzNUlHQ0RRTEFxNHRodE9QR1JPcE9NWER2NkU5NUY5Tjl3WmRFRVNUcmlMY2JGSHRlZlB5OERjdm5GM2FoMWZfNTRveEtzRnBHVERweg?oc=5",
           "source": "Kleine Zeitung",
           "date": "24. Nov 2026"
-        },
-        {
-          "title": "Förderung für Bezirk Leibnitz: 3,7 Millionen Euro fließen in leistbares Wohnen und Sanierungen - MeinBezirk.at",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSFBIUzZrOUQ4VjJSd1RrdVcwYkR3dDJiVUV3SEVnQ2F4T0NqV2FfZnZ4TUpKTDJEaVU0Y2pwTkRRdFBZNmxpQk40dWxsbjVKVE1iN0ZxRTVUVExuR0M1WTh3OHZvVzR3VTVlRkV4QUNjSGx2M0xWaHZfMFFIZ25KM2VuZUFFQ0I1Q2JMUVBnTEoweUxWRjRrV2dkaU40cC12RXdmblpfUEtSMHdpbkVLR0I0VE9CODg3?oc=5",
-          "source": "MeinBezirk.at",
-          "date": "23. Nov 2026"
         }
       ]
     },
@@ -106,13 +94,13 @@
       "label": "Technik & Normung",
       "icon": "🔧",
       "color": "#003399",
-      "summary": "Ich kann die Zusammenfassung leider nicht erstellen, da nur ein einzelner Nachrichtentitel vorhanden ist. Um zwei prägnante Sätze zu formulieren, benötige ich mehrere Nachrichtentitel zum Zusammenfassen. Bitte stellen Sie mir zusätzliche Nachrichtentitel zur Verfügung.",
+      "summary": "Ich bin bereit, die Nachrichtentitel zusammenzufassen, aber ich sehe in deiner Anfrage nur einen Titel. Bitte stelle mir alle Nachrichtentitel zur Verfügung, die ich zusammenfassen soll, damit ich dir eine aussagekräftige Zusammenfassung in zwei prägnanten Sätzen geben kann.",
       "items": [
         {
-          "title": "Kesseltausch Österreich: Förderhöhe 2026 und 2027 je Heizung - Wirtschaftsjournal",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MU25QeWd4TlAyNTJmUjhjcU53MFdnS0lCcUNackdRZ0FVNzBLSG5feVk3bTdHOHNZdDhtTDhDazR4OU9rNlNsZktIQW9sTTlZc0xJbC1WMjl2Ty1pRHc0TU1MNC1UbHc?oc=5",
-          "source": "Wirtschaftsjournal",
-          "date": "28. Nov 2026"
+          "title": "Diese Hartberger Firma hat den Überblick über alle Förderungen - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOY1FBSTNmN0IwTlJmOExtOXA5ZU9IaW9SYTZTaWdUQzl1bk10UG52WXJRUEtRbGFOeERkakNUZEp5VU02LTJKVGFqZEJFRng2Y25yT1EtWnpMc0xFMElKNnhPQ3IzNUlHQ0RRTEFxNHRodE9QR1JPcE9NWER2NkU5NUY5Tjl3WmRFRVNUcmlMY2JGSHRlZlB5OERjdm5GM2FoMWZfNTRveEtzRnBHVERweg?oc=5",
+          "source": "Kleine Zeitung",
+          "date": "24. Nov 2026"
         }
       ]
     },
@@ -120,7 +108,7 @@
       "label": "Klimaschutz & Nachhaltigkeit",
       "icon": "🌿",
       "color": "#1a6b3c",
-      "summary": "Die Initiative \"SÖBA\" in der Region Leibnitz zeigt, dass Klimaschutz eine gesamtgesellschaftliche Aufgabe ist, die durch regionales Engagement konkrete Erfolge erzielen kann. Durch die Pflanzung heimischer Hecken in Kirchberg an der Raab wird gleichzeitig die Biodiversität gestärkt und ein wichtiger Beitrag zur CO2-Bindung sowie zum Schutz lokaler Ökosysteme geleistet.",
+      "summary": "Die Initiative \"SÖBA\" in der Region Leibnitz demonstriert, dass Klimaschutz eine gesamtgesellschaftliche Aufgabe ist, die durch regionales Engagement und Nachhaltigkeit vorangetrieben wird. Parallel dazu trägt die Pflanzung heimischer Hecken in Kirchberg an der Raab zur Förderung der Biodiversität bei und stärkt damit die ökologische Widerstandskraft der steirischen Landschaft.",
       "items": [
         {
           "title": "Klimaschutz geht alle an: Wie die Initiative \"SÖBA\" die Region Leibnitz nachhaltig stärkt - MeinBezirk.at",
@@ -140,8 +128,14 @@
       "label": "Förderungen",
       "icon": "💶",
       "color": "#7b4f12",
-      "summary": "Die österreichische Bundesförderung für Kesseltausch bietet 2026 und 2027 weiterhin finanzielle Unterstützung für Heizungswechsel, wobei der Rechnungshof jedoch erhebliche Mängel in der Transparenz, sozialen Treffsicherheit und Kosteneffizienz der Heizungsförderungen kritisiert. Das Land Steiermark investiert parallel 1,3 Millionen Euro in Wohnbauprojekte im Bezirk Leoben und orientiert sich dabei an bundesweiten Förderstandards wie der Bundesförderung für effiziente Gebäude.",
+      "summary": "Die österreichischen Heizungsförderungen werden 2027 neu gestaltet und erhöht, wobei der Kesseltausch mit verbesserten Fördersätzen unterstützt wird. Der Rechnungshof kritisiert allerdings die mangelnde Transparenz und soziale Treffsicherheit der bestehenden Förderlandschaft, während Bundesförderungen wie die BEG für energieeffiziente Gebäude zusätzliche Unterstützungsmöglichkeiten bieten.",
       "items": [
+        {
+          "title": "Kesseltausch 2027: Neue Förderungen ab Jänner - austria.com",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1pRY3Vpd2t0b3NKMDVLOWdnRzJiQVdWQ3FZdFVJNXFQeXJ1RUtKTDRySzM1aHFxSnNJaTRxRUNzQnVsQk5YMTVpZ3hSbGhRUjVoRWRtTV9Hd2pBNXJZOFFEZ2puU1VMdVhRck4tVHdtcUJfZk9QdXFnS3ZjQ0ZtdGY1WlI4ZUxXWGwycGtSby0?oc=5",
+          "source": "austria.com",
+          "date": "23. Nov 2026"
+        },
         {
           "title": "Kesseltausch Österreich: Förderhöhe 2026 und 2027 je Heizung - Wirtschaftsjournal",
           "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MU25QeWd4TlAyNTJmUjhjcU53MFdnS0lCcUNackdRZ0FVNzBLSG5feVk3bTdHOHNZdDhtTDhDazR4OU9rNlNsZktIQW9sTTlZc0xJbC1WMjl2Ty1pRHc0TU1MNC1UbHc?oc=5",
@@ -152,12 +146,6 @@
           "title": "Unübersichtlich, sozial nicht treffsicher, ausgabenintensiv: Rechnungshof bemängelt Heizungsförderungen - HLK",
           "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9tbGEyaFpUbHQwZXpMdk14anVvT2ZfRnFlbldDTnpEWlQ0WjhvMXB5dHl3NEVCMXJxVzdwUnZMWS0zN2dXVXFvYUcxVXEzVVVqU0R4ZkJfZDZBZ1ZvaXN4OW94OElHUXQzYmR5QUd3OUlkbnRrQXpIOE5jTQ?oc=5",
           "source": "HLK",
-          "date": "23. Nov 2026"
-        },
-        {
-          "title": "Land macht 1,3 Millionen Euro für Wohnbau im Bezirk Leoben locker - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNWtXcUp4NXRxZWpWd3pqWlJVV2xtWmR4aTU2MkVvS1R3ZDNLQWI5b0ZwRXVvUEpnYUxDWDBwdHk2b1llSUtYbDY5VEFST1dNejZTcGYzUFdrWE15enBodVBJamNfeFlhMDlIQkk5Qy1pX2Ntd1YtdmNtWEhCVGttV2hDcFVIS04yRHVIczFkeXFzOV95QXhpOWR5dGw0dThHcWNlem4xalNuYUJoOEoxYkRn?oc=5",
-          "source": "Kleine Zeitung",
           "date": "23. Nov 2026"
         },
         {
