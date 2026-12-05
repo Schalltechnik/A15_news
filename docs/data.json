@@ -1,30 +1,18 @@
 {
-  "generated": "04. December 2026, 03:05 UTC",
+  "generated": "05. December 2026, 10:37 UTC",
   "ai_provider": "Claude Haiku 4.5",
   "categories": {
     "energie": {
       "label": "Energie & Energiewende",
       "icon": "⚡",
       "color": "#1a5c38",
-      "summary": "Die Steiermark treibt ihre Energiewende durch neue Windkraftprojekte und innovative Technologien voran, während Bioenergie zur Kostendämpfung beiträgt und internationale Konzerne wie Andritz Millionenprojekte umsetzen. Gleichzeitig offenbaren wiederholte Stromausfälle wie in Lieboch und tragische Zwischenfälle die Vulnerabilität der Energieversorgung und die Notwendigkeit verbesserter Infrastruktur und Sicherheitsstandards.",
+      "summary": "Die Steiermark treibt ihre Windenergienutzung voran, indem der Windpark Stubalm seine Stromeinspeisung über Köflach optimiert, während das steirische Technologieunternehmen Andritz AG mit einem Millionenprojekt zur Energiewende beiträgt. Ein tragischer Todesfall durch unsachgemäße Notstromnutzung unterstreicht die Notwendigkeit besserer Aufklärung über sichere Energieversorgung und Notfallmaßnahmen in Privathaushalten.",
       "items": [
         {
           "title": "Neu geplant: Strom aus Windpark Stubalm wird via Köflach eingespeist - Kleine Zeitung",
           "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQR0EyUlNTdS1HNldyWDhwMzE2Y1pWUGdTOUVkVnZ4SXRsbnJyOXRCa0tQTGZtSjh4TkRNam1hcTE0Z0NZaGFiUUZHNHNKYXpTRFV2V0VGOEg0b0JKOGNweG1ibzNraXVRM0dBS2V0WF8zZ0tQWkppM0tmSDNxMnBuRmRfNDlQRmRxVXd4Y1FqYnhyalpZRFVnZ2ppbGVXV19oNmVvZ01MR0pMYVFMeEJwTERvNEItcmc?oc=5",
           "source": "Kleine Zeitung",
           "date": "3. Dec 2026"
-        },
-        {
-          "title": "Lieboch war zum dritten Mal seit Sonntag ohne Strom - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTjdPbkEwdGcxTzdCZ3RLd1hXYnVrY3h6ZEpqOUtvNk1pU2NLNlk1akpvMHV1NkFodmNjWG42Q3NDSTFuR0d4b184WHdQS0lJVVNFcXZtMk9IUWlGdzJXVkl6V0xDdEx3cC16eUhpNV9pNU1LQzcwT3hXWXR4bk8ybHJhdmhwdTZVZnNMZUxNMFBXX0ZzeXlDS1g3SkJQZw?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "27. Nov 2026"
-        },
-        {
-          "title": "Bioenergie dämpft Kosten der Energiewende | Biomassetag Linz - Pressefeuer",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZkROckFqQmxSekh4bkd4TVhsZzVQajNhckJja1Y5Uk9oT1JibF9ZeTB6TU8tNDVISlVmQWpnTGlRUjNUZ3lzSWZEaWxiVzRmbFZlR3N4LV9yMUZhc1FJUDZBN3p5MnJfaUx0VzVBMUpENmhUdk5HSW0xZS0xVXV6TXUzd3Z3QzhEOGlvQUVReGI4NG9LQ0dpbw?oc=5",
-          "source": "Pressefeuer",
-          "date": "1. Dec 2026"
         },
         {
           "title": "„Königsklasse“: Steirische Andritz AG realisiert Millionenprojekt - Kleine Zeitung",
@@ -44,7 +32,7 @@
       "label": "Wohnbau & Wohnförderung",
       "icon": "🏠",
       "color": "#c8102e",
-      "summary": "Der steirische Gemeindebau wird verstärkt in den Medien thematisiert, wobei die TV-Serie \"Mein Gemeindebau\" mehrfach ausgestrahlt wird und gleichzeitig ein Verkauf eines Kindberger Gemeindebaus zeigt, dass bestehende Mietverträge auch bei Eigentümerwechsel Bestand haben. Diese Entwicklungen verdeutlichen die anhaltende Bedeutung des sozialen Wohnbaus in der Steiermark und die Notwendigkeit, Mieterrechte auch bei Veränderungen in der Eigentümerstruktur zu sichern.",
+      "summary": "In der Steiermark und Österreich wird die Thematik des leistbaren Wohnens verstärkt in den Fokus gerückt, wie eine aktuelle Fachkonferenz in Graz zeigt, während gleichzeitig die Realität für Mieter durch deutlich gestiegene Mieten und Betriebskosten angespannt wird. Die Dokumentation \"Mein Gemeindebau\" beleuchtet dabei das österreichische Modell des sozialen Wohnbaus als mögliche Lösungsansätze für diese wachsenden Herausforderungen.",
       "items": [
         {
           "title": "Mein Gemeindebau - Österreich im TV Programm: 11.12. - 01:20 - ATV - HÖRZU",
@@ -53,16 +41,28 @@
           "date": "3. Dec 2026"
         },
         {
+          "title": "Mein Gemeindebau - Österreich (Doku) - tvheute.at",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNVpkZFZVYVprQzVmMlRPSXpTUXFfcUhIMlJmNHg3VGlwVk5ubkV1N2dWYU5WMmEtNG5pX0dxek0wY3V2bEhhbUVPWkZsSnkzT0NGNEtXY1E4NDZCcktjbDFPX2dlZ1M2NU9rU2hZcWpZRnVIMS1ONlBoNTBPbEs2OUlfZTYzRmdrRVhjOA?oc=5",
+          "source": "tvheute.at",
+          "date": "4. Dec 2026"
+        },
+        {
           "title": "Mein Gemeindebau - Österreich im TV Programm: 05.12. - 03:10 - ATV - HÖRZU",
           "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOT3hXQWg5MTZTZTBBT3ZRcmhhem5tLVVTazA3dHlkUExteHFMNks0THhFdW92dUh5T2x3U3JtV2UybWduRmxYYWpZMmlBZWF5aUpHZTBYel9ENTNhQ3Q3LV85TnYzQ3pTQTM2ZHk1SmxKZHVtX2U4ZHJibkVCUDVnY1dJaw?oc=5",
           "source": "HÖRZU",
           "date": "3. Dec 2026"
         },
         {
-          "title": "Kindberger Gemeindebau verkauft: „Mietverträge werden 1:1 übernommen“ - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcENzTzJOcnRtUjNTVS10WGN0YlJQYmpiY1BDVFRITjRyRjlCY3h2anpRUjhGUlFxRkJWeUtFbUtmZ3p4VTVTcUZBR21NXzVYTTduNkxSYVJrU2M0dU1uSWxxS3A3SUJGNUlvSmdKTEd3M2FZblFtcmNwT1RhRGMwekNNdUhSSlprX3cyV1c3U2RzSDBWc2hhQ3FJTDB1bkRkQzJHMzNGNEc4Sk5WMUpmSVBsTFY?oc=5",
+          "title": "Fachkonferenz in Graz berät über leistbares Wohnen - nachrichten.jetzt",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeGJvU3dyWjhpY0pna1VuRE1MdHQwaGdWeDIzN3lidmRYNHMtMjFSb0RNazFYT0ExZFJ3bzZmSnhvNURkMjVvRmpST2hpVmQzc2VRamkwd2ltZlphMTkxRkRPMEhKNGd4M2VwX1ZXNVV6NjdlajNSSFNVWVdyR0ZleTVmbUtvTVpMeDFMeWR2TWM?oc=5",
+          "source": "nachrichten.jetzt",
+          "date": "3. Dec 2026"
+        },
+        {
+          "title": "Wohnkosten: Mieten und Betriebskosten sind kräftig gestiegen - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWHFfRlcyUTFPSGpodG1NbThlYnVOaTdmQzROZS0yNXBrUUFHcjVfV3BYeTFYVmlOb3lyX2xrb3lFdnVDMTFiRFZ6SWlYcTZJaDc2UF9vMUhMbnl5WEZGOTlsbFZDcHVTRXdEMkhrNDYtdHJjZFNXLVcyUllKenJnZ1BJbTk5S1BsbWhfNzRuRjdFMlJBZmlDQlFOUk12LUE4ZVRSX0VqdzRLZw?oc=5",
           "source": "Kleine Zeitung",
-          "date": "27. Nov 2026"
+          "date": "4. Dec 2026"
         }
       ]
     },
@@ -70,13 +70,13 @@
       "label": "Technik & Normung",
       "icon": "🔧",
       "color": "#003399",
-      "summary": "Die EAVG-Novelle 2026 bringt Änderungen bei den Energieausweisen, während gleichzeitig der Wärmepumpenmarkt in Österreich 2026 um 17 Prozent einbricht, obwohl Unternehmen wie Heizma integrierte Lösungen aus Wärmepumpen und Photovoltaik anbieten. Die Bundesförderung für Kesseltausch bleibt 2026 und 2027 bestehen und soll den Umstieg auf moderne Heizsysteme unterstützen.",
+      "summary": "Die steirische Bautechnikausbildung an der Ortweinschule zeigt hohe Standards, während der österreichische Markt für Wärmepumpensysteme durch neue Fördermodelle beim Kesseltausch gestützt wird, aber gleichzeitig mit erheblichen Umsatzrückgängen kämpft. Integrierte Lösungen aus erneuerbaren Energieträgern wie Wärmepumpen und Photovoltaik gewinnen an Bedeutung, um die Anforderungen moderner Gebäudetechnik und der OIB-Richtlinien zu erfüllen.",
       "items": [
         {
-          "title": "Energieausweis neu: Was sich mit der EAVG-Novelle 2026 geändert hat - Die unabhängige Immobilien Redaktion",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSUZXS3hucm5BbVdoTkNvSzRqN2FTRW1scW94cTNHNHRxVTdSY1AzUmRoZDJ6V0FIaGFxRDJQUEZMTi1sWFRpMnBQRWFWLUxYVmxTY25UMHYxZ0hwcDh6Yk1pRk1KSFhob1IycTZhTVU3VmZnQk9kbzBDdGVxd3k1MnZZaFM5V3VaVzFkSE96aExHMU12VFA2bHhER2Z6THBMX0ptOXFPeWlMUms?oc=5",
-          "source": "Die unabhängige Immobilien Redaktion",
-          "date": "3. Dec 2026"
+          "title": "Bildergalerie: Ortweinschule Bautechnik feierte eine Maturaball der Extraklasse - MeinBezirk.at",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOR2dFb1hlckx1WVJVR1hhNm1LWm9rdjl6UEtORElxLTJad3R1N3M4RUpuUldpc094SVRXRHhEOWZZTVl4cS1KNmNOVS1WVm5ZS21yZl9qZ1hRc0dpVEdaQ2VBTXhZdGwtb09UYnNkb3hoV2h6bmV2ODRfV2E4U2FMWGVOb09iZEtmUU5aUnN4enMzR1ExVDBTbUFXcXpUME9BWkRlaG45NF9rZjhUMlVnVl8tQkJDWlltQTJudjduczNaVmxwSTZGeA?oc=5",
+          "source": "MeinBezirk.at",
+          "date": "5. Dec 2026"
         },
         {
           "title": "Heizma startet in Tirol: Wärmepumpen und Photovoltaik aus einer Hand - Wirtschaftszeit",
@@ -102,7 +102,7 @@
       "label": "Klimaschutz & Nachhaltigkeit",
       "icon": "🌿",
       "color": "#1a6b3c",
-      "summary": "Österreich hat trotz Kontroversen ein neues Klimagesetz verabschiedet, wobei die ÖVP bei ihrem 2040er-Klimaziel bleibt, während parallel lokale Biodiversitätsprojekte wie Heckenplanzungen umgesetzt werden. Gleichzeitig entstehen Diskussionen über EU-Regulierungen für Verbrennermotoren, die den Übergang zu klimafreundlicheren Antrieben forcieren sollen.",
+      "summary": "Die österreichische Regierung hat trotz Kontroversen ein neues Klimagesetz verabschiedet, wobei die ÖVP bei ihrem 2040er-Klimaziel verbleibt, während die EU gleichzeitig strengere Emissionsstandards für Verbrennungsmotoren in Fahrzeugen durchsetzt. Diese Maßnahmen zeigen den Spannungskonflikt zwischen nationalen Klimazielen und europäischen Regulierungen im Kampf gegen die Erderwärmung.",
       "items": [
         {
           "title": "Trotz massiver Kritik: Ministerrat beschließt Klimagesetz - Kleine Zeitung",
@@ -117,12 +117,6 @@
           "date": "3. Dec 2026"
         },
         {
-          "title": "Biodiversität gefördert: Heimische Hecken in Kirchberg an der Raab gepflanzt - MeinBezirk.at",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd2VEX0dpSW5ZLVMyUkdrUFlZOTduUmRKdWhYMC0wN1dnQmdJVWM5TmpyYmJOeXNVQnp2amRnN3pZSzIza3BzdFJ4bERld21hZ1hTdEF5WDlLbUhZWVgzTURTUXM0X1ljTnVic1hGcW5KX2hKUUR3S25EM1NNbFZxalljX0pkUzZrTGVRbnlwN0hCNmhXNkxRamNPcHR0bERQLWEycGlqN2FzUDRYSlE4c1NrZUY?oc=5",
-          "source": "MeinBezirk.at",
-          "date": "27. Nov 2026"
-        },
-        {
           "title": "Für Verbrenner-Modelle - Wie die EU unseren Autos eine Startsperre verpasst - Kronen Zeitung",
           "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9XTmlMUXV5OVZqYVJiYmdsNFlkd0czblFjZGdVT3Y4ZEpJTWNrNjhUWG8tQ3laNXlQVElORFRwd21Ldw?oc=5",
           "source": "Kronen Zeitung",
@@ -134,8 +128,14 @@
       "label": "Förderungen",
       "icon": "💶",
       "color": "#7b4f12",
-      "summary": "Der Bund hat die Sanierungsförderung um 10.000 Euro gekürzt, was Hausbesitzer und Renovierer in der Steiermark erheblich trifft. Diese Reduktion der Bundesförderung erschwert energetische Sanierungen und macht Renovierungsprojekte für viele Eigentümer weniger wirtschaftlich.",
+      "summary": "Der Bund reduziert die Sanierungsförderung um 10.000 Euro, während die Förderung für Kesselwechsel in Österreich für die Jahre 2026 und 2027 neu festgelegt wurde. Diese Änderungen beeinflussen die Wirtschaftlichkeit von Heizungssanierungen und Energieeffizienzmaßnahmen im Wohnbau erheblich.",
       "items": [
+        {
+          "title": "Kesseltausch Österreich: Förderhöhe 2026 und 2027 je Heizung - Wirtschaftsjournal",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MU25QeWd4TlAyNTJmUjhjcU53MFdnS0lCcUNackdRZ0FVNzBLSG5feVk3bTdHOHNZdDhtTDhDazR4OU9rNlNsZktIQW9sTTlZc0xJbC1WMjl2Ty1pRHc0TU1MNC1UbHc?oc=5",
+          "source": "Wirtschaftsjournal",
+          "date": "28. Nov 2026"
+        },
         {
           "title": "Bund kürzt Sanierungsförderung um 10.000 Euro - T-Online",
           "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOU9xSUFMNW5JRWlGWWdVUlBWTWtiTS1IRG1UREZwcHh1Rm9TeW1DZ3pETVMtS3VjLWp0YzdvZC1DRFplNXZFNURkR0lIcWlsTHV6LU9QRWR3dTJEaHJaRmhsQk1WdDJuOFNLVDFON3NyMzFUbTJQOE5OcWZrODBpSjF4MzM2TWJFeElvcHpNeV9JTm9RNDlYbHRiMl9PaHVSRXBQWnNwS3FBbHA4dmphUndXdXNJLUcyNXE5UTBxcXJxVkNlang0a3owNA?oc=5",
