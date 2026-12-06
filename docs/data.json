@@ -1,18 +1,36 @@
 {
-  "generated": "05. December 2026, 10:37 UTC",
+  "generated": "06. December 2026, 10:16 UTC",
   "ai_provider": "Claude Haiku 4.5",
   "categories": {
     "energie": {
       "label": "Energie & Energiewende",
       "icon": "⚡",
       "color": "#1a5c38",
-      "summary": "Die Steiermark treibt ihre Windenergienutzung voran, indem der Windpark Stubalm seine Stromeinspeisung über Köflach optimiert, während das steirische Technologieunternehmen Andritz AG mit einem Millionenprojekt zur Energiewende beiträgt. Ein tragischer Todesfall durch unsachgemäße Notstromnutzung unterstreicht die Notwendigkeit besserer Aufklärung über sichere Energieversorgung und Notfallmaßnahmen in Privathaushalten.",
+      "summary": "Die Steiermark intensiviert ihren Ausbau erneuerbarer Energien durch massive Windkraftpotenziale und optimierte Stromeinspeisung bestehender Anlagen, während gleichzeitig traditionelle Energieträger wie Erdgas weiterhin eine Rolle spielen und die heimische Industrie mit innovativen Energielösungen international tätig ist. Allerdings zeigen sich auch Risiken bei der Energieversorgung, wie der tragische Vorfall mit einem Notstromaggregat verdeutlicht.",
       "items": [
         {
-          "title": "Neu geplant: Strom aus Windpark Stubalm wird via Köflach eingespeist - Kleine Zeitung",
+          "title": "Von Aussee bis in den Süden wären Tausende Hektar Windkraft möglich - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOUdhemhqVGZDQk9GUFgwdDFMWlpZSmQ1TVNFNGI3b0NqXzNKcUtva1JzekVnNjdjVUdBS3c1dS1PUEtDelhBUC1EQ09UT21EeGpVUThRM2RyTFZCYTZiaTBJb1pJQU9ja2xkWE56YndKVHJSWXE0WHRfRGw3UGZDWGpJcmstRGowaTdMaFgxTWZPRENsNmcwcUdSaldQSnJfajJ1eTdiM0lwOU9kdGN6cGlpZ1B5VnM?oc=5",
+          "source": "Kleine Zeitung",
+          "date": "5. Dec 2026"
+        },
+        {
+          "title": "O‘zapft wird: OMV startet Tiefenbohrung im Südosten von Graz - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR1p0UkFaY2ptRThoc2p1aUE4RmtBbWFrSEtDbllITENhcmFIQ3VvdEF4Q2ZvMWR2RUgxeFV5UjVSbVJLclFIZEV0ay1nNzM3VTB1dExjRVpXMTJuNjV3Q1d5bTk1ZWxhcFdVVWEzd0YtTjNkM29laHhQanUxY1lKbFZ3UjNDYjMzWE9UOXA1Ri1feGM2NG1ScWlmT0lCR2hIQi0zbmJOUnE?oc=5",
+          "source": "Kleine Zeitung",
+          "date": "5. Dec 2026"
+        },
+        {
+          "title": "Neu geplant: Strom aus Windpark Stubalm wird über Köflach eingespeist - Kleine Zeitung",
           "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQR0EyUlNTdS1HNldyWDhwMzE2Y1pWUGdTOUVkVnZ4SXRsbnJyOXRCa0tQTGZtSjh4TkRNam1hcTE0Z0NZaGFiUUZHNHNKYXpTRFV2V0VGOEg0b0JKOGNweG1ibzNraXVRM0dBS2V0WF8zZ0tQWkppM0tmSDNxMnBuRmRfNDlQRmRxVXd4Y1FqYnhyalpZRFVnZ2ppbGVXV19oNmVvZ01MR0pMYVFMeEJwTERvNEItcmc?oc=5",
           "source": "Kleine Zeitung",
           "date": "3. Dec 2026"
+        },
+        {
+          "title": "Andritz liefert Anlage für Kaindl - steiermark.ORF.at",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9yVk1xOGJ0X05qOEx6NUgxNnNzSWJ1U3BBNzVYeUZzbW4xMXh1bElrUC1mTzQ3SjZKTzhPeUJ0Mi03R0JSWnhzblppcy1YMnF1elNvTw?oc=5",
+          "source": "steiermark.ORF.at",
+          "date": "2. Dec 2026"
         },
         {
           "title": "„Königsklasse“: Steirische Andritz AG realisiert Millionenprojekt - Kleine Zeitung",
@@ -24,7 +42,7 @@
           "title": "Gemeinde unter Schock - Tod durch Notstromgerät: Paar stirbt in Haus - Kronen Zeitung",
           "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1aLXRXSFNNRWZEU19qTDU4Y1cyaGluY00zYnNTRTFScVpadU03ZjdJbHhSd3BVTVp1MEVHaUo5bXpKdTZyQUZF?oc=5",
           "source": "Kronen Zeitung",
-          "date": "4. Dec 2026"
+          "date": "6. Dec 2026"
         }
       ]
     },
@@ -32,7 +50,7 @@
       "label": "Wohnbau & Wohnförderung",
       "icon": "🏠",
       "color": "#c8102e",
-      "summary": "In der Steiermark und Österreich wird die Thematik des leistbaren Wohnens verstärkt in den Fokus gerückt, wie eine aktuelle Fachkonferenz in Graz zeigt, während gleichzeitig die Realität für Mieter durch deutlich gestiegene Mieten und Betriebskosten angespannt wird. Die Dokumentation \"Mein Gemeindebau\" beleuchtet dabei das österreichische Modell des sozialen Wohnbaus als mögliche Lösungsansätze für diese wachsenden Herausforderungen.",
+      "summary": "In der Steiermark und Österreich wird verstärkt über leistbares Wohnen diskutiert, wie eine aktuelle Fachkonferenz in Graz zeigt, während gleichzeitig die Realität für Mieter schwieriger wird, da Mieten und Betriebskosten deutlich angestiegen sind. Die Dokumentation \"Mein Gemeindebau - Österreich\" beleuchtet in mehreren TV-Ausstrahlungen die Bedeutung des sozialen Wohnbaus als Lösungsansatz für diese wachsende Herausforderung.",
       "items": [
         {
           "title": "Mein Gemeindebau - Österreich im TV Programm: 11.12. - 01:20 - ATV - HÖRZU",
@@ -70,12 +88,18 @@
       "label": "Technik & Normung",
       "icon": "🔧",
       "color": "#003399",
-      "summary": "Die steirische Bautechnikausbildung an der Ortweinschule zeigt hohe Standards, während der österreichische Markt für Wärmepumpensysteme durch neue Fördermodelle beim Kesseltausch gestützt wird, aber gleichzeitig mit erheblichen Umsatzrückgängen kämpft. Integrierte Lösungen aus erneuerbaren Energieträgern wie Wärmepumpen und Photovoltaik gewinnen an Bedeutung, um die Anforderungen moderner Gebäudetechnik und der OIB-Richtlinien zu erfüllen.",
+      "summary": "Die Ortweinschule für Bautechnik in der Steiermark feierte mit ihren Absolventen einen erfolgreichen Maturaball, bei dem die angehenden Fachkräfte auch ihre Präzision und Professionalität unter Beweis stellten. Während die Bautechnik-Branche mit innovativen Lösungen wie integrierten Wärmepumpen- und Photovoltaik-Systemen voranschreitet, verzeichnet der österreichische Wärmepumpenmarkt derzeit einen deutlichen Rückgang von 17 Prozent bei den Umsatzzahlen.",
       "items": [
         {
           "title": "Bildergalerie: Ortweinschule Bautechnik feierte eine Maturaball der Extraklasse - MeinBezirk.at",
           "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOR2dFb1hlckx1WVJVR1hhNm1LWm9rdjl6UEtORElxLTJad3R1N3M4RUpuUldpc094SVRXRHhEOWZZTVl4cS1KNmNOVS1WVm5ZS21yZl9qZ1hRc0dpVEdaQ2VBTXhZdGwtb09UYnNkb3hoV2h6bmV2ODRfV2E4U2FMWGVOb09iZEtmUU5aUnN4enMzR1ExVDBTbUFXcXpUME9BWkRlaG45NF9rZjhUMlVnVl8tQkJDWlltQTJudjduczNaVmxwSTZGeA?oc=5",
           "source": "MeinBezirk.at",
+          "date": "5. Dec 2026"
+        },
+        {
+          "title": "Die Bautechniker zeigten auch am Tanzparkett Präzision - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSDZaSGJyR3A3Vi1vNUh2d1hDM3VBSm8wYzg1RGkxYzJyU0NLQmlxT2o4YV9oZEZ2TmpfbGltd1BZdUNGcTlPdE5xV0VSS25YSmFGalIwRmNKVmVuYXRRby1FNXAtSjFxR1YtNWJRb2RfLWhNNUVyTV9VclkteHZSNkNvNnpjQUl5TDZTVFg0ZHVWRTd0dmV4YTFWZWh6VDNYN2lV?oc=5",
+          "source": "Kleine Zeitung",
           "date": "5. Dec 2026"
         },
         {
@@ -85,16 +109,10 @@
           "date": "1. Dec 2026"
         },
         {
-          "title": "Umsatz mit Wärmepumpen bricht in Österreich 2026 um 17 Prozent ein - Kleine Zeitung",
+          "title": "Umsatz mit Wärmepumpen bricht in Österreich um 17 Prozent ein - Kleine Zeitung",
           "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPclpTMmFCczBZVHhBWG4teEZsVmVBeXA1UnMtMHptUFNFRDEwT2xRRGlJOWVkZ1ppT2tzN2hqdzFlVW1TT1I0WkxJYkJzY2xYbGZfMGVBcndIcWZtZTd1WDlqM1MxaHlaMVd1Mi1DRlFnSE91dHRwcTlCcndEZF82T1VJa1pldFdCNVoyN2ctUTB0SmlyM2w5VXZmVnI5NGtzYnJTZTRPbmxjVHo5X01RdGJsd2c?oc=5",
           "source": "Kleine Zeitung",
           "date": "2. Dec 2026"
-        },
-        {
-          "title": "Kesseltausch Österreich: Förderhöhe 2026 und 2027 je Heizung - Wirtschaftsjournal",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MU25QeWd4TlAyNTJmUjhjcU53MFdnS0lCcUNackdRZ0FVNzBLSG5feVk3bTdHOHNZdDhtTDhDazR4OU9rNlNsZktIQW9sTTlZc0xJbC1WMjl2Ty1pRHc0TU1MNC1UbHc?oc=5",
-          "source": "Wirtschaftsjournal",
-          "date": "28. Nov 2026"
         }
       ]
     },
@@ -102,7 +120,7 @@
       "label": "Klimaschutz & Nachhaltigkeit",
       "icon": "🌿",
       "color": "#1a6b3c",
-      "summary": "Die österreichische Regierung hat trotz Kontroversen ein neues Klimagesetz verabschiedet, wobei die ÖVP bei ihrem 2040er-Klimaziel verbleibt, während die EU gleichzeitig strengere Emissionsstandards für Verbrennungsmotoren in Fahrzeugen durchsetzt. Diese Maßnahmen zeigen den Spannungskonflikt zwischen nationalen Klimazielen und europäischen Regulierungen im Kampf gegen die Erderwärmung.",
+      "summary": "Die österreichische Regierung hat trotz Widerstands ein neues Klimagesetz verabschiedet, wobei die ÖVP bei ihrem 2040er-Klimaziel verbleibt, während die EU gleichzeitig strengere Emissionsstandards für Verbrennermotoren einführt. Das steirische Unternehmen Andritz unterstützt die Nachhaltigkeitswende durch die Lieferung einer Industrieanlage für den Holzverarbeiter Kaindl.",
       "items": [
         {
           "title": "Trotz massiver Kritik: Ministerrat beschließt Klimagesetz - Kleine Zeitung",
@@ -121,6 +139,12 @@
           "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9XTmlMUXV5OVZqYVJiYmdsNFlkd0czblFjZGdVT3Y4ZEpJTWNrNjhUWG8tQ3laNXlQVElORFRwd21Ldw?oc=5",
           "source": "Kronen Zeitung",
           "date": "2. Dec 2026"
+        },
+        {
+          "title": "Andritz liefert Anlage für Kaindl - steiermark.ORF.at",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9yVk1xOGJ0X05qOEx6NUgxNnNzSWJ1U3BBNzVYeUZzbW4xMXh1bElrUC1mTzQ3SjZKTzhPeUJ0Mi03R0JSWnhzblppcy1YMnF1elNvTw?oc=5",
+          "source": "steiermark.ORF.at",
+          "date": "2. Dec 2026"
         }
       ]
     },
@@ -128,13 +152,25 @@
       "label": "Förderungen",
       "icon": "💶",
       "color": "#7b4f12",
-      "summary": "Der Bund reduziert die Sanierungsförderung um 10.000 Euro, während die Förderung für Kesselwechsel in Österreich für die Jahre 2026 und 2027 neu festgelegt wurde. Diese Änderungen beeinflussen die Wirtschaftlichkeit von Heizungssanierungen und Energieeffizienzmaßnahmen im Wohnbau erheblich.",
+      "summary": "Die Wärmepumpen-Nachfrage in Österreich ist 2026 deutlich eingebrochen, während die EAG-Förderung 2027 weiterhin läuft und die Bundesregierung die Sanierungsförderung um 10.000 Euro gekürzt hat. Gleichzeitig entstehen neue Wohnprojekte wie in der Gemeinde Pölstal, die attraktive Wohnmöglichkeiten mit hoher Lebensqualität bieten.",
       "items": [
         {
-          "title": "Kesseltausch Österreich: Förderhöhe 2026 und 2027 je Heizung - Wirtschaftsjournal",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MU25QeWd4TlAyNTJmUjhjcU53MFdnS0lCcUNackdRZ0FVNzBLSG5feVk3bTdHOHNZdDhtTDhDazR4OU9rNlNsZktIQW9sTTlZc0xJbC1WMjl2Ty1pRHc0TU1MNC1UbHc?oc=5",
-          "source": "Wirtschaftsjournal",
-          "date": "28. Nov 2026"
+          "title": "Gemeinde Pölstal: Wohnen mit der Idylle direkt vor der Haustür - MeinBezirk.at",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQWFoY1VVSk1Ya1JUTU9TSXZvR1QzWmxCUERPWE5jZTJ2LUctRm5faDVrdzI2UDVtenhLazRpaExGWktrTVRLYjZ2LWlXdW8wMnpIV3M1TkhsdUQ3QURQdWYwODRFcDhuZVo0NGNfaEFHRVMydmh5blRyTWtJQ3lBaElDbVhYQ25UcTJ6eS1KUmhUeXF5Vk1oS0hUcFhrQQ?oc=5",
+          "source": "MeinBezirk.at",
+          "date": "1. Dec 2026"
+        },
+        {
+          "title": "EAG-Förderung 2027: Aktueller Zwischenstand - wko.at",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOc00tYkJvRFFKMjJKMDRUNDBNdWt1MnZhdU05UlJRMnFrbTNwUGdJemdZbFpBYmhHaXpUeXN6NGxsQVB3djV1VU5wb2Z5dnVuZmJpdEQ5ckkwWTFobC1UMGpwSm9ycVlXM2llSU52SjYzM3NPN0Qzc1B5dUpqRlR2QWtGVXpmUWRFUi15cWJ5MVM5M0JHcWRzTnFMdmVpOWZQYk1WQVI4ZTdqWmsyNklPemxFV2hZRTlfR2YyZGVn?oc=5",
+          "source": "wko.at",
+          "date": "4. Dec 2026"
+        },
+        {
+          "title": "Wärmepumpen-Umsatz brach in Österreich 2026 um 17 Prozent ein - Der Standard",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONGhRMFNlcF9jZk15QXhncnlrOWotRWM1MDR3Q09wLVhJMzNpYTFfU3lDby1SQy1rQU1fQXkwUnRlS3A1bGxqM1drYlU4bmFoX3B1U0IxTTFUZFJUV29USUg0ZlJwZi1GWVlZd2gzUk1jSWdZN04yQ2hINUtlR3h3NlRnRF9rVW5Mc215Ry1ab1YwbkJCMXcyR3VnNlk4ZkxLdzJuVjY3c1ZURlJQTlN2Zm5WOA?oc=5",
+          "source": "Der Standard",
+          "date": "2. Dec 2026"
         },
         {
           "title": "Bund kürzt Sanierungsförderung um 10.000 Euro - T-Online",
