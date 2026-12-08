@@ -1,13 +1,19 @@
 {
-  "generated": "07. December 2026, 11:28 UTC",
+  "generated": "08. December 2026, 13:07 UTC",
   "ai_provider": "Claude Haiku 4.5",
   "categories": {
     "energie": {
       "label": "Energie & Energiewende",
       "icon": "⚡",
       "color": "#1a5c38",
-      "summary": "Die Steiermark intensiviert ihren Ausbau erneuerbarer Energien, insbesondere durch massive Windkraftprojekte von der Aussee bis in den Süden und die Inbetriebnahme neuer Windparks wie Stubalm, während gleichzeitig Energieeffizienzmaßnahmen in Schulen und öffentlichen Einrichtungen vorangetrieben werden. Allerdings werden diese Entwicklungen durch Diskussionen über Umweltauswirkungen auf Tierwelt und Ökosysteme sowie durch traditionelle Energieinfrastrukturprojekte wie Tiefenbohrungen begleitet, die zeigen, dass die Energiewende in der Steiermark noch nicht vollständig abgeschlossen ist.",
+      "summary": "Die steirische Energiewende wird durch den massiven Ausbau von Windkraftanlagen vorangetrieben, wobei große Potenziale in Regionen wie der Stubalm und dem Ausseerland genutzt werden, während gleichzeitig Betriebe durch dezentrale Energielösungen ihre Versorgungssicherheit erhöhen. Allerdings werden die Ausbaupläne durch Bedenken bezüglich Umweltauswirkungen auf Tierwelt und Waldnutzung sowie durch traditionelle Energieprojekte wie OMV-Tiefenbohrungen kontrastiert.",
       "items": [
+        {
+          "title": "Energiewende in Weiz: So sichern steirische Betriebe ihre Energieversorgung ab - MeinBezirk.at",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVFpONjZfcFRCcHItOTFIWER2b2xDVkhsb2RIVlM5Ry1EZ1N0d3NBRXg1VVExVzV6N1FOWVhRRS1sOGtZNjF2bmVvZmZscC10LWpoQzFMX2M0VXBLX1RieEVhQmZKbTNPay1ra0JIdGlVYVFIZ1dXX00ydHhTVTdpU1NPQzBTd0lWc1pHU1pTSlI5cmRQNzNBVmZkb0hTS3JCZ29UZUdfc1V2Mk9XTHc?oc=5",
+          "source": "MeinBezirk.at",
+          "date": "8. Dec 2026"
+        },
         {
           "title": "Von Aussee bis in den Süden wären Tausende Hektar Windkraft möglich - Kleine Zeitung",
           "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOUdhemhqVGZDQk9GUFgwdDFMWlpZSmQ1TVNFNGI3b0NqXzNKcUtva1JzekVnNjdjVUdBS3c1dS1PUEtDelhBUC1EQ09UT21EeGpVUThRM2RyTFZCYTZiaTBJb1pJQU9ja2xkWE56YndKVHJSWXE0WHRfRGw3UGZDWGpJcmstRGowaTdMaFgxTWZPRENsNmcwcUdSaldQSnJfajJ1eTdiM0lwOU9kdGN6cGlpZ1B5VnM?oc=5",
@@ -15,28 +21,16 @@
           "date": "5. Dec 2026"
         },
         {
-          "title": "Wohnhausbrand in Leoben-Donawitz erfasst zwei Geschoße - nachrichten.jetzt",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcE5pR1phUjMtWDNrY3AwQkhvcGZ0OEZoTWpheXBYc1FzNXhPMnE3X0VqOUtUSUhiMHJzZUJwYUxhZjBVRlV4OWhXR3BXdUZDZXNhTjNCMUJhR3g0V1cwbnVSQWVicmp6TTZYM3JRcFp5b2o1U3g5Rlo1Q2hKUkk4ZXM1T283MWZ1ZnV3NUVIM1Y2R2NJ?oc=5",
-          "source": "nachrichten.jetzt",
-          "date": "7. Dec 2026"
-        },
-        {
-          "title": "Projekt \"50/50\": Mit diesen spielerischen Maßnahmen sparen steirische Schulen Energie - MeinBezirk.at",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOHpkcGR2QkJKOW9FQVZnalE5cnMwMzF1M1dwY1RoVk5fT0I1N2x0U2RGUDU5cGU3WHpJbWxGRHNMVWxWQUNMcEZKTlFQNFdqT3Z6OGgzZTVFRWZwbS1WcDN4WkFVN3hQMV9fRjZHV3ZWN1JoOG1WbU9KM2YtcXRObUJQbUczR3VPejlVWmdTZGZIcTBDdjdJSlhnWFhQd2tIS3N3ZXE0SzNPd2dENmJERnlQeFdGN29NQ2Vr?oc=5",
-          "source": "MeinBezirk.at",
-          "date": "6. Dec 2026"
-        },
-        {
-          "title": "Neu geplant: Strom aus Windpark Stubalm wird über Köflach eingespeist - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQR0EyUlNTdS1HNldyWDhwMzE2Y1pWUGdTOUVkVnZ4SXRsbnJyOXRCa0tQTGZtSjh4TkRNam1hcTE0Z0NZaGFiUUZHNHNKYXpTRFV2V0VGOEg0b0JKOGNweG1ibzNraXVRM0dBS2V0WF8zZ0tQWkppM0tmSDNxMnBuRmRfNDlQRmRxVXd4Y1FqYnhyalpZRFVnZ2ppbGVXV19oNmVvZ01MR0pMYVFMeEJwTERvNEItcmc?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "3. Dec 2026"
-        },
-        {
           "title": "O‘zapft wird: OMV startet Tiefenbohrung im Südosten von Graz - Kleine Zeitung",
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR1p0UkFaY2ptRThoc2p1aUE4RmtBbWFrSEtDbllITENhcmFIQ3VvdEF4Q2ZvMWR2RUgxeFV5UjVSbVJLclFIZEV0ay1nNzM3VTB1dExjRVpXMTJuNjV3Q1d5bTk1ZWxhcFdVVWEzd0YtTjNkM29laHhQanUxY1lKbFZ3UjNDYjMzWE9UOXA1Ri1feGM2NG1ScWlmT0lCR2hIQi0zbmJOUnE?oc=5",
           "source": "Kleine Zeitung",
           "date": "5. Dec 2026"
+        },
+        {
+          "title": "Neu geplant: Strom aus Windpark Stubalm wird via Köflach eingespeist - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQR0EyUlNTdS1HNldyWDhwMzE2Y1pWUGdTOUVkVnZ4SXRsbnJyOXRCa0tQTGZtSjh4TkRNam1hcTE0Z0NZaGFiUUZHNHNKYXpTRFV2V0VGOEg0b0JKOGNweG1ibzNraXVRM0dBS2V0WF8zZ0tQWkppM0tmSDNxMnBuRmRfNDlQRmRxVXd4Y1FqYnhyalpZRFVnZ2ppbGVXV19oNmVvZ01MR0pMYVFMeEJwTERvNEItcmc?oc=5",
+          "source": "Kleine Zeitung",
+          "date": "3. Dec 2026"
         },
         {
           "title": "Ausbau in der Steiermark: Der verschmerzbare Preis der Windkraft - Kleine Zeitung",
@@ -51,6 +45,12 @@
           "date": "6. Dec 2026"
         },
         {
+          "title": "Wenn sich Windkraft ausbreitet: Der Wald als Industriezone? - MeinBezirk.at",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTXQ3TmFsejh2UE5GNjc3SnhXcjdRWnVyNHBOOF9qRXkwWlZDVnIxZm5tYnJHanVfZ0hvQkt5LWh5VEN4T0RBUTNSSmpCcndBallxTFBqQnhVVER3ZGUzek40VWVLYzB6Ykk2bFBpcHhJV3BCUjFlbm5zckJ0Q0o3SWFTbVpsODVOdFE0dll4clA4S3pYS3Vj?oc=5",
+          "source": "MeinBezirk.at",
+          "date": "4. Dec 2026"
+        },
+        {
           "title": "Andritz liefert Anlage für Kaindl - steiermark.ORF.at",
           "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9yVk1xOGJ0X05qOEx6NUgxNnNzSWJ1U3BBNzVYeUZzbW4xMXh1bElrUC1mTzQ3SjZKTzhPeUJ0Mi03R0JSWnhzblppcy1YMnF1elNvTw?oc=5",
           "source": "steiermark.ORF.at",
@@ -62,14 +62,8 @@
       "label": "Wohnbau & Wohnförderung",
       "icon": "🏠",
       "color": "#c8102e",
-      "summary": "Die Steiermark und Österreich setzen verstärkt auf leistbares Wohnen durch öffentliche Förderung und Gemeindebau-Projekte, wie Fachkonferenzen und millionenschwere Investitionen zeigen. Gleichzeitig steigen die Wohnkosten durch erhöhte Mieten und Betriebskosten deutlich an, was den Druck auf bezahlbaren Wohnraum weiter verschärft.",
+      "summary": "Die Berichterstattung konzentriert sich auf eine Dokumentation über österreichischen Gemeindebau, die mehrfach im Fernsehen ausgestrahlt wird, während gleichzeitig aktuelle Daten zeigen, dass Mieten und Betriebskosten für Wohnungen deutlich angestiegen sind. Dies unterstreicht die Relevanz von geförderten Wohnbauprojekten wie dem Gemeindebau als Lösungsansatz für die wachsende Wohnkostenbelastung der Bevölkerung.",
       "items": [
-        {
-          "title": "18,5 Millionen Euro für leistbares Wohnen in Osttirol beschlossen - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRFV3QldmZEY0LUR5S1Y5bjBlaFJlQ1lPR0J4NzRrQXVzN2pPV2syVDRKSFJ2aTVJdDMzX1k0Qmlrd29IeU11YWlKVl9hMjlMczV4Z3owSTVtbnUtZ2dOeFV4c1o5VlNhNGEtelFpeUZRem5lNWktanpmaU14MG1INkhrcGFzMGNJa3RvZFNOazh1TE14NWJjRndjTFctb01aVjdyaUx3TjNIUnZyNzNDS3BR?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "3. Dec 2026"
-        },
         {
           "title": "Mein Gemeindebau - Österreich im TV Programm: 11.12. - 01:20 - ATV - HÖRZU",
           "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa1ZHa2xreEtodkNxMWg5T3VjRTZLNENGVloxMjF4N0tBU2V0Nnk3Z09iQkJveVJOeXdxRExTcEREOWhPT1ZadjVzMnFRT2tqRlN5LTJwTlFISXFVYVNZYXJPUGRsSXpvX2ttenpyOWh3clFBc01YcU05dmxncHNCOUlpRQ?oc=5",
@@ -89,12 +83,6 @@
           "date": "5. Dec 2026"
         },
         {
-          "title": "Fachkonferenz in Graz berät über leistbares Wohnen - nachrichten.jetzt",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeGJvU3dyWjhpY0pna1VuRE1MdHQwaGdWeDIzN3lidmRYNHMtMjFSb0RNazFYT0ExZFJ3bzZmSnhvNURkMjVvRmpST2hpVmQzc2VRamkwd2ltZlphMTkxRkRPMEhKNGd4M2VwX1ZXNVV6NjdlajNSSFNVWVdyR0ZleTVmbUtvTVpMeDFMeWR2TWM?oc=5",
-          "source": "nachrichten.jetzt",
-          "date": "3. Dec 2026"
-        },
-        {
           "title": "Wohnkosten: Mieten und Betriebskosten sind kräftig gestiegen - Kleine Zeitung",
           "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWHFfRlcyUTFPSGpodG1NbThlYnVOaTdmQzROZS0yNXBrUUFHcjVfV3BYeTFYVmlOb3lyX2xrb3lFdnVDMTFiRFZ6SWlYcTZJaDc2UF9vMUhMbnl5WEZGOTlsbFZDcHVTRXdEMkhrNDYtdHJjZFNXLVcyUllKenJnZ1BJbTk5S1BsbWhfNzRuRjdFMlJBZmlDQlFOUk12LUE4ZVRSX0VqdzRLZw?oc=5",
           "source": "Kleine Zeitung",
@@ -106,7 +94,7 @@
       "label": "Technik & Normung",
       "icon": "🔧",
       "color": "#003399",
-      "summary": "Die Ortweinschule Graz demonstrierte mit ihrem Maturaball, dass Bautechniker nicht nur präzise planen und bauen, sondern auch elegante Veranstaltungen meistern können. Österreich steht vor erheblichen Herausforderungen bei der Energiewende, da der Wärmepumpenumsatz 2026 um 17 Prozent einbrechen wird und gleichzeitig die Whole Life Carbon-Bilanzierung bis 2028 umgesetzt werden muss, während der Stromverbrauch in Haushalten weiter ein kritisches Planungsthema bleibt.",
+      "summary": "Die Ortweinschule Graz präsentierte ihre Bautechnik-Absolventen beim Maturaball mit beeindruckender Präzision, während Österreich sich auf die Umsetzung von Whole Life Carbon-Standards bis 2028 vorbereitet. Gleichzeitig zeigt sich am Wärmepumpenmarkt eine kritische Entwicklung, da die Umsätze 2026 um 17 Prozent einbrechen werden.",
       "items": [
         {
           "title": "Bildergalerie: Ortweinschule Bautechnik feierte eine Maturaball der Extraklasse - MeinBezirk.at",
@@ -131,12 +119,6 @@
           "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPclpTMmFCczBZVHhBWG4teEZsVmVBeXA1UnMtMHptUFNFRDEwT2xRRGlJOWVkZ1ppT2tzN2hqdzFlVW1TT1I0WkxJYkJzY2xYbGZfMGVBcndIcWZtZTd1WDlqM1MxaHlaMVd1Mi1DRlFnSE91dHRwcTlCcndEZF82T1VJa1pldFdCNVoyN2ctUTB0SmlyM2w5VXZmVnI5NGtzYnJTZTRPbmxjVHo5X01RdGJsd2c?oc=5",
           "source": "Kleine Zeitung",
           "date": "2. Dec 2026"
-        },
-        {
-          "title": "Stromverbrauch im Haushalt: Typische kWh nach Haushaltsgröße - Wirtschaftsjournal",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9nSVE2S0ptUlRXQjJzMWU2ZlRRdUpPSmJtUGVhWkdGZ3c0Y0VSMmpmaDNsbUlEalJJUlliZnc0cHVqdzBqX0hDcDV0Ykx5ejVkZ2VidDV3Mm1BWVVqLUxwZHpYbVhZODFMVTVMVms3MVBUZU0?oc=5",
-          "source": "Wirtschaftsjournal",
-          "date": "6. Dec 2026"
         }
       ]
     },
@@ -144,19 +126,13 @@
       "label": "Klimaschutz & Nachhaltigkeit",
       "icon": "🌿",
       "color": "#1a6b3c",
-      "summary": "Die österreichische Regierung hat trotz Widerstands ein neues Klimagesetz verabschiedet, wobei die ÖVP bei ihrem 2040er-Klimaziel bleibt, während gleichzeitig Maßnahmen wie Naturgefahrenchecks in steirischen Gemeinden und technologische Innovationen im Bereich erneuerbare Energien vorangetrieben werden. Die EU-Regulierung für Verbrennermotoren und industrielle Lösungen wie die Anlage von Andritz für Kaindl zeigen einen breiten Ansatz zur CO2-Reduktion in Industrie und Mobilität.",
+      "summary": "Die Steiermark setzt trotz Widerstände auf ein neues Klimagesetz und stärkt gleichzeitig ihre Resilienz durch Naturgefahrenchecks in Gemeinden. Während die EU strengere Emissionsstandards für Verbrennungsmotoren durchsetzt, investiert die Steiermark in nachhaltige Industrielösungen wie die Lieferung von Anlagen durch Andritz für zukunftsorientierte Produktionsprozesse.",
       "items": [
         {
           "title": "Trotz massiver Kritik: Ministerrat beschließt Klimagesetz - Kleine Zeitung",
           "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNa3hTMzNSS08tV1Ftd0tRaFYxMGZNUW5HME11OFpONWYyOGl6NXRTb3JJTUZEb2NpS0hwMkVZQzROT2RvTmx4bGtyVmNHam82TS1VOEEtUFdlY3pjRWJ0WGV4ZHNwODdMMzRrbW5KRF9xVVN3UFdFNU9BY001bnBJVTdYYXZSOVkxSy1NNWFxeDE1OEFBaUYwX2dnM1JtWlJFZjBGWVVB?oc=5",
           "source": "Kleine Zeitung",
           "date": "2. Dec 2026"
-        },
-        {
-          "title": "Klimagesetz: ÖVP gibt nach – und bleibt auf 2040er-Ziel sitzen - exxpress",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTkM2elg0QWEyOFo0Q0RQakFXUy1IVTJDQ0lxWmNncGZJWkQxc0ZfM29TVG1kaUZSTWdGMlFLcDIwaU0tUTllY3BqcEo2VUkwcXI0LTFsZGZ5czA5Yk93NGNpdVBmVW81ODJOaExtcTFqWlFNc1U0MXNjdm5ZaWxPQ3BZd0Jhc2RuQnRmSnk0aHl4WWM?oc=5",
-          "source": "exxpress",
-          "date": "3. Dec 2026"
         },
         {
           "title": "Naturgefahrencheck Steiermark: Gemeinde prüft 15 Gefahren - austria.com",
@@ -182,19 +158,13 @@
       "label": "Förderungen",
       "icon": "💶",
       "color": "#7b4f12",
-      "summary": "Die energetische Sanierung von Mietobjekten stockt, da Vermieter zögerlich sind, während die Heizkosten für Mieter weiter ansteigen. Der Bund hat gleichzeitig die Sanierungsförderung um 10.000 Euro gekürzt, was die ohnehin schwache Sanierungsdynamik weiter bremsen dürfte.",
+      "summary": "Die zögerliche Umsetzung energetischer Sanierungen durch Vermieter führt zu anhaltend hohen Heizkosten für Mieter und bremst die Erreichung von Klimazielen. Um diese Hürden zu überwinden, sind verstärkte Anreize durch Förderungsprogramme und klare regulatorische Rahmenbedingungen notwendig, die sowohl Vermietern als auch Mietern Planungssicherheit bieten.",
       "items": [
         {
           "title": "Energetische Sanierung: Vermieter zögern, Heizkosten steigen - Haufe. Intelligenz, die bewegt.",
           "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdVlfRUdRenJSVkZlYzBFOGRyT25NXzRtVUM5S0ZnUDNUUUNWOGNHVFZHMTViQTVLdjE3c1IwUFRVaGYyeGFFRlJhSUptcy1uRzl6NTVtelc0Z3BPcHRnc2g3eGNZR2dHaDBxd3dHQmdvWjdWQndpS1V4UVdvNVN5cjZ2Sjd3SE91UHJuS1d2eVRnQVVvRnY0dWk3OUlPQVBWWEFjQkVST0ZFNWxuREpvcWRWaGpPYmtPc3ZPcUc2YUJoanlUNGJTakdfMWZUaFlmOGVLOFY5bGw?oc=5",
           "source": "Haufe. Intelligenz, die bewegt.",
           "date": "3. Dec 2026"
-        },
-        {
-          "title": "Bund kürzt Sanierungsförderung um 10.000 Euro - T-Online",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOU9xSUFMNW5JRWlGWWdVUlBWTWtiTS1IRG1UREZwcHh1Rm9TeW1DZ3pETVMtS3VjLWp0YzdvZC1DRFplNXZFNURkR0lIcWlsTHV6LU9QRWR3dTJEaHJaRmhsQk1WdDJuOFNLVDFON3NyMzFUbTJQOE5OcWZrODBpSjF4MzM2TWJFeElvcHpNeV9JTm9RNDlYbHRiMl9PaHVSRXBQWnNwS3FBbHA4dmphUndXdXNJLUcyNXE5UTBxcXJxVkNlang0a3owNA?oc=5",
-          "source": "T-Online",
-          "date": "30. Nov 2026"
         }
       ]
     }
