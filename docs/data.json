@@ -1,18 +1,24 @@
 {
-  "generated": "08. December 2026, 13:07 UTC",
+  "generated": "09. December 2026, 14:44 UTC",
   "ai_provider": "Claude Haiku 4.5",
   "categories": {
     "energie": {
       "label": "Energie & Energiewende",
       "icon": "⚡",
       "color": "#1a5c38",
-      "summary": "Die steirische Energiewende wird durch den massiven Ausbau von Windkraftanlagen vorangetrieben, wobei große Potenziale in Regionen wie der Stubalm und dem Ausseerland genutzt werden, während gleichzeitig Betriebe durch dezentrale Energielösungen ihre Versorgungssicherheit erhöhen. Allerdings werden die Ausbaupläne durch Bedenken bezüglich Umweltauswirkungen auf Tierwelt und Waldnutzung sowie durch traditionelle Energieprojekte wie OMV-Tiefenbohrungen kontrastiert.",
+      "summary": "Die Steiermark treibt ihre Energiewende durch massive Investitionen in grüne Wasserstofftechnologie voran, wobei mit dem H2-Hub Bergla ein 25-Millionen-Euro-Projekt zur größten industriellen Wasserstoff-Anlage des Landes entsteht. Parallel dazu wird der Windkraftausbau intensiviert, mit erheblichem Ausbaupotenzial von Aussee bis in den Süden und neuen Einspeisungslösungen wie beim Windpark Stubalm, während lokale Betriebe ihre Energieversorgung zunehmend selbst absichern.",
       "items": [
         {
-          "title": "Energiewende in Weiz: So sichern steirische Betriebe ihre Energieversorgung ab - MeinBezirk.at",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVFpONjZfcFRCcHItOTFIWER2b2xDVkhsb2RIVlM5Ry1EZ1N0d3NBRXg1VVExVzV6N1FOWVhRRS1sOGtZNjF2bmVvZmZscC10LWpoQzFMX2M0VXBLX1RieEVhQmZKbTNPay1ra0JIdGlVYVFIZ1dXX00ydHhTVTdpU1NPQzBTd0lWc1pHU1pTSlI5cmRQNzNBVmZkb0hTS3JCZ29UZUdfc1V2Mk9XTHc?oc=5",
-          "source": "MeinBezirk.at",
-          "date": "8. Dec 2026"
+          "title": "Energie Steiermark startet Bau des H2-Hub Bergla für grünen Wasserstoff - Wirtschaftszeit",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM2t0RWgyNGtSeHBySXhhZWxKTjR5SmVmTl9JdEJLcEw2dWdsbFNtRWp1VXhIRXUzMW9YWmpQUWxIallYdFhQdFUzRlN4RGlIc05nWVhsSlk3cXQ1UVdxZkx6cWpRWkdwQk5qcjJhbXRFS1Y5NjB5QXFCd3g3X0tfWWVGcVk3bVZIdFFBNFBvTXljeUl5X0RvaUhCbHk3M1Q1bkhtbWRuTWZheUI5eVlN?oc=5",
+          "source": "Wirtschaftszeit",
+          "date": "9. Dec 2026"
+        },
+        {
+          "title": "25 Mio. Euro-Projekt: Baustart für größte industrielle Wasserstoff-Anlage der Steiermark - OTS.at",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPY1I5OWl5T0xNcmhXWkxsN203cTY1NmJsckxMU1Y0U1VERzd3YW5HUThsOUkwcXl6N2d1WTJQT3REaUFiVERYOFVhZDRKT2VwbzZNcG5MNENIRzNEbDRYOWJ4b2JEVE0yWkc2dkZsclBXV29sQnhQYUFkTkZEaVNNUnFvR2hhUGNJQ2VyRlR2U0hlNV9sbzFGWDNDUmY5WmhUVHhra055NGsyYVo4b0dHWkVSbXN2U3gwdGZfTmxVUmJtYXlVWUlXYUxCaG45TG9jYVVjdk80My0yT0kycDY0?oc=5",
+          "source": "OTS.at",
+          "date": "9. Dec 2026"
         },
         {
           "title": "Von Aussee bis in den Süden wären Tausende Hektar Windkraft möglich - Kleine Zeitung",
@@ -33,6 +39,12 @@
           "date": "3. Dec 2026"
         },
         {
+          "title": "Energiewende in Weiz: So sichern steirische Betriebe ihre Energieversorgung ab - MeinBezirk.at",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVFpONjZfcFRCcHItOTFIWER2b2xDVkhsb2RIVlM5Ry1EZ1N0d3NBRXg1VVExVzV6N1FOWVhRRS1sOGtZNjF2bmVvZmZscC10LWpoQzFMX2M0VXBLX1RieEVhQmZKbTNPay1ra0JIdGlVYVFIZ1dXX00ydHhTVTdpU1NPQzBTd0lWc1pHU1pTSlI5cmRQNzNBVmZkb0hTS3JCZ29UZUdfc1V2Mk9XTHc?oc=5",
+          "source": "MeinBezirk.at",
+          "date": "8. Dec 2026"
+        },
+        {
           "title": "Ausbau in der Steiermark: Der verschmerzbare Preis der Windkraft - Kleine Zeitung",
           "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNmMzZS1ONk11cnNMMm1BSW9Jd3VobUkzcm5xZWZHUHVmX3VpT21HTTU5amZ2QTAzMExKUGZGOHYyWVYtblVYU2NRWUdXM3cwd0VMaVFUdFAzbmJSNFJFY3lVZHVWREpDYnZtOVZieVYyMUdVeWczOFlhTENaLWJ2UXphTmZfV0JBcEM0aQ?oc=5",
           "source": "Kleine Zeitung",
@@ -43,18 +55,6 @@
           "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQb2hkTUl3dmRmamM4MmtsVDdLZlZBRlNvNlF4dFlNZVdDaTBrWmlocktYWTBMVDdyNnJGQWU5SWpLVFhYVndMaTRHVmdWWVF2Q083VU11a0hDS1N5WWIwZU80MldXMVdQM0pXdmM0YzJnYkJvWTlUV3cxZWI1dWh6U3FFSEJHXzZMZHpkNk9CS1c0Y2dqMk5mM2VNMFF0VW9VclRGVkY0SFZIaGtx?oc=5",
           "source": "MeinBezirk.at",
           "date": "6. Dec 2026"
-        },
-        {
-          "title": "Wenn sich Windkraft ausbreitet: Der Wald als Industriezone? - MeinBezirk.at",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTXQ3TmFsejh2UE5GNjc3SnhXcjdRWnVyNHBOOF9qRXkwWlZDVnIxZm5tYnJHanVfZ0hvQkt5LWh5VEN4T0RBUTNSSmpCcndBallxTFBqQnhVVER3ZGUzek40VWVLYzB6Ykk2bFBpcHhJV3BCUjFlbm5zckJ0Q0o3SWFTbVpsODVOdFE0dll4clA4S3pYS3Vj?oc=5",
-          "source": "MeinBezirk.at",
-          "date": "4. Dec 2026"
-        },
-        {
-          "title": "Andritz liefert Anlage für Kaindl - steiermark.ORF.at",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9yVk1xOGJ0X05qOEx6NUgxNnNzSWJ1U3BBNzVYeUZzbW4xMXh1bElrUC1mTzQ3SjZKTzhPeUJ0Mi03R0JSWnhzblppcy1YMnF1elNvTw?oc=5",
-          "source": "steiermark.ORF.at",
-          "date": "2. Dec 2026"
         }
       ]
     },
@@ -62,8 +62,20 @@
       "label": "Wohnbau & Wohnförderung",
       "icon": "🏠",
       "color": "#c8102e",
-      "summary": "Die Berichterstattung konzentriert sich auf eine Dokumentation über österreichischen Gemeindebau, die mehrfach im Fernsehen ausgestrahlt wird, während gleichzeitig aktuelle Daten zeigen, dass Mieten und Betriebskosten für Wohnungen deutlich angestiegen sind. Dies unterstreicht die Relevanz von geförderten Wohnbauprojekten wie dem Gemeindebau als Lösungsansatz für die wachsende Wohnkostenbelastung der Bevölkerung.",
+      "summary": "Die Steiermark investiert verstärkt in leistbares Wohnen durch neue Fördermaßnahmen, wie die 743.000 Euro für den Bezirk Deutschlandsberg und die Realisierung neuer Wohnungen in St. Georgen am Kreischberg zeigen. Gleichzeitig steigen die Wohnkosten durch höhere Mieten und Betriebskosten deutlich an, weshalb der Fokus auf sozialen Wohnbau und Gemeindebau als Lösungsansätze zunimmt.",
       "items": [
+        {
+          "title": "Neue Wohnbauförderung: 743.000 Euro für leistbares Wohnen im Bezirk Deutschlandsberg - MeinBezirk.at",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLVNSUHFyaDRUdGFMeTkwQ3ZzLXNEaWY1Z2cxNFpHM3V2dllOVklIaEh4cE1RV01wMlZYbXdZZkpUUm1vVmdpQkpVYW40THQtUE5vcjNXcUZGYnp2M09fTXFhRjhsLVBYdHJOWlJDV1RYM1cxeWItOEExZFByS3FUa0FNMDRaUGpvaU42V1FQN1dNRzZYcENSMW1WR0dNMi02aE9JLUd6UkVzbjlpV0RTazE5T0s4eFhrMGo5Nm1FRTE?oc=5",
+          "source": "MeinBezirk.at",
+          "date": "8. Dec 2026"
+        },
+        {
+          "title": "Mein Gemeindebau - Österreich (Dokumentation): Samstag, 05.12., 11:45, ATV - tele.at",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOS3BQaUJfY2RVT192WEw1MjVEd1d5Y0UwSkZURExVMEtIS1lSdXJYVW1MVVoydDlLNXd0SHJmYUdFbk5hamxpM01CM3NHaVBFYWFBRTZCXzNTQnpPd2hqZTNnZ2hwdThwLXNESGxET2JKRl82d1o2cUxEdEE2UVRVU0dn?oc=5",
+          "source": "tele.at",
+          "date": "5. Dec 2026"
+        },
         {
           "title": "Mein Gemeindebau - Österreich im TV Programm: 11.12. - 01:20 - ATV - HÖRZU",
           "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa1ZHa2xreEtodkNxMWg5T3VjRTZLNENGVloxMjF4N0tBU2V0Nnk3Z09iQkJveVJOeXdxRExTcEREOWhPT1ZadjVzMnFRT2tqRlN5LTJwTlFISXFVYVNZYXJPUGRsSXpvX2ttenpyOWh3clFBc01YcU05dmxncHNCOUlpRQ?oc=5",
@@ -77,10 +89,10 @@
           "date": "5. Dec 2026"
         },
         {
-          "title": "Mein Gemeindebau - Österreich (Dokumentation): Samstag, 05.12., 11:45, ATV - tele.at",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOS3BQaUJfY2RVT192WEw1MjVEd1d5Y0UwSkZURExVMEtIS1lSdXJYVW1MVVoydDlLNXd0SHJmYUdFbk5hamxpM01CM3NHaVBFYWFBRTZCXzNTQnpPd2hqZTNnZ2hwdThwLXNESGxET2JKRl82d1o2cUxEdEE2UVRVU0dn?oc=5",
-          "source": "tele.at",
-          "date": "5. Dec 2026"
+          "title": "Leistbares Wohnen realisiert: Neue Wohnungen in St. Georgen am Kreischberg übergeben - MeinBezirk.at",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPa1dZNlZrbmVlMjhUOWpKT2tyWWt4OHZZZUN6WVBXVGtkRGJUREYwUHJQMFNxeHY2LWotTWppX0RzNFBXajc3VjZmRTlSNU9PTlhqeUJqUU5KeGVKUUJBRjhkUWdRWGY1a1k4X25qR3lRRFZpSVI2RGZzWUZ0SXhZR3NERW4xUXdjYnllVUVTckpZS1JDX2JvYjhTVWF2MW1oQXlRLUFta2o?oc=5",
+          "source": "MeinBezirk.at",
+          "date": "9. Dec 2026"
         },
         {
           "title": "Wohnkosten: Mieten und Betriebskosten sind kräftig gestiegen - Kleine Zeitung",
@@ -94,7 +106,7 @@
       "label": "Technik & Normung",
       "icon": "🔧",
       "color": "#003399",
-      "summary": "Die Ortweinschule Graz präsentierte ihre Bautechnik-Absolventen beim Maturaball mit beeindruckender Präzision, während Österreich sich auf die Umsetzung von Whole Life Carbon-Standards bis 2028 vorbereitet. Gleichzeitig zeigt sich am Wärmepumpenmarkt eine kritische Entwicklung, da die Umsätze 2026 um 17 Prozent einbrechen werden.",
+      "summary": "Die Ortweinschule Graz feierte mit einer Ausstellung ihr 150-jähriges Bestehen und ihre Bautechnik-Absolventen zeigten dabei auch gesellschaftlich Präzision und Professionalität. Die österreichische Baubranche beschäftigt sich zunehmend mit komplexeren Anforderungen wie dem Gebäudetyp E, der Whole Life Carbon-Bilanzierung bis 2028 und der Optimierung von Haustechnik-Systemen zur Reduktion des Stromverbrauchs.",
       "items": [
         {
           "title": "Bildergalerie: Ortweinschule Bautechnik feierte eine Maturaball der Extraklasse - MeinBezirk.at",
@@ -103,10 +115,22 @@
           "date": "5. Dec 2026"
         },
         {
+          "title": "Graz Museum feiert 150 Jahre Ortweinschule mit neuer Ausstellung - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUWZQVUhYd2ZkZ3RXQk1UTUVLZU9yaHRSZUJsR3dPU0JsUjBQTTltbW1aWDY0VVhveXdySG94Z0VTdU95MFpxdW5CU1BzeFRacUtfa1RXRXMzaU1qUU9UTjBna1FUX3BGN1B6RTdRR3hkVjJsaG9mZGhvSG9EcTltaFBXZ2V2MGRUQ0cweFhDZXYtcHp3ejFZWFJXYV9pb3piT1BsUzItclZBWWtEbXZv?oc=5",
+          "source": "Kleine Zeitung",
+          "date": "9. Dec 2026"
+        },
+        {
           "title": "Die Bautechniker zeigten auch am Tanzparkett Präzision - Kleine Zeitung",
           "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSDZaSGJyR3A3Vi1vNUh2d1hDM3VBSm8wYzg1RGkxYzJyU0NLQmlxT2o4YV9oZEZ2TmpfbGltd1BZdUNGcTlPdE5xV0VSS25YSmFGalIwRmNKVmVuYXRRby1FNXAtSjFxR1YtNWJRb2RfLWhNNUVyTV9VclkteHZSNkNvNnpjQUl5TDZTVFg0ZHVWRTd0dmV4YTFWZWh6VDNYN2lV?oc=5",
           "source": "Kleine Zeitung",
           "date": "5. Dec 2026"
+        },
+        {
+          "title": "Gebäudetyp E: einfacher bauen ist kompliziert - Report Verlag",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5mcm05U00zbHZyRlJSeHVzRk1WMm9NNVZKd0dna2pZajhFOGtGelhsT0dDbU1ZWlRwOE91Rmw4bnprbUZpaWJuZkpDQjFyUjhPOWwxek9Nb2wzOWY2T1JEM2ExLUlydkMtNzdNZGFXdVhGb1lSeHo4c28zcw?oc=5",
+          "source": "Report Verlag",
+          "date": "8. Dec 2026"
         },
         {
           "title": "Whole Life Carbon: Was Österreich bis 2028 braucht - a3BAU",
@@ -115,10 +139,10 @@
           "date": "6. Dec 2026"
         },
         {
-          "title": "Umsatz mit Wärmepumpen bricht in Österreich 2026 um 17 Prozent ein - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPclpTMmFCczBZVHhBWG4teEZsVmVBeXA1UnMtMHptUFNFRDEwT2xRRGlJOWVkZ1ppT2tzN2hqdzFlVW1TT1I0WkxJYkJzY2xYbGZfMGVBcndIcWZtZTd1WDlqM1MxaHlaMVd1Mi1DRlFnSE91dHRwcTlCcndEZF82T1VJa1pldFdCNVoyN2ctUTB0SmlyM2w5VXZmVnI5NGtzYnJTZTRPbmxjVHo5X01RdGJsd2c?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "2. Dec 2026"
+          "title": "Stromverbrauch im Haushalt: Typische kWh nach Haushaltsgröße - Wirtschaftsjournal",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9nSVE2S0ptUlRXQjJzMWU2ZlRRdUpPSmJtUGVhWkdGZ3c0Y0VSMmpmaDNsbUlEalJJUlliZnc0cHVqdzBqX0hDcDV0Ykx5ejVkZ2VidDV3Mm1BWVVqLUxwZHpYbVhZODFMVTVMVms3MVBUZU0?oc=5",
+          "source": "Wirtschaftsjournal",
+          "date": "6. Dec 2026"
         }
       ]
     },
@@ -126,13 +150,19 @@
       "label": "Klimaschutz & Nachhaltigkeit",
       "icon": "🌿",
       "color": "#1a6b3c",
-      "summary": "Die Steiermark setzt trotz Widerstände auf ein neues Klimagesetz und stärkt gleichzeitig ihre Resilienz durch Naturgefahrenchecks in Gemeinden. Während die EU strengere Emissionsstandards für Verbrennungsmotoren durchsetzt, investiert die Steiermark in nachhaltige Industrielösungen wie die Lieferung von Anlagen durch Andritz für zukunftsorientierte Produktionsprozesse.",
+      "summary": "Die Steiermark setzt verstärkt auf Wasserstofftechnologie und industrielle Dekarbonisierung, während gleichzeitig die politischen Klimaziele ambitionierter gestaltet werden müssen und der Verkehrssektor durch EU-Regulierungen zur Emissionsreduktion gezwungen wird. Parallel dazu werden Maßnahmen zur Anpassung an Naturgefahren und zur Stärkung der Resilienz von Gemeinden vorangetrieben.",
       "items": [
         {
-          "title": "Trotz massiver Kritik: Ministerrat beschließt Klimagesetz - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNa3hTMzNSS08tV1Ftd0tRaFYxMGZNUW5HME11OFpONWYyOGl6NXRTb3JJTUZEb2NpS0hwMkVZQzROT2RvTmx4bGtyVmNHam82TS1VOEEtUFdlY3pjRWJ0WGV4ZHNwODdMMzRrbW5KRF9xVVN3UFdFNU9BY001bnBJVTdYYXZSOVkxSy1NNWFxeDE1OEFBaUYwX2dnM1JtWlJFZjBGWVVB?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "2. Dec 2026"
+          "title": "Klimagesetz: ÖVP gibt nach – und bleibt auf 2040er-Ziel sitzen - exxpress",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTkM2elg0QWEyOFo0Q0RQakFXUy1IVTJDQ0lxWmNncGZJWkQxc0ZfM29TVG1kaUZSTWdGMlFLcDIwaU0tUTllY3BqcEo2VUkwcXI0LTFsZGZ5czA5Yk93NGNpdVBmVW81ODJOaExtcTFqWlFNc1U0MXNjdm5ZaWxPQ3BZd0Jhc2RuQnRmSnk0aHl4WWM?oc=5",
+          "source": "exxpress",
+          "date": "3. Dec 2026"
+        },
+        {
+          "title": "25 Mio. Euro-Projekt: Baustart für größte industrielle Wasserstoff-Anlage der Steiermark - OTS.at",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPY1I5OWl5T0xNcmhXWkxsN203cTY1NmJsckxMU1Y0U1VERzd3YW5HUThsOUkwcXl6N2d1WTJQT3REaUFiVERYOFVhZDRKT2VwbzZNcG5MNENIRzNEbDRYOWJ4b2JEVE0yWkc2dkZsclBXV29sQnhQYUFkTkZEaVNNUnFvR2hhUGNJQ2VyRlR2U0hlNV9sbzFGWDNDUmY5WmhUVHhra055NGsyYVo4b0dHWkVSbXN2U3gwdGZfTmxVUmJtYXlVWUlXYUxCaG45TG9jYVVjdk80My0yT0kycDY0?oc=5",
+          "source": "OTS.at",
+          "date": "9. Dec 2026"
         },
         {
           "title": "Naturgefahrencheck Steiermark: Gemeinde prüft 15 Gefahren - austria.com",
@@ -158,8 +188,20 @@
       "label": "Förderungen",
       "icon": "💶",
       "color": "#7b4f12",
-      "summary": "Die zögerliche Umsetzung energetischer Sanierungen durch Vermieter führt zu anhaltend hohen Heizkosten für Mieter und bremst die Erreichung von Klimazielen. Um diese Hürden zu überwinden, sind verstärkte Anreize durch Förderungsprogramme und klare regulatorische Rahmenbedingungen notwendig, die sowohl Vermietern als auch Mietern Planungssicherheit bieten.",
+      "summary": "Die Steiermark unterstützt leistbares Wohnen durch neue Wohnbauförderungen wie die 743.000 Euro im Bezirk Deutschlandsberg, während die EAG-Förderung 2027 zur Nutzung erneuerbarer Energien beiträgt. Allerdings zögern Vermieter bei energetischen Sanierungen, was zu steigenden Heizkosten führt und die Notwendigkeit verstärkter Sanierungsanreize unterstreicht.",
       "items": [
+        {
+          "title": "Neue Wohnbauförderung: 743.000 Euro für leistbares Wohnen im Bezirk Deutschlandsberg - MeinBezirk.at",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLVNSUHFyaDRUdGFMeTkwQ3ZzLXNEaWY1Z2cxNFpHM3V2dllOVklIaEh4cE1RV01wMlZYbXdZZkpUUm1vVmdpQkpVYW40THQtUE5vcjNXcUZGYnp2M09fTXFhRjhsLVBYdHJOWlJDV1RYM1cxeWItOEExZFByS3FUa0FNMDRaUGpvaU42V1FQN1dNRzZYcENSMW1WR0dNMi02aE9JLUd6UkVzbjlpV0RTazE5T0s4eFhrMGo5Nm1FRTE?oc=5",
+          "source": "MeinBezirk.at",
+          "date": "8. Dec 2026"
+        },
+        {
+          "title": "EAG-Förderung 2027: Aktueller Zwischenstand - wko.at",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOc00tYkJvRFFKMjJKMDRUNDBNdWt1MnZhdU05UlJRMnFrbTNwUGdJemdZbFpBYmhHaXpUeXN6NGxsQVB3djV1VU5wb2Z5dnVuZmJpdEQ5ckkwWTFobC1UMGpwSm9ycVlXM2llSU52SjYzM3NPN0Qzc1B5dUpqRlR2QWtGVXpmUWRFUi15cWJ5MVM5M0JHcWRzTnFMdmVpOWZQYk1WQVI4ZTdqWmsyNklPemxFV2hZRTlfR2YyZGVn?oc=5",
+          "source": "wko.at",
+          "date": "4. Dec 2026"
+        },
         {
           "title": "Energetische Sanierung: Vermieter zögern, Heizkosten steigen - Haufe. Intelligenz, die bewegt.",
           "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdVlfRUdRenJSVkZlYzBFOGRyT25NXzRtVUM5S0ZnUDNUUUNWOGNHVFZHMTViQTVLdjE3c1IwUFRVaGYyeGFFRlJhSUptcy1uRzl6NTVtelc0Z3BPcHRnc2g3eGNZR2dHaDBxd3dHQmdvWjdWQndpS1V4UVdvNVN5cjZ2Sjd3SE91UHJuS1d2eVRnQVVvRnY0dWk3OUlPQVBWWEFjQkVST0ZFNWxuREpvcWRWaGpPYmtPc3ZPcUc2YUJoanlUNGJTakdfMWZUaFlmOGVLOFY5bGw?oc=5",
