@@ -1,12 +1,12 @@
 {
-  "generated": "11. December 2026, 18:03 UTC",
+  "generated": "12. December 2026, 16:49 UTC",
   "ai_provider": "Claude Haiku 4.5",
   "categories": {
     "energie": {
       "label": "Energie & Energiewende",
       "icon": "⚡",
       "color": "#1a5c38",
-      "summary": "Die Steiermark macht einen großen Schritt in der Energiewende mit dem Baustart der größten industriellen Wasserstoff-Produktionsanlage, die von Energie Steiermark als H2-Hub Bergla mit 25 Millionen Euro Investition realisiert wird und grünen Wasserstoff für die Industrie bereitstellen soll. Parallel dazu beschäftigen sich steirische Betriebe mit der Sicherung ihrer Energieversorgung durch dezentrale Lösungen, während traditionelle Energieträger wie Erdöl weiterhin eine Rolle spielen.",
+      "summary": "Die Steiermark investiert mit einem 25-Millionen-Euro-Projekt in die Energiewende und hat den Bau der größten industriellen Wasserstoff-Produktionsanlage (H2-Hub Bergla) für grüne Wasserstoffherstellung gestartet. Parallel dazu beschäftigen steigende Heizkosten die Bevölkerung, während die OMV neue Tiefenbohrungen im Südosten von Graz durchführt.",
       "items": [
         {
           "title": "25 Mio. Euro-Projekt: Baustart für größte industrielle Wasserstoff-Anlage der Steiermark - OTS.at",
@@ -21,16 +21,16 @@
           "date": "9. Dec 2026"
         },
         {
-          "title": "Energie Steiermark startet Bau des H2-Hub Bergla für grünen Wasserstoff - Wirtschaftszeit",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM2t0RWgyNGtSeHBySXhhZWxKTjR5SmVmTl9JdEJLcEw2dWdsbFNtRWp1VXhIRXUzMW9YWmpQUWxIallYdFhQdFUzRlN4RGlIc05nWVhsSlk3cXQ1UVdxZkx6cWpRWkdwQk5qcjJhbXRFS1Y5NjB5QXFCd3g3X0tfWWVGcVk3bVZIdFFBNFBvTXljeUl5X0RvaUhCbHk3M1Q1bkhtbWRuTWZheUI5eVlN?oc=5",
-          "source": "Wirtschaftszeit",
-          "date": "9. Dec 2026"
-        },
-        {
           "title": "Energie Steiermark: Neues Kunden-Center in Leibnitz - austria.com",
           "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZktCMUJuWUh1b2tpWHQ2T2tjV0lEcnJvR09YU2h6dXItR0VqSnphLVNqaXN3NHNTc0YxSTBRRWhjTlhVWmR3Mkd0UWtLb1RiNHl1bGEwclZwQUp0dVhWdVZxLVdSYXdvRlE3d1RDV1EybmpVOXA4LWVFSnZuMWJaRWlRNDRnOGRTaGVFOEQ5QVZXZ3BUdWF1aHRzLU95Qk45OXZtcDc3cXFFZw?oc=5",
           "source": "austria.com",
           "date": "10. Dec 2026"
+        },
+        {
+          "title": "Energie Steiermark startet Bau des H2-Hub Bergla für grünen Wasserstoff - Wirtschaftszeit",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM2t0RWgyNGtSeHBySXhhZWxKTjR5SmVmTl9JdEJLcEw2dWdsbFNtRWp1VXhIRXUzMW9YWmpQUWxIallYdFhQdFUzRlN4RGlIc05nWVhsSlk3cXQ1UVdxZkx6cWpRWkdwQk5qcjJhbXRFS1Y5NjB5QXFCd3g3X0tfWWVGcVk3bVZIdFFBNFBvTXljeUl5X0RvaUhCbHk3M1Q1bkhtbWRuTWZheUI5eVlN?oc=5",
+          "source": "Wirtschaftszeit",
+          "date": "9. Dec 2026"
         },
         {
           "title": "Viele Stimmen der Nächstenliebe: Energie Steiermark und Schulen helfen in Notlagen - Kleine Zeitung",
@@ -45,16 +45,16 @@
           "date": "9. Dec 2026"
         },
         {
+          "title": "Heizkosten: Der kalte Dezember lässt die Heizungen der Steirer glühen - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMUlyYkhfdFpfd0k0Q2pjTjJKanVCc21Lb3dNd2Q2Uzg4QVhIeExyS05sVHhUdVN2UjhhdHBKTVZKVnNtSkFobzNKTFBSMGtjX2xhaDdxOS11Qzg1QWROWFhFWTA3QzRFS0lMT1JnR2NhaW4zZUZuOXhxZVl3UXRCcGNkaTYzSFJHQk43cGZtaENCcGZ3d1lWWi0zR1FuNXNKbWUwbFJyalE?oc=5",
+          "source": "Kleine Zeitung",
+          "date": "11. Dec 2026"
+        },
+        {
           "title": "O‘zapft wird: OMV startet Tiefenbohrung im Südosten von Graz - Kleine Zeitung",
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR1p0UkFaY2ptRThoc2p1aUE4RmtBbWFrSEtDbllITENhcmFIQ3VvdEF4Q2ZvMWR2RUgxeFV5UjVSbVJLclFIZEV0ay1nNzM3VTB1dExjRVpXMTJuNjV3Q1d5bTk1ZWxhcFdVVWEzd0YtTjNkM29laHhQanUxY1lKbFZ3UjNDYjMzWE9UOXA1Ri1feGM2NG1ScWlmT0lCR2hIQi0zbmJOUnE?oc=5",
           "source": "Kleine Zeitung",
           "date": "5. Dec 2026"
-        },
-        {
-          "title": "Energiewende in Weiz: So sichern steirische Betriebe ihre Energieversorgung ab - MeinBezirk.at",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVFpONjZfcFRCcHItOTFIWER2b2xDVkhsb2RIVlM5Ry1EZ1N0d3NBRXg1VVExVzV6N1FOWVhRRS1sOGtZNjF2bmVvZmZscC10LWpoQzFMX2M0VXBLX1RieEVhQmZKbTNPay1ra0JIdGlVYVFIZ1dXX00ydHhTVTdpU1NPQzBTd0lWc1pHU1pTSlI5cmRQNzNBVmZkb0hTS3JCZ29UZUdfc1V2Mk9XTHc?oc=5",
-          "source": "MeinBezirk.at",
-          "date": "8. Dec 2026"
         }
       ]
     },
@@ -62,7 +62,7 @@
       "label": "Wohnbau & Wohnförderung",
       "icon": "🏠",
       "color": "#c8102e",
-      "summary": "Die Steiermark investiert verstärkt in leistbares Wohnen, wie die Förderung von 743.000 Euro im Bezirk Deutschlandsberg und die Fertigstellung neuer Wohnungen in St. Georgen am Kreischberg zeigen. Gleichzeitig werden Wohnqualitätsstandards wie angemessene Heizung durchgesetzt, um die Lebensbedingungen von Mietern zu verbessern.",
+      "summary": "Die Steiermark investiert verstärkt in leistbares Wohnen, wie die Förderung von 743.000 Euro im Bezirk Deutschlandsberg und die Fertigstellung neuer Wohnungen in St. Georgen am Kreischberg zeigen. Dokumentationen wie „Mein Gemeindebau\" werfen dabei ein Schlaglicht auf die Bedeutung von sozialem Wohnbau für die Bevölkerung.",
       "items": [
         {
           "title": "Neue Wohnbauförderung: 743.000 Euro für leistbares Wohnen im Bezirk Deutschlandsberg - MeinBezirk.at",
@@ -77,10 +77,16 @@
           "date": "9. Dec 2026"
         },
         {
-          "title": "Mein Gemeindebau - Österreich (Dokumentation): Samstag, 12.12., 03:05, ATV - tele.at",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOXzNRQjFxck5rWWJGSGFuNGNBRUNaR0czcVFzV0JPc19WVHdRSVJZbF9aTy1qMWM0LVBXUElPZkdPdnFaNWFQRDdHd0JOMXhxRk16Yk5pZVVtM0swbWhlQzh1TW9CaVdNbk1xVkZkYlJrUzZVTVh0TWNPWHVzV0dLWWdB?oc=5",
+          "title": "Mein Gemeindebau - Österreich (Doku) - tvheute.at",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNX2J1ZW1ZVjZDTE9iT2pqQW1xM3BLSnAwOGtpdFlqY3NkZ21rbWV3RWMzay1pQzU3eWl5Qkl0UTlTcWxFUVE4TkM1ZnI5ck03SWFnUGIwQmRsQlhHRGp6VzdjV28xZFRBcVNiY1U4UEZ1YzB3bnc2c09yQkIxQVJnNkRQMUJETEFKaWw1UG5n?oc=5",
+          "source": "tvheute.at",
+          "date": "8. Dec 2026"
+        },
+        {
+          "title": "Mein Gemeindebau - Österreich (Dokumentation): Samstag, 12.12., 11:50, ATV - tele.at",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORW9xOXZhQlQxMlZldFQxbTFJbnJmeklVTWVLeHNpRGl4M3luWkFFeHhielRsblZKX3plcl9DQlpGdWtxN1lfdENnV21SZ2NqWTZpT0FraUw1NXRIa25URUpIY1pmTUwtVElJeGQ2Y0FCNGFYbjlEZEJSelFaYmtnN1lB?oc=5",
           "source": "tele.at",
-          "date": "11. Dec 2026"
+          "date": "12. Dec 2026"
         },
         {
           "title": "Baustart für größte industrielle Wasserstoff-Anlage der Steiermark - immofokus.at",
@@ -106,20 +112,8 @@
       "label": "Technik & Normung",
       "icon": "🔧",
       "color": "#003399",
-      "summary": "Die Ortweinschule Graz, eine renommierte Bildungseinrichtung für Bautechnik, feierte mit ihrem Maturaball ein erfolgreiches Schuljahr und würdigte gleichzeitig 150 Jahre Ausbildungsgeschichte in einer neuen Museumsausstellung. Aktuelle Herausforderungen in der österreichischen Baubranche liegen in der Komplexität von Gebäudetyp E, der Berechnung des Whole Life Carbon bis 2028 sowie der Optimierung des Haushaltsstromverbrauchs nach modernen Effizienzstandards.",
+      "summary": "Die österreichische Bauwirtschaft steht vor der Herausforderung, komplexere Anforderungen wie die Whole Life Carbon-Bilanzierung bis 2028 umzusetzen, während gleichzeitig vereinfachte Bauweisen wie der Gebäudetyp E in der praktischen Anwendung an ihre Grenzen stoßen. Der Fokus auf Nachhaltigkeit und Energieeffizienz erfordert ein Umdenken bei Haushaltsstromverbräuchen und technischen Planungsprozessen, die über traditionelle Baustandards hinausgehen.",
       "items": [
-        {
-          "title": "Bildergalerie: Ortweinschule Bautechnik feierte eine Maturaball der Extraklasse - MeinBezirk.at",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOR2dFb1hlckx1WVJVR1hhNm1LWm9rdjl6UEtORElxLTJad3R1N3M4RUpuUldpc094SVRXRHhEOWZZTVl4cS1KNmNOVS1WVm5ZS21yZl9qZ1hRc0dpVEdaQ2VBTXhZdGwtb09UYnNkb3hoV2h6bmV2ODRfV2E4U2FMWGVOb09iZEtmUU5aUnN4enMzR1ExVDBTbUFXcXpUME9BWkRlaG45NF9rZjhUMlVnVl8tQkJDWlltQTJudjduczNaVmxwSTZGeA?oc=5",
-          "source": "MeinBezirk.at",
-          "date": "5. Dec 2026"
-        },
-        {
-          "title": "Die Bautechniker zeigten auch am Tanzparkett Präzision - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSDZaSGJyR3A3Vi1vNUh2d1hDM3VBSm8wYzg1RGkxYzJyU0NLQmlxT2o4YV9oZEZ2TmpfbGltd1BZdUNGcTlPdE5xV0VSS25YSmFGalIwRmNKVmVuYXRRby1FNXAtSjFxR1YtNWJRb2RfLWhNNUVyTV9VclkteHZSNkNvNnpjQUl5TDZTVFg0ZHVWRTd0dmV4YTFWZWh6VDNYN2lV?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "5. Dec 2026"
-        },
         {
           "title": "Graz Museum feiert 150 Jahre Ortweinschule mit neuer Ausstellung - Kleine Zeitung",
           "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUWZQVUhYd2ZkZ3RXQk1UTUVLZU9yaHRSZUJsR3dPU0JsUjBQTTltbW1aWDY0VVhveXdySG94Z0VTdU95MFpxdW5CU1BzeFRacUtfa1RXRXMzaU1qUU9UTjBna1FUX3BGN1B6RTdRR3hkVjJsaG9mZGhvSG9EcTltaFBXZ2V2MGRUQ0cweFhDZXYtcHp3ejFZWFJXYV9pb3piT1BsUzItclZBWWtEbXZv?oc=5",
@@ -150,25 +144,19 @@
       "label": "Klimaschutz & Nachhaltigkeit",
       "icon": "🌿",
       "color": "#1a6b3c",
-      "summary": "Die Steiermark setzt auf mehreren Ebenen zur CO₂-Reduktion an: Mit einem 25-Millionen-Euro-Wasserstoffprojekt wird die größte industrielle Wasserstoffanlage des Bundeslandes realisiert, während gleichzeitig Forschungen an der Uni Graz den CO₂-Fußabdruck regionaler Produkte wie Honig transparent machen. Darüber hinaus wird Klimaschutz durch Bildungsmaßnahmen wie 116 neue Schulbücher in den Alltag von Kindern integriert, um Nachhaltigkeit von Grund auf zu verankern.",
+      "summary": "Die Steiermark setzt mit dem Bau der größten industriellen Wasserstoff-Anlage ein wichtiges Zeichen für die Dekarbonisierung der Industrie und die Nutzung grüner Energieträger. Gleichzeitig tragen Forschungsarbeiten der Uni Graz zur Transparenz von Klimaauswirkungen bei, indem sie den CO₂-Fußabdruck von Produkten wie Honig berechnen und damit Verbraucher und Produzenten für nachhaltigere Entscheidungen sensibilisieren.",
       "items": [
+        {
+          "title": "Baustart für größte industrielle Wasserstoff-Anlage der Steiermark - immofokus.at",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRWVtUlRUVzRhdG5Mb2xEX1hNa0lOdFNGcVROdmxoVmt1dGtQX2VlOHJ2cy1kSjhkX0RaSnVDVHd4SkNfUXpvLXpiOU9FYllVN3pSc2VBcVNNMDhuRTRUU01yODNiaGFlTE1JS1NEVkV4RTQ1cnZ6Yk1VM3VGb2tDd1I1aHBkLTZCSzBPZDd4V0l6bGNwSzdJ?oc=5",
+          "source": "immofokus.at",
+          "date": "10. Dec 2026"
+        },
         {
           "title": "Klimabilanz: Uni Graz-Forscher berechnen CO₂-Fußabdruck von österreichischem Honig - MeinBezirk.at",
           "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWi1hcG9NM0Zwcm9Pb1RmU0hTNklyU3dzNG01THJpektWM2h3cTZVLV9hM0hoNVpPRWxqYVh5NGx1NF83M3p3VlAxaDF5eFBXTy1BYzJtVFlzZjNhdEFOUmFCV1lzdnJJS1QyVG1ONkFMRHhyTEpOY3lFOC16V3ZVT01FLVZFaUpzdnFVMUEtR3U0XzlsMnRLcTM2Vm5aUDM4S3ZpbXk1dkk5Q0JBZEVmcmQtUkQ4YW8tRFA1TUJyZndaOEx3?oc=5",
           "source": "MeinBezirk.at",
           "date": "11. Dec 2026"
-        },
-        {
-          "title": "25 Mio. Euro-Projekt: Baustart für größte industrielle Wasserstoff-Anlage der Steiermark - OTS.at",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPY1I5OWl5T0xNcmhXWkxsN203cTY1NmJsckxMU1Y0U1VERzd3YW5HUThsOUkwcXl6N2d1WTJQT3REaUFiVERYOFVhZDRKT2VwbzZNcG5MNENIRzNEbDRYOWJ4b2JEVE0yWkc2dkZsclBXV29sQnhQYUFkTkZEaVNNUnFvR2hhUGNJQ2VyRlR2U0hlNV9sbzFGWDNDUmY5WmhUVHhra055NGsyYVo4b0dHWkVSbXN2U3gwdGZfTmxVUmJtYXlVWUlXYUxCaG45TG9jYVVjdk80My0yT0kycDY0?oc=5",
-          "source": "OTS.at",
-          "date": "9. Dec 2026"
-        },
-        {
-          "title": "Klimaschutz in Schulen: 116 neue Bücher geben Antworten auf Fragen, die Kinder beschäftigen - MeinBezirk.at",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQnM2aGI0QkVSNWJIT3lKMFRMdi1WaTFtMFdtMGJCNlFNaDE4aldYX3VhZlNPcmtBaHlJa194Mm5Sc3c0dGxKdTBUdWNBMEhxbXo2cG9NUF9nM1gxeUhBODlycG5JMUxQZWhHRWFsNW9HTWRnMGExYWtLSnVRRTBadGh0cW5xNmNQOEZDRW93TXR5Y21zYzFJdm1sV092TFBMa1U3SDhxOHFiZFV5TnZwMy1nbVE0REJIY0VpVnpicngyTUFGU2p5S0I3MA?oc=5",
-          "source": "MeinBezirk.at",
-          "date": "10. Dec 2026"
         }
       ]
     },
@@ -176,7 +164,7 @@
       "label": "Förderungen",
       "icon": "💶",
       "color": "#7b4f12",
-      "summary": "Die Steiermark fördert leistbares Wohnen durch neue Wohnbauförderungen wie die 743.000 Euro für den Bezirk Deutschlandsberg, wobei bereits realisierte Projekte wie neue Wohnungen in St. Georgen am Kreischberg übergeben wurden. Zusätzlich gibt es Diskussionen über mögliche Bundesförderungen wie ein Comeback des Klimabonus zur Unterstützung von Bürgern im Energiebereich.",
+      "summary": "Die Steiermark investiert verstärkt in leistbares Wohnen, wie die Bereitstellung von 743.000 Euro Wohnbauförderung im Bezirk Deutschlandsberg und die Fertigstellung neuer Wohnungen in St. Georgen am Kreischberg zeigen. Diese Maßnahmen unterstreichen das Engagement für die Schaffung von bezahlbarem Wohnraum in der Region.",
       "items": [
         {
           "title": "Neue Wohnbauförderung: 743.000 Euro für leistbares Wohnen im Bezirk Deutschlandsberg - MeinBezirk.at",
@@ -189,12 +177,6 @@
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPa1dZNlZrbmVlMjhUOWpKT2tyWWt4OHZZZUN6WVBXVGtkRGJUREYwUHJQMFNxeHY2LWotTWppX0RzNFBXajc3VjZmRTlSNU9PTlhqeUJqUU5KeGVKUUJBRjhkUWdRWGY1a1k4X25qR3lRRFZpSVI2RGZzWUZ0SXhZR3NERW4xUXdjYnllVUVTckpZS1JDX2JvYjhTVWF2MW1oQXlRLUFta2o?oc=5",
           "source": "MeinBezirk.at",
           "date": "9. Dec 2026"
-        },
-        {
-          "title": "E-Mails in Umlauf - Steht Klimabonus tatsächlich vor einem Comeback? - Kronen Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1xQTB4bFBnaC1GUUFDcHZEQVBBMGlKaGVRalFHTGR6MVJkeHdqR1A1cXFuY1hTbEZuRFhENkZyeWFzUQ?oc=5",
-          "source": "Kronen Zeitung",
-          "date": "10. Dec 2026"
         }
       ]
     }
