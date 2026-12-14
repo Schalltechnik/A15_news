@@ -1,23 +1,17 @@
 {
-  "generated": "13. December 2026, 15:54 UTC",
+  "generated": "14. December 2026, 17:17 UTC",
   "ai_provider": "Claude Haiku 4.5",
   "categories": {
     "energie": {
       "label": "Energie & Energiewende",
       "icon": "⚡",
       "color": "#1a5c38",
-      "summary": "Die Steiermark treibt ihre Energiewende durch ein 25-Millionen-Euro-Projekt zur Errichtung der größten industriellen Wasserstoff-Produktionsanlage des Bundeslandes voran, während lokale Betriebe und Energieversorger gleichzeitig an Lösungen zur Sicherung der Energieversorgung und Reduktion von Heizkosten arbeiten. Neben infrastrukturellen Investitionen in erneuerbare Energieträger engagiert sich die Energie Steiermark auch durch soziale Initiativen und die Expansion ihrer Kundenservices, um die Bevölkerung bei der Bewältigung der Energieherausforderungen zu unterstützen.",
+      "summary": "Die Steiermark treibt ihre Energiewende durch Großprojekte wie den Bau der größten Wasserstoff-Produktionsanlage voran und stärkt gleichzeitig ihre Infrastruktur durch neue Kundenservices der Energie Steiermark. Parallel dazu beschäftigen sich steirische Betriebe und Gemeinden intensiv mit Energieeffizienz und alternativen Versorgungslösungen, um Heizkosten zu senken und die Energieversorgung langfristig zu sichern.",
       "items": [
         {
           "title": "Bau der größten Wasserstoff-Anlage gestartet - steiermark.ORF.at",
           "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9id0dmRkRYMHRGQUVaYjJNbWQ2ZXZfbUJWX2RBZ0c0dm9pQS1hajN3OGg5cVdfZmxEUFJUS05uOGMwNlEyMldub0t5TUJQQ09keHBkbw?oc=5",
           "source": "steiermark.ORF.at",
-          "date": "9. Dec 2026"
-        },
-        {
-          "title": "25 Mio. Euro-Projekt: Baustart für größte industrielle Wasserstoff-Anlage der Steiermark - OTS.at",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPY1I5OWl5T0xNcmhXWkxsN203cTY1NmJsckxMU1Y0U1VERzd3YW5HUThsOUkwcXl6N2d1WTJQT3REaUFiVERYOFVhZDRKT2VwbzZNcG5MNENIRzNEbDRYOWJ4b2JEVE0yWkc2dkZsclBXV29sQnhQYUFkTkZEaVNNUnFvR2hhUGNJQ2VyRlR2U0hlNV9sbzFGWDNDUmY5WmhUVHhra055NGsyYVo4b0dHWkVSbXN2U3gwdGZfTmxVUmJtYXlVWUlXYUxCaG45TG9jYVVjdk80My0yT0kycDY0?oc=5",
-          "source": "OTS.at",
           "date": "9. Dec 2026"
         },
         {
@@ -54,7 +48,7 @@
           "title": "Gemeinde unter Schock - Tod durch Notstromgerät: Paar stirbt in Haus - Kronen Zeitung",
           "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1aLXRXSFNNRWZEU19qTDU4Y1cyaGluY00zYnNTRTFScVpadU03ZjdJbHhSd3BVTVp1MEVHaUo5bXpKdTZyQUZF?oc=5",
           "source": "Kronen Zeitung",
-          "date": "13. Dec 2026"
+          "date": "14. Dec 2026"
         }
       ]
     },
@@ -62,7 +56,7 @@
       "label": "Wohnbau & Wohnförderung",
       "icon": "🏠",
       "color": "#c8102e",
-      "summary": "Die Steiermark investiert verstärkt in leistbares Wohnen durch neue Förderungsprogramme, wie die 743.000 Euro für den Bezirk Deutschlandsberg und die Fertigstellung neuer Wohnungen in St. Georgen am Kreischberg zeigen. Allerdings warnen Sozialträger vor den steigenden Wohnkosten, die zunehmend zur Belastung für einkommensschwache Haushalte werden.",
+      "summary": "Die Steiermark investiert verstärkt in leistbares Wohnen, wie die Förderung von 743.000 Euro im Bezirk Deutschlandsberg und die Fertigstellung neuer Wohnungen in St. Georgen am Kreischberg zeigen. Gleichzeitig warnen Sozialträger vor steigenden Wohnkosten, die zunehmend zum Problem für einkommensschwache Haushalte werden.",
       "items": [
         {
           "title": "Neue Wohnbauförderung: 743.000 Euro für leistbares Wohnen im Bezirk Deutschlandsberg - MeinBezirk.at",
@@ -77,16 +71,22 @@
           "date": "9. Dec 2026"
         },
         {
-          "title": "Mein Gemeindebau - Österreich (Doku) - tvheute.at",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNX2J1ZW1ZVjZDTE9iT2pqQW1xM3BLSnAwOGtpdFlqY3NkZ21rbWV3RWMzay1pQzU3eWl5Qkl0UTlTcWxFUVE4TkM1ZnI5ck03SWFnUGIwQmRsQlhHRGp6VzdjV28xZFRBcVNiY1U4UEZ1YzB3bnc2c09yQkIxQVJnNkRQMUJETEFKaWw1UG5n?oc=5",
-          "source": "tvheute.at",
-          "date": "8. Dec 2026"
+          "title": "Mein Gemeindebau - Österreich (Dokumentation): Freitag, 11.12., 01:30, ATV - tele.at",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVjlvNC00dXdNMWhSN2dXWXB6SUliRXZsVGNzM3hEMV9PQUNUbHUxWWsxbDBqaVdvdUpMNm5XRkhSRV85NFBQR1FGOVlOb1BRbTIyWldxWWFnU2RvYnBzUzZrRDVQMXBvUmFENWppZ2JVUlZKU3pYeDBUY01waHVCdDJB?oc=5",
+          "source": "tele.at",
+          "date": "10. Dec 2026"
         },
         {
           "title": "20 Jahre Brauchtum – Krampuslauf-Premiere: Erster Krampus- und Perchtenlauf in St. Michael in Obersteiermark - MeinBezirk.at",
           "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcy01bUFGM1ZNZzktbVowUk94cnN6c2FCQWhGbHBqR3FzZ0Z3N1FIX3BCTHJ4T0h5SnY4RXpteUtCWU1JMkdXLVplTzA3ODN0RHRDSDJ6eUN5SmN4ZTdya3hReDBrZ2FOYm9UeXJ2U0puSXA2RjdicV9XaWlVSHZGWDRBZGcxN3R0T2Ywbm5PM3FYM1FNdGJNcDBVTTlfSm9jeHBjLXNUOTN1Xzc4X2kzS05DZ0dwR1FBWldHZVIyS0JsNGtzemh2OFN6R3ZNUQ?oc=5",
           "source": "MeinBezirk.at",
           "date": "9. Dec 2026"
+        },
+        {
+          "title": "Mein Gemeindebau - Österreich (Doku) - tvheute.at",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNX2J1ZW1ZVjZDTE9iT2pqQW1xM3BLSnAwOGtpdFlqY3NkZ21rbWV3RWMzay1pQzU3eWl5Qkl0UTlTcWxFUVE4TkM1ZnI5ck03SWFnUGIwQmRsQlhHRGp6VzdjV28xZFRBcVNiY1U4UEZ1YzB3bnc2c09yQkIxQVJnNkRQMUJETEFKaWw1UG5n?oc=5",
+          "source": "tvheute.at",
+          "date": "14. Dec 2026"
         },
         {
           "title": "Sozialhilfe: Träger warnen vor hohen Wohnkosten - ORF ON",
@@ -100,7 +100,7 @@
       "label": "Technik & Normung",
       "icon": "🔧",
       "color": "#003399",
-      "summary": "Die Ortweinschule in Graz blickt auf 150 Jahre Geschichte zurück und würdigt dies mit einer neuen Ausstellung im Museum. Bei der Planung von Gebäudetyp E zeigt sich, dass vermeintlich einfacheres Bauen in der Praxis erhebliche Komplexität mit sich bringt.",
+      "summary": "Die Ortweinschule in Graz blickt auf 150 Jahre Geschichte zurück und würdigt dies mit einer neuen Ausstellung im Museum. Bei Gebäudetyp E zeigt sich, dass vereinfachte Bauvorschriften in der Praxis zu komplexeren Herausforderungen führen als erhofft.",
       "items": [
         {
           "title": "Graz Museum feiert 150 Jahre Ortweinschule mit neuer Ausstellung - Kleine Zeitung",
@@ -120,39 +120,20 @@
       "label": "Klimaschutz & Nachhaltigkeit",
       "icon": "🌿",
       "color": "#1a6b3c",
-      "summary": "Forscher der Universität Graz analysieren die Klimabilanz von österreichischem Honig, um den CO₂-Fußabdruck dieses Produkts transparent zu machen. Gleichzeitig werden Schulen mit 116 neuen Büchern ausgestattet, die Kindern wissenschaftlich fundierte Antworten zu Klimaschutz und Nachhaltigkeit vermitteln.",
-      "items": [
-        {
-          "title": "Klimabilanz: Uni Graz-Forscher berechnen CO₂-Fußabdruck von österreichischem Honig - MeinBezirk.at",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWi1hcG9NM0Zwcm9Pb1RmU0hTNklyU3dzNG01THJpektWM2h3cTZVLV9hM0hoNVpPRWxqYVh5NGx1NF83M3p3VlAxaDF5eFBXTy1BYzJtVFlzZjNhdEFOUmFCV1lzdnJJS1QyVG1ONkFMRHhyTEpOY3lFOC16V3ZVT01FLVZFaUpzdnFVMUEtR3U0XzlsMnRLcTM2Vm5aUDM4S3ZpbXk1dkk5Q0JBZEVmcmQtUkQ4YW8tRFA1TUJyZndaOEx3?oc=5",
-          "source": "MeinBezirk.at",
-          "date": "11. Dec 2026"
-        },
-        {
-          "title": "Klimaschutz in Schulen: 116 neue Bücher geben Antworten auf Fragen, die Kinder beschäftigen - MeinBezirk.at",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQnM2aGI0QkVSNWJIT3lKMFRMdi1WaTFtMFdtMGJCNlFNaDE4aldYX3VhZlNPcmtBaHlJa194Mm5Sc3c0dGxKdTBUdWNBMEhxbXo2cG9NUF9nM1gxeUhBODlycG5JMUxQZWhHRWFsNW9HTWRnMGExYWtLSnVRRTBadGh0cW5xNmNQOEZDRW93TXR5Y21zYzFJdm1sV092TFBMa1U3SDhxOHFiZFV5TnZwMy1nbVE0REJIY0VpVnpicngyTUFGU2p5S0I3MA?oc=5",
-          "source": "MeinBezirk.at",
-          "date": "10. Dec 2026"
-        }
-      ]
+      "summary": "Keine aktuellen Meldungen der letzten 7 Tage gefunden.",
+      "items": []
     },
     "foerderungen": {
       "label": "Förderungen",
       "icon": "💶",
       "color": "#7b4f12",
-      "summary": "Die Steiermark fördert leistbares Wohnen durch neue Wohnbauförderungen wie die 743.000 Euro für den Bezirk Deutschlandsberg, wobei bereits realisierte Projekte wie in St. Georgen am Kreischberg übergeben wurden. Zusätzlich gibt es Diskussionen über eine mögliche Rückkehr des Klimabonus als Bundesfördermaßnahme.",
+      "summary": "Die Steiermark vergibt neue Wohnbauförderungen in Höhe von 743.000 Euro zur Schaffung leistbaren Wohnraums im Bezirk Deutschlandsberg. Parallel dazu gibt es Spekulationen über eine mögliche Rückkehr des Klimabonus als Bundesfördermaßnahme im Energiebereich.",
       "items": [
         {
           "title": "Neue Wohnbauförderung: 743.000 Euro für leistbares Wohnen im Bezirk Deutschlandsberg - MeinBezirk.at",
           "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLVNSUHFyaDRUdGFMeTkwQ3ZzLXNEaWY1Z2cxNFpHM3V2dllOVklIaEh4cE1RV01wMlZYbXdZZkpUUm1vVmdpQkpVYW40THQtUE5vcjNXcUZGYnp2M09fTXFhRjhsLVBYdHJOWlJDV1RYM1cxeWItOEExZFByS3FUa0FNMDRaUGpvaU42V1FQN1dNRzZYcENSMW1WR0dNMi02aE9JLUd6UkVzbjlpV0RTazE5T0s4eFhrMGo5Nm1FRTE?oc=5",
           "source": "MeinBezirk.at",
           "date": "8. Dec 2026"
-        },
-        {
-          "title": "Leistbares Wohnen realisiert: Neue Wohnungen in St. Georgen am Kreischberg übergeben - MeinBezirk.at",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPa1dZNlZrbmVlMjhUOWpKT2tyWWt4OHZZZUN6WVBXVGtkRGJUREYwUHJQMFNxeHY2LWotTWppX0RzNFBXajc3VjZmRTlSNU9PTlhqeUJqUU5KeGVKUUJBRjhkUWdRWGY1a1k4X25qR3lRRFZpSVI2RGZzWUZ0SXhZR3NERW4xUXdjYnllVUVTckpZS1JDX2JvYjhTVWF2MW1oQXlRLUFta2o?oc=5",
-          "source": "MeinBezirk.at",
-          "date": "9. Dec 2026"
         },
         {
           "title": "E-Mails in Umlauf - Steht Klimabonus tatsächlich vor einem Comeback? - Kronen Zeitung",
