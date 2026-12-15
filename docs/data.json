@@ -1,12 +1,12 @@
 {
-  "generated": "14. December 2026, 17:17 UTC",
+  "generated": "15. December 2026, 21:34 UTC",
   "ai_provider": "Claude Haiku 4.5",
   "categories": {
     "energie": {
       "label": "Energie & Energiewende",
       "icon": "⚡",
       "color": "#1a5c38",
-      "summary": "Die Steiermark treibt ihre Energiewende durch Großprojekte wie den Bau der größten Wasserstoff-Produktionsanlage voran und stärkt gleichzeitig ihre Infrastruktur durch neue Kundenservices der Energie Steiermark. Parallel dazu beschäftigen sich steirische Betriebe und Gemeinden intensiv mit Energieeffizienz und alternativen Versorgungslösungen, um Heizkosten zu senken und die Energieversorgung langfristig zu sichern.",
+      "summary": "Die Steiermark treibt ihre Energiewende durch den Bau der größten Wasserstoff-Produktionsanlage des Landes voran und stärkt gleichzeitig ihre Energieeffizienz durch intelligente Steuerungssysteme und sinkende Gasverbräuche. Energie Steiermark erweitert zudem seine Kundenbetreuung und unterstützt Haushalte in Notlagen, während die Herausforderungen steigender Heizkosten in den kalten Monaten die Bevölkerung belasten.",
       "items": [
         {
           "title": "Bau der größten Wasserstoff-Anlage gestartet - steiermark.ORF.at",
@@ -27,6 +27,12 @@
           "date": "9. Dec 2026"
         },
         {
+          "title": "Aus für ORF-Landesabgabe beschlossen - steiermark.ORF.at",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZbmhRNkU5ZktZV0VpelB2NDFoZ2J5cV9tOXBXLU5IZDR6QmJUS1Z0Vm9xaG5LTkxEZURWR3VkdUhWM3VMWEJYRDhpQlI4SEpNYV9WNg?oc=5",
+          "source": "steiermark.ORF.at",
+          "date": "15. Dec 2026"
+        },
+        {
           "title": "Baustart für größte Wasserstoff-Produktionsanlage der Steiermark - Kleine Zeitung",
           "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSGJRVmFhRWFiQ0ZwaFExc2pucnVGamo3b0VLMlFKYndfd0stOEV3VDdDX0ZUSU5Qd3M5RmFVTWh0aGFFUERfSVBheHZTUFdoMmZvQ005aEJqUnNDeVNXeTlBbnJkQ3RqZEgtNkhVR0Y3QVJuRWxoXzU4SHRWTDVkSk8zM3JiellsQXdXTVFWLWJxVzU2ZkJxQ1huSHpHZWs0UGZxU0Z2SE5KRW1ydFg1ZlRCSQ?oc=5",
           "source": "Kleine Zeitung",
@@ -39,16 +45,16 @@
           "date": "11. Dec 2026"
         },
         {
-          "title": "Energiewende in Weiz: So sichern steirische Betriebe ihre Energieversorgung ab - MeinBezirk.at",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVFpONjZfcFRCcHItOTFIWER2b2xDVkhsb2RIVlM5Ry1EZ1N0d3NBRXg1VVExVzV6N1FOWVhRRS1sOGtZNjF2bmVvZmZscC10LWpoQzFMX2M0VXBLX1RieEVhQmZKbTNPay1ra0JIdGlVYVFIZ1dXX00ydHhTVTdpU1NPQzBTd0lWc1pHU1pTSlI5cmRQNzNBVmZkb0hTS3JCZ29UZUdfc1V2Mk9XTHc?oc=5",
-          "source": "MeinBezirk.at",
-          "date": "8. Dec 2026"
-        },
-        {
           "title": "Gemeinde unter Schock - Tod durch Notstromgerät: Paar stirbt in Haus - Kronen Zeitung",
           "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1aLXRXSFNNRWZEU19qTDU4Y1cyaGluY00zYnNTRTFScVpadU03ZjdJbHhSd3BVTVp1MEVHaUo5bXpKdTZyQUZF?oc=5",
           "source": "Kronen Zeitung",
-          "date": "14. Dec 2026"
+          "date": "15. Dec 2026"
+        },
+        {
+          "title": "Energieeffizienz in Steiermark: Baumit setzt auf smarte Steuerung, Erdgasverbrauch sinkt deutlich - MeinBezirk.at",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYXY3R1RyMWZQZm83dUp0R1U2eDBKYzBieVBvOEUwZEpQWmR6NGVlOE5HcnVReWE3ckcxWGhwcmM5VElROFQ4UHR5aXNETS1vZzNWOWE1OWo4MzQ3Wk92VkhwT3hRbEx3MFFadE9tYi1USjlSYzYwckpDY1Q3elc0U3lneC1rbkdLMGRGM0sxS3JZc01IV2tGdjZ0VkhkMWFUQXJ2OVdSeHFnNDBJMHNxWVdHbzlFWXJncHNzTTRjcjRTc2gwS1Nn?oc=5",
+          "source": "MeinBezirk.at",
+          "date": "15. Dec 2026"
         }
       ]
     },
@@ -56,25 +62,19 @@
       "label": "Wohnbau & Wohnförderung",
       "icon": "🏠",
       "color": "#c8102e",
-      "summary": "Die Steiermark investiert verstärkt in leistbares Wohnen, wie die Förderung von 743.000 Euro im Bezirk Deutschlandsberg und die Fertigstellung neuer Wohnungen in St. Georgen am Kreischberg zeigen. Gleichzeitig warnen Sozialträger vor steigenden Wohnkosten, die zunehmend zum Problem für einkommensschwache Haushalte werden.",
+      "summary": "In der Steiermark entstehen kontinuierlich neue leistbare Wohnprojekte wie in St. Georgen am Kreischberg, während gleichzeitig etablierte Wohnbauinitiativen wie die Alpine-Kolonie in Trofaiach seit Jahrzehnten Bestand haben. Allerdings warnen Sozialträger vor den steigenden Wohnkosten, die zunehmend zum Problem für einkommensschwache Haushalte werden.",
       "items": [
         {
-          "title": "Neue Wohnbauförderung: 743.000 Euro für leistbares Wohnen im Bezirk Deutschlandsberg - MeinBezirk.at",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLVNSUHFyaDRUdGFMeTkwQ3ZzLXNEaWY1Z2cxNFpHM3V2dllOVklIaEh4cE1RV01wMlZYbXdZZkpUUm1vVmdpQkpVYW40THQtUE5vcjNXcUZGYnp2M09fTXFhRjhsLVBYdHJOWlJDV1RYM1cxeWItOEExZFByS3FUa0FNMDRaUGpvaU42V1FQN1dNRzZYcENSMW1WR0dNMi02aE9JLUd6UkVzbjlpV0RTazE5T0s4eFhrMGo5Nm1FRTE?oc=5",
-          "source": "MeinBezirk.at",
-          "date": "8. Dec 2026"
+          "title": "Alpine-Kolonie in Trofaiach: Ein Wohnbau mit Zukunft seit 1922 - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcDNXV3c1QmhNN2lOeWlWa0Z0MDhuZ0kybEpvUFhFSk4zVzFCOGs2bHlNMzlQdWgzdW5TVFYxd3lxWnVRanQ1R1BzVUxTTzdoTTQ1LWdyRjZmVWtVc3ZJVTFkN01vOTlYM01nSHNXaXJQWHVaRWRnOGJhX0xrZzdRbUJOaDF3QjZ5ZjBWUXNSNmM2QnlPVVlEX0lMenZrVnk0VF8zcVZxOGZCaVE?oc=5",
+          "source": "Kleine Zeitung",
+          "date": "15. Dec 2026"
         },
         {
           "title": "Leistbares Wohnen realisiert: Neue Wohnungen in St. Georgen am Kreischberg übergeben - MeinBezirk.at",
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPa1dZNlZrbmVlMjhUOWpKT2tyWWt4OHZZZUN6WVBXVGtkRGJUREYwUHJQMFNxeHY2LWotTWppX0RzNFBXajc3VjZmRTlSNU9PTlhqeUJqUU5KeGVKUUJBRjhkUWdRWGY1a1k4X25qR3lRRFZpSVI2RGZzWUZ0SXhZR3NERW4xUXdjYnllVUVTckpZS1JDX2JvYjhTVWF2MW1oQXlRLUFta2o?oc=5",
           "source": "MeinBezirk.at",
           "date": "9. Dec 2026"
-        },
-        {
-          "title": "Mein Gemeindebau - Österreich (Dokumentation): Freitag, 11.12., 01:30, ATV - tele.at",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVjlvNC00dXdNMWhSN2dXWXB6SUliRXZsVGNzM3hEMV9PQUNUbHUxWWsxbDBqaVdvdUpMNm5XRkhSRV85NFBQR1FGOVlOb1BRbTIyWldxWWFnU2RvYnBzUzZrRDVQMXBvUmFENWppZ2JVUlZKU3pYeDBUY01waHVCdDJB?oc=5",
-          "source": "tele.at",
-          "date": "10. Dec 2026"
         },
         {
           "title": "20 Jahre Brauchtum – Krampuslauf-Premiere: Erster Krampus- und Perchtenlauf in St. Michael in Obersteiermark - MeinBezirk.at",
@@ -100,7 +100,7 @@
       "label": "Technik & Normung",
       "icon": "🔧",
       "color": "#003399",
-      "summary": "Die Ortweinschule in Graz blickt auf 150 Jahre Geschichte zurück und würdigt dies mit einer neuen Ausstellung im Museum. Bei Gebäudetyp E zeigt sich, dass vereinfachte Bauvorschriften in der Praxis zu komplexeren Herausforderungen führen als erhofft.",
+      "summary": "Die Ortweinschule in Graz blickt auf 150 Jahre Geschichte zurück und würdigt dies mit einer neuen Ausstellung im Museum. Beim Klimaschutz im Bauwesen wird ein einheitlicher Regelrahmen ohne nationale Sonderwege gefordert, um faire Bedingungen für alle Beteiligten zu schaffen.",
       "items": [
         {
           "title": "Graz Museum feiert 150 Jahre Ortweinschule mit neuer Ausstellung - Kleine Zeitung",
@@ -109,10 +109,10 @@
           "date": "9. Dec 2026"
         },
         {
-          "title": "Gebäudetyp E: einfacher bauen ist kompliziert - Report Verlag",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5mcm05U00zbHZyRlJSeHVzRk1WMm9NNVZKd0dna2pZajhFOGtGelhsT0dDbU1ZWlRwOE91Rmw4bnprbUZpaWJuZkpDQjFyUjhPOWwxek9Nb2wzOWY2T1JEM2ExLUlydkMtNzdNZGFXdVhGb1lSeHo4c28zcw?oc=5",
+          "title": "Klimaschutz am Bau: Faire Spielregeln ohne Sonderwege - Report Verlag",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTThhb0NHRi1jd3dYZFktY2JTQ1NPb2luT0sweE1RV0NwUkhDR3Z5VWs1cGlDZW03dDFfaWtJdDluWHhZd0xvOXhGalFQZURXNlA2bmhJaEdfelRBWGZ6MnZPMUlyb0tkaGtzc29ZNTZMNXAwMG1WRnJCQ3NOanJpUDlGOFdod9IBlAFBVV95cUxOMV9OUW9waWlZaHpiSzdBWE15Q0hPNFFwQUJ6OHFDU0NROWEwaFZ2OFI1cXdPTVNVWUE1bTNtVEJYNUNGbUlpNVAwWEk3Z054WF8tTmZ0clNtVW1xd09ITHdVbzhZQmxqWVVJb3ZnUGlOeXhuZFdscmwwR3hCZXl2TjBlajdya3UxTUp5RE9QU3RpdFZn?oc=5",
           "source": "Report Verlag",
-          "date": "8. Dec 2026"
+          "date": "15. Dec 2026"
         }
       ]
     },
@@ -120,25 +120,38 @@
       "label": "Klimaschutz & Nachhaltigkeit",
       "icon": "🌿",
       "color": "#1a6b3c",
-      "summary": "Keine aktuellen Meldungen der letzten 7 Tage gefunden.",
-      "items": []
+      "summary": "Forscher der Universität Graz analysieren die Klimawirkung von österreichischem Honig durch Berechnung des CO₂-Fußabdrucks, um Nachhaltigkeit in der Imkerei zu verbessern. Im Bezirk Völkermarkt wird das langjährige Klimaprogramm nach über 15 Jahren unterbrochen, was einen Rückschlag für die regionale Klimaschutzarbeit darstellt.",
+      "items": [
+        {
+          "title": "Klimabilanz: Uni Graz-Forscher berechnen CO₂-Fußabdruck von österreichischem Honig - MeinBezirk.at",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWi1hcG9NM0Zwcm9Pb1RmU0hTNklyU3dzNG01THJpektWM2h3cTZVLV9hM0hoNVpPRWxqYVh5NGx1NF83M3p3VlAxaDF5eFBXTy1BYzJtVFlzZjNhdEFOUmFCV1lzdnJJS1QyVG1ONkFMRHhyTEpOY3lFOC16V3ZVT01FLVZFaUpzdnFVMUEtR3U0XzlsMnRLcTM2Vm5aUDM4S3ZpbXk1dkk5Q0JBZEVmcmQtUkQ4YW8tRFA1TUJyZndaOEx3?oc=5",
+          "source": "MeinBezirk.at",
+          "date": "11. Dec 2026"
+        },
+        {
+          "title": "Nach über 15 Jahren pausiert Klimaprogramm im Bezirk Völkermarkt - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObVY5dzdpS2VJZUgyUFpsbHVQSThrM29YVEM1aG1tbFhSUUZaWHdwYVdNdzRpQUI0UXkzV3dFbUFsTmwxVnVDRVZyWmdJOVRQaHZtZldSRTE1bE9JVnNTMENSZGdVcEM5MndTQnV4ZFRQYXRzVm40ajJ6SWdkOGE5T1lwc00tQjR3QmxGWVd6VGpiNm1KbzU2SVh1Z0RwZkt5RHM0Vjd6dThWQQ?oc=5",
+          "source": "Kleine Zeitung",
+          "date": "14. Dec 2026"
+        }
+      ]
     },
     "foerderungen": {
       "label": "Förderungen",
       "icon": "💶",
       "color": "#7b4f12",
-      "summary": "Die Steiermark vergibt neue Wohnbauförderungen in Höhe von 743.000 Euro zur Schaffung leistbaren Wohnraums im Bezirk Deutschlandsberg. Parallel dazu gibt es Spekulationen über eine mögliche Rückkehr des Klimabonus als Bundesfördermaßnahme im Energiebereich.",
+      "summary": "Die Niederösterreichische Wohnbauförderung hat in drei Jahren über 38.000 Wohneinheiten realisiert und zeigt damit die hohe Nachfrage nach geförderten Wohnprojekten in Österreich. Die Bundesförderung für effiziente Gebäude (BEG) unterstützt energetische Sanierungen und Neubauten mit hohen Effizienzstandards, um Klimaziele im Gebäudesektor zu erreichen.",
       "items": [
         {
-          "title": "Neue Wohnbauförderung: 743.000 Euro für leistbares Wohnen im Bezirk Deutschlandsberg - MeinBezirk.at",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLVNSUHFyaDRUdGFMeTkwQ3ZzLXNEaWY1Z2cxNFpHM3V2dllOVklIaEh4cE1RV01wMlZYbXdZZkpUUm1vVmdpQkpVYW40THQtUE5vcjNXcUZGYnp2M09fTXFhRjhsLVBYdHJOWlJDV1RYM1cxeWItOEExZFByS3FUa0FNMDRaUGpvaU42V1FQN1dNRzZYcENSMW1WR0dNMi02aE9JLUd6UkVzbjlpV0RTazE5T0s4eFhrMGo5Nm1FRTE?oc=5",
-          "source": "MeinBezirk.at",
-          "date": "8. Dec 2026"
+          "title": "NÖ-Wohnbauförderung: 38.669 Wohneinheiten in drei Jahren - Guten Tag Österreich",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLTNOSmUxZ2lUeEJNSFlUZkJYRTF1eEFIMzV1RlhscWNVTFdwUGtELUItZGZOUV9qMUtkY2FDejk3cW1MbFJHVFFjamxTSURNN211Rlh6ODYwbl90a3RvS3ppZVNFaDNpSGJGWkYwZXZGZEZGU3hoX1lLTGhNUDBqOF9WcEg2XzNFcGY0YldmYzdsOHM?oc=5",
+          "source": "Guten Tag Österreich",
+          "date": "15. Dec 2026"
         },
         {
-          "title": "E-Mails in Umlauf - Steht Klimabonus tatsächlich vor einem Comeback? - Kronen Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1xQTB4bFBnaC1GUUFDcHZEQVBBMGlKaGVRalFHTGR6MVJkeHdqR1A1cXFuY1hTbEZuRFhENkZyeWFzUQ?oc=5",
-          "source": "Kronen Zeitung",
+          "title": "Bundesförderung für effiziente Gebäude (BEG) - Öko-Zentrum NRW",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5UWgzQlpEZkVLSzJ3bUhIZmtzbzJjZUpKYzJYbGtRMVVraWxDRGIxRjdUbGQxQVItZGFVRURkcjZEaDlpUmNyZmFrU1lKTVJmbmNFV2JGVDA1Y2FsNTlv?oc=5",
+          "source": "Öko-Zentrum NRW",
           "date": "10. Dec 2026"
         }
       ]
