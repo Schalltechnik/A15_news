@@ -1,12 +1,12 @@
 {
-  "generated": "15. December 2026, 21:34 UTC",
+  "generated": "16. December 2026, 13:25 UTC",
   "ai_provider": "Claude Haiku 4.5",
   "categories": {
     "energie": {
       "label": "Energie & Energiewende",
       "icon": "⚡",
       "color": "#1a5c38",
-      "summary": "Die Steiermark treibt ihre Energiewende durch den Bau der größten Wasserstoff-Produktionsanlage des Landes voran und stärkt gleichzeitig ihre Energieeffizienz durch intelligente Steuerungssysteme und sinkende Gasverbräuche. Energie Steiermark erweitert zudem seine Kundenbetreuung und unterstützt Haushalte in Notlagen, während die Herausforderungen steigender Heizkosten in den kalten Monaten die Bevölkerung belasten.",
+      "summary": "Die Steiermark treibt ihre Energiewende durch den Bau der größten Wasserstoff-Produktionsanlage des Bundeslandes voran und stärkt gleichzeitig ihre Energieinfrastruktur durch neue Kundenservices und Effizienzmaßnahmen. Während Unternehmen wie Baumit durch intelligente Steuerungssysteme ihren Energieverbrauch senken, engagiert sich Energie Steiermark auch sozial in Notlagen und trägt damit zu einer nachhaltigen und solidarischen Energieversorgung bei.",
       "items": [
         {
           "title": "Bau der größten Wasserstoff-Anlage gestartet - steiermark.ORF.at",
@@ -39,16 +39,10 @@
           "date": "9. Dec 2026"
         },
         {
-          "title": "Heizkosten: Der kalte Dezember lässt die Heizungen der Steirer glühen - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMUlyYkhfdFpfd0k0Q2pjTjJKanVCc21Lb3dNd2Q2Uzg4QVhIeExyS05sVHhUdVN2UjhhdHBKTVZKVnNtSkFobzNKTFBSMGtjX2xhaDdxOS11Qzg1QWROWFhFWTA3QzRFS0lMT1JnR2NhaW4zZUZuOXhxZVl3UXRCcGNkaTYzSFJHQk43cGZtaENCcGZ3d1lWWi0zR1FuNXNKbWUwbFJyalE?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "11. Dec 2026"
-        },
-        {
           "title": "Gemeinde unter Schock - Tod durch Notstromgerät: Paar stirbt in Haus - Kronen Zeitung",
           "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1aLXRXSFNNRWZEU19qTDU4Y1cyaGluY00zYnNTRTFScVpadU03ZjdJbHhSd3BVTVp1MEVHaUo5bXpKdTZyQUZF?oc=5",
           "source": "Kronen Zeitung",
-          "date": "15. Dec 2026"
+          "date": "16. Dec 2026"
         },
         {
           "title": "Energieeffizienz in Steiermark: Baumit setzt auf smarte Steuerung, Erdgasverbrauch sinkt deutlich - MeinBezirk.at",
@@ -62,19 +56,13 @@
       "label": "Wohnbau & Wohnförderung",
       "icon": "🏠",
       "color": "#c8102e",
-      "summary": "In der Steiermark entstehen kontinuierlich neue leistbare Wohnprojekte wie in St. Georgen am Kreischberg, während gleichzeitig etablierte Wohnbauinitiativen wie die Alpine-Kolonie in Trofaiach seit Jahrzehnten Bestand haben. Allerdings warnen Sozialträger vor den steigenden Wohnkosten, die zunehmend zum Problem für einkommensschwache Haushalte werden.",
+      "summary": "Die steirische Wohnbauszene wird geprägt durch traditionsreiche Projekte wie die Alpine-Kolonie in Trofaiach, die seit über 100 Jahren Wohnraum schafft, während gleichzeitig Sozialträger vor den steigenden Wohnkosten warnen, die zunehmend zur Belastung für einkommensschwache Haushalte werden. Dokumentationen zum österreichischen Gemeindebau und konkrete Fälle von Wohnmängeln verdeutlichen die anhaltende Relevanz von leistbarem und qualitativem Wohnraum in der Region.",
       "items": [
         {
           "title": "Alpine-Kolonie in Trofaiach: Ein Wohnbau mit Zukunft seit 1922 - Kleine Zeitung",
           "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcDNXV3c1QmhNN2lOeWlWa0Z0MDhuZ0kybEpvUFhFSk4zVzFCOGs2bHlNMzlQdWgzdW5TVFYxd3lxWnVRanQ1R1BzVUxTTzdoTTQ1LWdyRjZmVWtVc3ZJVTFkN01vOTlYM01nSHNXaXJQWHVaRWRnOGJhX0xrZzdRbUJOaDF3QjZ5ZjBWUXNSNmM2QnlPVVlEX0lMenZrVnk0VF8zcVZxOGZCaVE?oc=5",
           "source": "Kleine Zeitung",
           "date": "15. Dec 2026"
-        },
-        {
-          "title": "Leistbares Wohnen realisiert: Neue Wohnungen in St. Georgen am Kreischberg übergeben - MeinBezirk.at",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPa1dZNlZrbmVlMjhUOWpKT2tyWWt4OHZZZUN6WVBXVGtkRGJUREYwUHJQMFNxeHY2LWotTWppX0RzNFBXajc3VjZmRTlSNU9PTlhqeUJqUU5KeGVKUUJBRjhkUWdRWGY1a1k4X25qR3lRRFZpSVI2RGZzWUZ0SXhZR3NERW4xUXdjYnllVUVTckpZS1JDX2JvYjhTVWF2MW1oQXlRLUFta2o?oc=5",
-          "source": "MeinBezirk.at",
-          "date": "9. Dec 2026"
         },
         {
           "title": "20 Jahre Brauchtum – Krampuslauf-Premiere: Erster Krampus- und Perchtenlauf in St. Michael in Obersteiermark - MeinBezirk.at",
@@ -93,6 +81,12 @@
           "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeU1hSXIycnZiTEp2VjdqNWtBM2hLSGpEc2dUelR4dVZrY1hTYXh5VC1JOEFOQ1JrMnFZX1RlYXlYVURwaFR4alR4WjNBcUY1OGx6WXhqXzhmY2xXZVlQbUo1c3RtcFljMzMtTmZlTG53bm40Q0g2TVlPNjRRRC1PM0E0blFvaGJZWlBBYmUySlZXdTdxWUM2US1WbUpTRi1MVHRkbTNWN2RkaWY1RmtyS1BNcmgzQVh4?oc=5",
           "source": "ORF ON",
           "date": "12. Dec 2026"
+        },
+        {
+          "title": "Gloggnitz: Kalte Wohnung führt nach MeinBezirk-Anfrage zu erledigten Arbeiten - Welt Stimme",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZ2luSHphX1BkNGxQbDJXSGdUTWRyNGljbVNvSVhMMzRNNS1fSGtHcWR2SnVIbnhiUkV6bVcyRkl6b29uVFd5d2RudzZEVUQ1U2lXMFowTC1zYVpyN0FYTWw4UUpTZkFSNi1xVUdZdE5HOXZnWHU3bUQzRzBCUVdCNk5LQnhpZE5IMzdTTEJrYWFiOG1jM1Vrci1fUk40THhmTTRmdTRXX3Jfb2VSbFlzQ3B4elFJWUxDTzl6X3B3MTc4Wm1peXNv?oc=5",
+          "source": "Welt Stimme",
+          "date": "11. Dec 2026"
         }
       ]
     },
@@ -100,14 +94,8 @@
       "label": "Technik & Normung",
       "icon": "🔧",
       "color": "#003399",
-      "summary": "Die Ortweinschule in Graz blickt auf 150 Jahre Geschichte zurück und würdigt dies mit einer neuen Ausstellung im Museum. Beim Klimaschutz im Bauwesen wird ein einheitlicher Regelrahmen ohne nationale Sonderwege gefordert, um faire Bedingungen für alle Beteiligten zu schaffen.",
+      "summary": "Die österreichische Bauwirtschaft fordert einheitliche Klimaschutzstandards ohne nationale Sonderwege, um faire Wettbewerbsbedingungen bei der Umsetzung von Nachhaltigkeitsvorgaben zu schaffen. Eine harmonisierte Regelung auf Basis der OIB-Richtlinien und EU-Vorgaben soll Planungssicherheit für Bauherren und Unternehmen gewährleisten und Mehrkosten durch unterschiedliche regionale Anforderungen vermeiden.",
       "items": [
-        {
-          "title": "Graz Museum feiert 150 Jahre Ortweinschule mit neuer Ausstellung - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUWZQVUhYd2ZkZ3RXQk1UTUVLZU9yaHRSZUJsR3dPU0JsUjBQTTltbW1aWDY0VVhveXdySG94Z0VTdU95MFpxdW5CU1BzeFRacUtfa1RXRXMzaU1qUU9UTjBna1FUX3BGN1B6RTdRR3hkVjJsaG9mZGhvSG9EcTltaFBXZ2V2MGRUQ0cweFhDZXYtcHp3ejFZWFJXYV9pb3piT1BsUzItclZBWWtEbXZv?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "9. Dec 2026"
-        },
         {
           "title": "Klimaschutz am Bau: Faire Spielregeln ohne Sonderwege - Report Verlag",
           "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTThhb0NHRi1jd3dYZFktY2JTQ1NPb2luT0sweE1RV0NwUkhDR3Z5VWs1cGlDZW03dDFfaWtJdDluWHhZd0xvOXhGalFQZURXNlA2bmhJaEdfelRBWGZ6MnZPMUlyb0tkaGtzc29ZNTZMNXAwMG1WRnJCQ3NOanJpUDlGOFdod9IBlAFBVV95cUxOMV9OUW9waWlZaHpiSzdBWE15Q0hPNFFwQUJ6OHFDU0NROWEwaFZ2OFI1cXdPTVNVWUE1bTNtVEJYNUNGbUlpNVAwWEk3Z054WF8tTmZ0clNtVW1xd09ITHdVbzhZQmxqWVVJb3ZnUGlOeXhuZFdscmwwR3hCZXl2TjBlajdya3UxTUp5RE9QU3RpdFZn?oc=5",
@@ -120,19 +108,13 @@
       "label": "Klimaschutz & Nachhaltigkeit",
       "icon": "🌿",
       "color": "#1a6b3c",
-      "summary": "Forscher der Universität Graz analysieren die Klimawirkung von österreichischem Honig durch Berechnung des CO₂-Fußabdrucks, um Nachhaltigkeit in der Imkerei zu verbessern. Im Bezirk Völkermarkt wird das langjährige Klimaprogramm nach über 15 Jahren unterbrochen, was einen Rückschlag für die regionale Klimaschutzarbeit darstellt.",
+      "summary": "Die Stadtgemeinde Lienz setzt mit hohen Förderungen ambitionierte Klimaschutzmaßnahmen um und positioniert sich als Vorreiter in der Klimawende. Durch gezielte Investitionen in Nachhaltigkeit und CO2-Reduktion wird die Stadt zum Modell für andere Gemeinden in der Region.",
       "items": [
         {
-          "title": "Klimabilanz: Uni Graz-Forscher berechnen CO₂-Fußabdruck von österreichischem Honig - MeinBezirk.at",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWi1hcG9NM0Zwcm9Pb1RmU0hTNklyU3dzNG01THJpektWM2h3cTZVLV9hM0hoNVpPRWxqYVh5NGx1NF83M3p3VlAxaDF5eFBXTy1BYzJtVFlzZjNhdEFOUmFCV1lzdnJJS1QyVG1ONkFMRHhyTEpOY3lFOC16V3ZVT01FLVZFaUpzdnFVMUEtR3U0XzlsMnRLcTM2Vm5aUDM4S3ZpbXk1dkk5Q0JBZEVmcmQtUkQ4YW8tRFA1TUJyZndaOEx3?oc=5",
-          "source": "MeinBezirk.at",
-          "date": "11. Dec 2026"
-        },
-        {
-          "title": "Nach über 15 Jahren pausiert Klimaprogramm im Bezirk Völkermarkt - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObVY5dzdpS2VJZUgyUFpsbHVQSThrM29YVEM1aG1tbFhSUUZaWHdwYVdNdzRpQUI0UXkzV3dFbUFsTmwxVnVDRVZyWmdJOVRQaHZtZldSRTE1bE9JVnNTMENSZGdVcEM5MndTQnV4ZFRQYXRzVm40ajJ6SWdkOGE5T1lwc00tQjR3QmxGWVd6VGpiNm1KbzU2SVh1Z0RwZkt5RHM0Vjd6dThWQQ?oc=5",
+          "title": "Hohe Förderung: Stadtgemeinde Lienz wird zum Klima-Pionier - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWng3aE5ESVVlSlF6Z2hGMTRjeVE5S3E2Z01mRnAydHQ5dHd2NF93VkE1a0lRZFdTaFdZWTFSVVUtNlFRSHY4MjhlV3BsMmJTeVVXNEVhSHo5MWxGSFNxdU52cFhnNnVkd0RVaXcxTkVlZzhjMW1hTkVmRFFhcXJsdmpZWXl4dG4xTUpCYU1GY1ZXYm5FWVNGZ0xPRjRtQWhETUxHUlFrSQ?oc=5",
           "source": "Kleine Zeitung",
-          "date": "14. Dec 2026"
+          "date": "16. Dec 2026"
         }
       ]
     },
@@ -140,7 +122,7 @@
       "label": "Förderungen",
       "icon": "💶",
       "color": "#7b4f12",
-      "summary": "Die Niederösterreichische Wohnbauförderung hat in drei Jahren über 38.000 Wohneinheiten realisiert und zeigt damit die hohe Nachfrage nach geförderten Wohnprojekten in Österreich. Die Bundesförderung für effiziente Gebäude (BEG) unterstützt energetische Sanierungen und Neubauten mit hohen Effizienzstandards, um Klimaziele im Gebäudesektor zu erreichen.",
+      "summary": "Die Niederösterreichische Wohnbauförderung hat in drei Jahren über 38.000 Wohneinheiten realisiert und zeigt damit die hohe Bedeutung regionaler Fördermaßnahmen für den Wohnungsmarkt. Die Bundesförderung für effiziente Gebäude (BEG) unterstützt energetische Sanierungen und den Neubau von klimafreundlichen Gebäuden auf nationaler Ebene.",
       "items": [
         {
           "title": "NÖ-Wohnbauförderung: 38.669 Wohneinheiten in drei Jahren - Guten Tag Österreich",
