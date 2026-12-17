@@ -1,30 +1,18 @@
 {
-  "generated": "16. December 2026, 13:25 UTC",
+  "generated": "17. December 2026, 08:21 UTC",
   "ai_provider": "Claude Haiku 4.5",
   "categories": {
     "energie": {
       "label": "Energie & Energiewende",
       "icon": "⚡",
       "color": "#1a5c38",
-      "summary": "Die Steiermark treibt ihre Energiewende durch den Bau der größten Wasserstoff-Produktionsanlage des Bundeslandes voran und stärkt gleichzeitig ihre Energieinfrastruktur durch neue Kundenservices und Effizienzmaßnahmen. Während Unternehmen wie Baumit durch intelligente Steuerungssysteme ihren Energieverbrauch senken, engagiert sich Energie Steiermark auch sozial in Notlagen und trägt damit zu einer nachhaltigen und solidarischen Energieversorgung bei.",
+      "summary": "Energie Steiermark erweitert seine Kundenbetreuung mit einem neuen Service-Center in Leibnitz, während Unternehmen wie Baumit durch intelligente Steuerungssysteme ihre Energieeffizienz deutlich verbessern und ihren Erdgasverbrauch senken. Die Meldungen verdeutlichen sowohl die Infrastrukturentwicklung im Energiesektor als auch die wachsende Bedeutung von Effizienzmaßnahmen in der steirischen Energiewende.",
       "items": [
-        {
-          "title": "Bau der größten Wasserstoff-Anlage gestartet - steiermark.ORF.at",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9id0dmRkRYMHRGQUVaYjJNbWQ2ZXZfbUJWX2RBZ0c0dm9pQS1hajN3OGg5cVdfZmxEUFJUS05uOGMwNlEyMldub0t5TUJQQ09keHBkbw?oc=5",
-          "source": "steiermark.ORF.at",
-          "date": "9. Dec 2026"
-        },
         {
           "title": "Energie Steiermark: Neues Kunden-Center in Leibnitz - austria.com",
           "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZktCMUJuWUh1b2tpWHQ2T2tjV0lEcnJvR09YU2h6dXItR0VqSnphLVNqaXN3NHNTc0YxSTBRRWhjTlhVWmR3Mkd0UWtLb1RiNHl1bGEwclZwQUp0dVhWdVZxLVdSYXdvRlE3d1RDV1EybmpVOXA4LWVFSnZuMWJaRWlRNDRnOGRTaGVFOEQ5QVZXZ3BUdWF1aHRzLU95Qk45OXZtcDc3cXFFZw?oc=5",
           "source": "austria.com",
           "date": "10. Dec 2026"
-        },
-        {
-          "title": "Viele Stimmen der Nächstenliebe: Energie Steiermark und Schulen helfen in Notlagen - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeWk2dExZZFRDQ2MtTDFXeVQ0bER2aEVhRWh1RkVWbFowNHdSckRydXI5RlIzaDJtOHd4NDg3d0VmWExlbV95Z3U1NHQ2SDFKVUpjamdDOEt6UnpuUkp0X2FEMW1pRWFxWEhNQ1FuS1pWb3NVMjZDRUVWbkM1MUV0QXp2aUk?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "9. Dec 2026"
         },
         {
           "title": "Aus für ORF-Landesabgabe beschlossen - steiermark.ORF.at",
@@ -33,16 +21,10 @@
           "date": "15. Dec 2026"
         },
         {
-          "title": "Baustart für größte Wasserstoff-Produktionsanlage der Steiermark - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSGJRVmFhRWFiQ0ZwaFExc2pucnVGamo3b0VLMlFKYndfd0stOEV3VDdDX0ZUSU5Qd3M5RmFVTWh0aGFFUERfSVBheHZTUFdoMmZvQ005aEJqUnNDeVNXeTlBbnJkQ3RqZEgtNkhVR0Y3QVJuRWxoXzU4SHRWTDVkSk8zM3JiellsQXdXTVFWLWJxVzU2ZkJxQ1huSHpHZWs0UGZxU0Z2SE5KRW1ydFg1ZlRCSQ?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "9. Dec 2026"
-        },
-        {
           "title": "Gemeinde unter Schock - Tod durch Notstromgerät: Paar stirbt in Haus - Kronen Zeitung",
           "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1aLXRXSFNNRWZEU19qTDU4Y1cyaGluY00zYnNTRTFScVpadU03ZjdJbHhSd3BVTVp1MEVHaUo5bXpKdTZyQUZF?oc=5",
           "source": "Kronen Zeitung",
-          "date": "16. Dec 2026"
+          "date": "17. Dec 2026"
         },
         {
           "title": "Energieeffizienz in Steiermark: Baumit setzt auf smarte Steuerung, Erdgasverbrauch sinkt deutlich - MeinBezirk.at",
@@ -56,19 +38,13 @@
       "label": "Wohnbau & Wohnförderung",
       "icon": "🏠",
       "color": "#c8102e",
-      "summary": "Die steirische Wohnbauszene wird geprägt durch traditionsreiche Projekte wie die Alpine-Kolonie in Trofaiach, die seit über 100 Jahren Wohnraum schafft, während gleichzeitig Sozialträger vor den steigenden Wohnkosten warnen, die zunehmend zur Belastung für einkommensschwache Haushalte werden. Dokumentationen zum österreichischen Gemeindebau und konkrete Fälle von Wohnmängeln verdeutlichen die anhaltende Relevanz von leistbarem und qualitativem Wohnraum in der Region.",
+      "summary": "Die Nachrichtentitel dokumentieren die lange Tradition des sozialen Wohnbaus in der Steiermark und Österreich, exemplarisch durch historische Projekte wie die Alpine-Kolonie in Trofaiach seit 1922 und moderne Gemeindebau-Initiativen. Gleichzeitig warnen Sozialträger vor der wachsenden Belastung durch steigende Wohnkosten, die zunehmend zum sozialpolitischen Problem werden.",
       "items": [
         {
           "title": "Alpine-Kolonie in Trofaiach: Ein Wohnbau mit Zukunft seit 1922 - Kleine Zeitung",
           "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcDNXV3c1QmhNN2lOeWlWa0Z0MDhuZ0kybEpvUFhFSk4zVzFCOGs2bHlNMzlQdWgzdW5TVFYxd3lxWnVRanQ1R1BzVUxTTzdoTTQ1LWdyRjZmVWtVc3ZJVTFkN01vOTlYM01nSHNXaXJQWHVaRWRnOGJhX0xrZzdRbUJOaDF3QjZ5ZjBWUXNSNmM2QnlPVVlEX0lMenZrVnk0VF8zcVZxOGZCaVE?oc=5",
           "source": "Kleine Zeitung",
           "date": "15. Dec 2026"
-        },
-        {
-          "title": "20 Jahre Brauchtum – Krampuslauf-Premiere: Erster Krampus- und Perchtenlauf in St. Michael in Obersteiermark - MeinBezirk.at",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcy01bUFGM1ZNZzktbVowUk94cnN6c2FCQWhGbHBqR3FzZ0Z3N1FIX3BCTHJ4T0h5SnY4RXpteUtCWU1JMkdXLVplTzA3ODN0RHRDSDJ6eUN5SmN4ZTdya3hReDBrZ2FOYm9UeXJ2U0puSXA2RjdicV9XaWlVSHZGWDRBZGcxN3R0T2Ywbm5PM3FYM1FNdGJNcDBVTTlfSm9jeHBjLXNUOTN1Xzc4X2kzS05DZ0dwR1FBWldHZVIyS0JsNGtzemh2OFN6R3ZNUQ?oc=5",
-          "source": "MeinBezirk.at",
-          "date": "9. Dec 2026"
         },
         {
           "title": "Mein Gemeindebau - Österreich (Doku) - tvheute.at",
@@ -83,10 +59,10 @@
           "date": "12. Dec 2026"
         },
         {
-          "title": "Gloggnitz: Kalte Wohnung führt nach MeinBezirk-Anfrage zu erledigten Arbeiten - Welt Stimme",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZ2luSHphX1BkNGxQbDJXSGdUTWRyNGljbVNvSVhMMzRNNS1fSGtHcWR2SnVIbnhiUkV6bVcyRkl6b29uVFd5d2RudzZEVUQ1U2lXMFowTC1zYVpyN0FYTWw4UUpTZkFSNi1xVUdZdE5HOXZnWHU3bUQzRzBCUVdCNk5LQnhpZE5IMzdTTEJrYWFiOG1jM1Vrci1fUk40THhmTTRmdTRXX3Jfb2VSbFlzQ3B4elFJWUxDTzl6X3B3MTc4Wm1peXNv?oc=5",
-          "source": "Welt Stimme",
-          "date": "11. Dec 2026"
+          "title": "Salzburg heute vom 12.12.2026 - ORF ON",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRMFNqNUdEejRkYS16bXI1UHNYRXZGQ2RHeGxSOXN5Zkl3Uk9FUDhkdVk3RjEzTmNzYW1hcGxweVVCV3ZRQkwzaWZHcExtOU5OdDN5Rk01Nkx5WjdGT1RwN1YySzNHV3EwUlZaaA?oc=5",
+          "source": "ORF ON",
+          "date": "12. Dec 2026"
         }
       ]
     },
@@ -94,7 +70,7 @@
       "label": "Technik & Normung",
       "icon": "🔧",
       "color": "#003399",
-      "summary": "Die österreichische Bauwirtschaft fordert einheitliche Klimaschutzstandards ohne nationale Sonderwege, um faire Wettbewerbsbedingungen bei der Umsetzung von Nachhaltigkeitsvorgaben zu schaffen. Eine harmonisierte Regelung auf Basis der OIB-Richtlinien und EU-Vorgaben soll Planungssicherheit für Bauherren und Unternehmen gewährleisten und Mehrkosten durch unterschiedliche regionale Anforderungen vermeiden.",
+      "summary": "Die Baubranche muss sich an einheitliche Klimaschutzstandards halten, ohne dass einzelne Bundesländer oder Akteure Sonderwege gehen, um faire Wettbewerbsbedingungen zu schaffen. Nur durch verbindliche und konsistente Regelungen bei Bautechnik und Haustechnik können die Klimaziele im Bausektor effektiv erreicht werden.",
       "items": [
         {
           "title": "Klimaschutz am Bau: Faire Spielregeln ohne Sonderwege - Report Verlag",
@@ -108,13 +84,19 @@
       "label": "Klimaschutz & Nachhaltigkeit",
       "icon": "🌿",
       "color": "#1a6b3c",
-      "summary": "Die Stadtgemeinde Lienz setzt mit hohen Förderungen ambitionierte Klimaschutzmaßnahmen um und positioniert sich als Vorreiter in der Klimawende. Durch gezielte Investitionen in Nachhaltigkeit und CO2-Reduktion wird die Stadt zum Modell für andere Gemeinden in der Region.",
+      "summary": "Die Stadtgemeinde Lienz setzt mit hohen Förderungen Maßstäbe als Klima-Pionier und zeigt vorbildliches Engagement für Klimaschutz, während der Bezirk Völkermarkt nach über 15 Jahren sein Klimaprogramm ausgesetzt hat und damit einen Rückschritt in der regionalen Nachhaltigkeitsstrategie bedeutet.",
       "items": [
         {
           "title": "Hohe Förderung: Stadtgemeinde Lienz wird zum Klima-Pionier - Kleine Zeitung",
           "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWng3aE5ESVVlSlF6Z2hGMTRjeVE5S3E2Z01mRnAydHQ5dHd2NF93VkE1a0lRZFdTaFdZWTFSVVUtNlFRSHY4MjhlV3BsMmJTeVVXNEVhSHo5MWxGSFNxdU52cFhnNnVkd0RVaXcxTkVlZzhjMW1hTkVmRFFhcXJsdmpZWXl4dG4xTUpCYU1GY1ZXYm5FWVNGZ0xPRjRtQWhETUxHUlFrSQ?oc=5",
           "source": "Kleine Zeitung",
           "date": "16. Dec 2026"
+        },
+        {
+          "title": "Nach über 15 Jahren pausiert Klimaprogramm im Bezirk Völkermarkt - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObVY5dzdpS2VJZUgyUFpsbHVQSThrM29YVEM1aG1tbFhSUUZaWHdwYVdNdzRpQUI0UXkzV3dFbUFsTmwxVnVDRVZyWmdJOVRQaHZtZldSRTE1bE9JVnNTMENSZGdVcEM5MndTQnV4ZFRQYXRzVm40ajJ6SWdkOGE5T1lwc00tQjR3QmxGWVd6VGpiNm1KbzU2SVh1Z0RwZkt5RHM0Vjd6dThWQQ?oc=5",
+          "source": "Kleine Zeitung",
+          "date": "14. Dec 2026"
         }
       ]
     },
@@ -122,19 +104,19 @@
       "label": "Förderungen",
       "icon": "💶",
       "color": "#7b4f12",
-      "summary": "Die Niederösterreichische Wohnbauförderung hat in drei Jahren über 38.000 Wohneinheiten realisiert und zeigt damit die hohe Bedeutung regionaler Fördermaßnahmen für den Wohnungsmarkt. Die Bundesförderung für effiziente Gebäude (BEG) unterstützt energetische Sanierungen und den Neubau von klimafreundlichen Gebäuden auf nationaler Ebene.",
+      "summary": "Die Salzburger Wohnbauförderung bietet ab Januar wieder Zuschüsse von bis zu 72.000 Euro für Wohnbauprojekte. Die österreichischen Energiepreise für 2026, insbesondere Heizöl, sowie Pendlerpauschalen werden durch globale Marktentwicklungen beeinflusst.",
       "items": [
         {
-          "title": "NÖ-Wohnbauförderung: 38.669 Wohneinheiten in drei Jahren - Guten Tag Österreich",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLTNOSmUxZ2lUeEJNSFlUZkJYRTF1eEFIMzV1RlhscWNVTFdwUGtELUItZGZOUV9qMUtkY2FDejk3cW1MbFJHVFFjamxTSURNN211Rlh6ODYwbl90a3RvS3ppZVNFaDNpSGJGWkYwZXZGZEZGU3hoX1lLTGhNUDBqOF9WcEg2XzNFcGY0YldmYzdsOHM?oc=5",
-          "source": "Guten Tag Österreich",
-          "date": "15. Dec 2026"
+          "title": "Wohnbauförderung Salzburg: Ab Jänner gibt es wieder Zuschüsse bis 72.000 Euro - News.at",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE41alVMUE1DNy1KWU9SdlVLVHMxcUZCOHJGeHVzYk1MNVZYZ2QzY3dsbGMwdkxfUElCd21odFJMWm40a3FwYS1WVFprZ05pZGE4czZWSDlmUlZ4SGlhM1R1bW1fNTREOW1Wd1JBZWswZVVmek84RENn?oc=5",
+          "source": "News.at",
+          "date": "16. Dec 2026"
         },
         {
-          "title": "Bundesförderung für effiziente Gebäude (BEG) - Öko-Zentrum NRW",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5UWgzQlpEZkVLSzJ3bUhIZmtzbzJjZUpKYzJYbGtRMVVraWxDRGIxRjdUbGQxQVItZGFVRURkcjZEaDlpUmNyZmFrU1lKTVJmbmNFV2JGVDA1Y2FsNTlv?oc=5",
-          "source": "Öko-Zentrum NRW",
-          "date": "10. Dec 2026"
+          "title": "Energiepreise Österreich 2026: Heizöl & Pendlereuro | GOS - globaloilshock.com",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95R29aM3VGcHJUbmxPYVFsRXNEV2dXS0lfYlBBa0ZOZTNXY24wYThmZ0hLMnhpZnR5SHVQczZKUV9ESldzVlJLWERHYXN3RktXR3g0Z29WWG9yOHpncG13?oc=5",
+          "source": "globaloilshock.com",
+          "date": "11. Dec 2026"
         }
       ]
     }
