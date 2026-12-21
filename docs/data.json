@@ -1,12 +1,12 @@
 {
-  "generated": "20. December 2026, 07:59 UTC",
+  "generated": "21. December 2026, 08:47 UTC",
   "ai_provider": "Claude Haiku 4.5",
   "categories": {
     "energie": {
       "label": "Energie & Energiewende",
       "icon": "⚡",
       "color": "#1a5c38",
-      "summary": "Die Steiermark vorantreiben bei der Nutzung von Geothermie als Wärmequelle, wobei mehrere Tiefenbohrprojekte wie das OMV-Projekt „Tiefenkraft\" bei Graz und eine Probebohrung in St. Marein in großen Tiefen durchgeführt werden, um die Fernwärmeversorgung zu decarbonisieren. Parallel dazu werden durch das Erneuerbaren-Ausbau-Beschleunigungsgesetz und Fördermaßnahmen wie den Steiermarkbonus 2027 für Heizungstausch die Energiewende beschleunigt und die Energieeffizienz im Gebäudesektor verbessert.",
+      "summary": "Die Steiermark treibt ihre Energiewende durch ambitionierte Geothermieprojekte voran, insbesondere mit dem Projekt „Tiefenkraft\" bei Graz, bei dem die OMV in große Tiefen bohrt, um Fernwärme aus geothermischen Quellen zu erschließen. Parallel werden Maßnahmen wie der Steiermarkbonus 2027 für Heizungstausch umgesetzt, um die Bevölkerung beim Umstieg auf nachhaltige Wärmeversorgung zu unterstützen.",
       "items": [
         {
           "title": "Startschuss für Geothermieprojekt gefallen - steiermark.ORF.at",
@@ -21,21 +21,9 @@
           "date": "18. Dec 2026"
         },
         {
-          "title": "Geothermieprojekt „Tiefenkraft“: OMV bohrt bei Graz - VOL.AT",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNd3ctN0lDNEt6TXRtY2lrMVpzamNocmdzYWhQbmUzclBVLUxQZUJtaEVFMTh0UzdmOUxGcFNMRmRfRFFGUTdBazhWYjhoRkpacEk2aXFiTnR2TG5HTkIzSDlpZ045NGluMXVhQzUzZWVKZFFnTUpIaHpDallueVFRQ1pSZ1lfU0k4OTQ4MjdB?oc=5",
-          "source": "VOL.AT",
-          "date": "19. Dec 2026"
-        },
-        {
           "title": "null - austria.com",
           "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNV2JBb1lOQjV2WUNWQkx5RVBaZFhzWHVpYTdKSzV2ekdBNk0zRjF4V096Wlh1SDI1ZjJVQlFOYl82dElBS3NHcjBmRTAxLWw1UzJfc3RnQUc3a3VNOEZrbVRpLWlHLU1sWEZuOGV3aTRncnB3dm9xVHk1c1dIc2V4a1hlajdDSFZRQnd5NmJCR0lpXzZORTQ0dlJROUdrQQ?oc=5",
           "source": "austria.com",
-          "date": "18. Dec 2026"
-        },
-        {
-          "title": "Probebohrung in St. Marein: Ziel in 4650 Metern Tiefe - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMVRaQjJOQ3I2V0dPSjRhN0cteW8ydG1wTzFIcldDTzZQS3BGLUVUN0lIU0RqR2ZydVJYVlpmTExoX2dlSE1jQW5LSjhpdm0ySzY0YUg3ZUJJNm9rejBMRG5PTWpXRDl1WHVRODRwTkVXNVhXeVZNOVh0dHJFRmd0Vmsxc2xFX2hEa2dGRnhkcDJsRVo5Y2ZyMGJLdGNiMzFqdHdINWRqVGJ3NWF0TDhJ?oc=5",
-          "source": "Kleine Zeitung",
           "date": "18. Dec 2026"
         },
         {
@@ -45,16 +33,28 @@
           "date": "15. Dec 2026"
         },
         {
-          "title": "Erneuerbaren-Ausbau-Beschleunigungsgesetz: Graz betroffen - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONWhFRHFSVlNJd0dRdDROSHU2SVU2UGpyVVNYaGg5b0U3Ni1JT0h3VTVjWmZjSHJISXBfa3FvYkhOWkV4amg4Rm0tOHRLZHQzb1NTdThDVXdCc3NMQjIzVFc4M1g1UUxtVU81Y0NwOWVuZndObGRRemdJZC1XMkdZd3VfZ1ZienJjQVlVLU5iY1MzMGFkcEo3VG4wcTdiN19Jbmx6VkV3?oc=5",
-          "source": "Kleine Zeitung",
+          "title": "Geothermieprojekt „Tiefenkraft“: OMV bohrt bei Graz - VOL.AT",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNd3ctN0lDNEt6TXRtY2lrMVpzamNocmdzYWhQbmUzclBVLUxQZUJtaEVFMTh0UzdmOUxGcFNMRmRfRFFGUTdBazhWYjhoRkpacEk2aXFiTnR2TG5HTkIzSDlpZ045NGluMXVhQzUzZWVKZFFnTUpIaHpDallueVFRQ1pSZ1lfU0k4OTQ4MjdB?oc=5",
+          "source": "VOL.AT",
           "date": "19. Dec 2026"
+        },
+        {
+          "title": "Probebohrung in St. Marein: Ziel in 4650 Metern Tiefe - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMVRaQjJOQ3I2V0dPSjRhN0cteW8ydG1wTzFIcldDTzZQS3BGLUVUN0lIU0RqR2ZydVJYVlpmTExoX2dlSE1jQW5LSjhpdm0ySzY0YUg3ZUJJNm9rejBMRG5PTWpXRDl1WHVRODRwTkVXNVhXeVZNOVh0dHJFRmd0Vmsxc2xFX2hEa2dGRnhkcDJsRVo5Y2ZyMGJLdGNiMzFqdHdINWRqVGJ3NWF0TDhJ?oc=5",
+          "source": "Kleine Zeitung",
+          "date": "18. Dec 2026"
         },
         {
           "title": "Steiermarkbonus 2027 – Heizungstausch - wko.at",
           "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaTduZ0RhTVNRTjFjbUQ5Z2dKRG5tVVBWaG9aY2NERllLakJBZi1xdGVPRXZNTDNNeW95aGdpYVdrNUZkYVAySmxiQlFTeHpBdmFfWlNXeXVaUVh1TkZ1WDNiTGVjbHVaazY3a2RQMGZIZWx5cDFXSDRkQkQ2eEpZNU52SFdMVEdzekZrb1VVOUM5bFVBRzRmMkJOMUxlcG11bUt1MQ?oc=5",
           "source": "wko.at",
           "date": "18. Dec 2026"
+        },
+        {
+          "title": "Heißes Wasser für Graz: Alles zum Geothermie-Projekt Tiefenkraft - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMTVLaWlUMkpGMGVnX002RlQtQVBaX04tNTd0ci0teGd1SUJaTkh1c25yYzM1OS0zYjMtTDRsbTdXUS1rU19GM3YyUnBBWU40X2xSMDdiSFpXdVc1dWVtaFFPd3ZDSVM5X1FoTWhKcDROMXF0aDdTUHJTRkpRbHVyVVo0aGZqOEZHeUJQYzFuaWRyYTFhNGZfNnl2RFByQlp2dWxOM3hyMkxVVDB3SmdlUA?oc=5",
+          "source": "Kleine Zeitung",
+          "date": "16. Dec 2026"
         }
       ]
     },
@@ -62,7 +62,7 @@
       "label": "Wohnbau & Wohnförderung",
       "icon": "🏠",
       "color": "#c8102e",
-      "summary": "Die Steiermark blickt auf eine lange Tradition des sozialen Wohnbaus zurück, wie das Beispiel der Alpine-Kolonie in Trofaiach seit 1922 zeigt. Gemeindebau-Projekte prägen bis heute das österreichische und steirische Wohnungsangebot als wichtige Säule der Wohnversorgung.",
+      "summary": "Die Alpine-Kolonie in Trofaiach zeigt seit über hundert Jahren, wie nachhaltiger und zukunftsorientierter Wohnbau in der Steiermark funktioniert. Die Dokumentation \"Mein Gemeindebau\" beleuchtet die Bedeutung von gemeinnützigem Wohnbau als wichtige Säule der Wohnversorgung.",
       "items": [
         {
           "title": "Alpine-Kolonie in Trofaiach: Ein Wohnbau mit Zukunft seit 1922 - Kleine Zeitung",
@@ -71,9 +71,9 @@
           "date": "15. Dec 2026"
         },
         {
-          "title": "Mein Gemeindebau - Österreich (Doku) - tvheute.at",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNX2J1ZW1ZVjZDTE9iT2pqQW1xM3BLSnAwOGtpdFlqY3NkZ21rbWV3RWMzay1pQzU3eWl5Qkl0UTlTcWxFUVE4TkM1ZnI5ck03SWFnUGIwQmRsQlhHRGp6VzdjV28xZFRBcVNiY1U4UEZ1YzB3bnc2c09yQkIxQVJnNkRQMUJETEFKaWw1UG5n?oc=5",
-          "source": "tvheute.at",
+          "title": "Mein Gemeindebau (Dokumentation): Montag, 21.12., 15:50, Puls 24 - tele.at",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1keVB0eTk0c2FxT1NiQVFUOTVZTFFCOFBxblc2VEZPSUZIQ3hNbURkOFc3VnpHSWdudGtrRjdkbmRVRTFlc0YwcU1SQUhSTmZwVlFwbGJvNWFVVVczTlRZMGd5M0I4QWdLMTFpc01WTnpUQ0k?oc=5",
+          "source": "tele.at",
           "date": "14. Dec 2026"
         }
       ]
@@ -82,7 +82,7 @@
       "label": "Technik & Normung",
       "icon": "🔧",
       "color": "#003399",
-      "summary": "Der Klimaschutz im Bauwesen erfordert einheitliche Standards ohne regionale Sonderwege, um faire Wettbewerbsbedingungen zu schaffen. Die Steiermark unterstützt den notwendigen Heizungstausch durch den Steiermarkbonus 2027 mit gezielten Förderungen.",
+      "summary": "Der Klimaschutz im Bauwesen erfordert einheitliche Standards ohne regionale Ausnahmeregelungen, um faire Wettbewerbsbedingungen zu schaffen. Der Steiermarkbonus 2027 unterstützt Hausbesitzer gezielt beim Heizungstausch und fördert damit die Umsetzung klimafreundlicher Heizungssysteme.",
       "items": [
         {
           "title": "Klimaschutz am Bau: Faire Spielregeln ohne Sonderwege - Report Verlag",
@@ -102,19 +102,19 @@
       "label": "Klimaschutz & Nachhaltigkeit",
       "icon": "🌿",
       "color": "#1a6b3c",
-      "summary": "Die Steiermark setzt verstärkt auf innovative Klimaschutzmaßnahmen wie Geothermieprojekte in Graz und St. Marein sowie die Förderung grüner Startup-Ideen bei Schülern und Klimapioniere in Gemeinden wie Lienz. Trotz dieser Bemühungen zeigen aktuelle Prognosen, dass die Treibhausgasemissionen in absehbarer Zeit noch leicht ansteigen werden, was die Dringlichkeit einer beschleunigten Umsetzung der Nachhaltigkeitsstrategien unterstreicht.",
+      "summary": "Die Steiermark intensiviert ihre Klimaschutzmaßnahmen durch massive Investitionen in die Bahnelektrifizierung und Geothermie, während Experten gleichzeitig warnen, dass Österreich seine Treibhausgasreduktion deutlich beschleunigen muss, um die Klimaziele zu erreichen. Parallel dazu fördern Initiativen wie „Green KAIT\" die nächste Generation von Nachhaltigkeitsinnovatoren, um langfristig grüne Lösungen in der Region zu verankern.",
       "items": [
+        {
+          "title": "Neue Prognose des Wegener Centers: Österreich muss Treibhausgase deutlich stärker reduzieren - MeinBezirk.at",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNc2c0VmtsSTVFWXRhVGhYd0VJeFZXS1JxN0lOZEVGOXlQb0cxeXp5Y0Rvdk11UnZjVzBkaGpYSHNRYzVzSkhCWTdCQW5HVWY3TDc3WXhQa3VoS0FlZjVWbHMtNi1fZ3pTUThyM1llbTVabjl6UUlabW1RZnBnMUZZMmlYTGlITUZJYWItOHo1WmNOY1pvX05mUGkycUZfdUphbnJqWUM1cm8wQkdOaEVscmFHZDF6M1l1MXc?oc=5",
+          "source": "MeinBezirk.at",
+          "date": "21. Dec 2026"
+        },
         {
           "title": "„Green KAIT“: Wie Schüler aus Deutschlandsberg grüne Startup-Ideen entwickeln - MeinBezirk.at",
           "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQjJrbmpQZ05uaW1KT1ZRQ0MzbUYtTV9rbTdsd21qc2h5Q1RLWjctelNRRTJaY2VTd3lJelRDWTl2czZVc3hZWmZONDJRM0FpZnBjQ3lwTDZlNElKNV9MVTR6R085VFlpRWRPeWdRbGdQMTV5ajROdm03bGdtTXdnNVE2X0ZSenBYQ0JKbFNiOG9hX1VxQnVDTDZ5N1JLcnF3QWo0dW1tNXhEY0NkcGQ3Q05QT3M3aG1Nb2xqNDFWczdYanJ0R0E?oc=5",
           "source": "MeinBezirk.at",
           "date": "17. Dec 2026"
-        },
-        {
-          "title": "Hohe Förderung: Stadtgemeinde Lienz wird zum Klima-Pionier - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWng3aE5ESVVlSlF6Z2hGMTRjeVE5S3E2Z01mRnAydHQ5dHd2NF93VkE1a0lRZFdTaFdZWTFSVVUtNlFRSHY4MjhlV3BsMmJTeVVXNEVhSHo5MWxGSFNxdU52cFhnNnVkd0RVaXcxTkVlZzhjMW1hTkVmRFFhcXJsdmpZWXl4dG4xTUpCYU1GY1ZXYm5FWVNGZ0xPRjRtQWhETUxHUlFrSQ?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "16. Dec 2026"
         },
         {
           "title": "Startschuss für Geothermieprojekt gefallen - steiermark.ORF.at",
@@ -129,16 +129,16 @@
           "date": "17. Dec 2026"
         },
         {
-          "title": "Heißes Wasser für Graz: Alles zum Geothermie-Projekt Tiefenkraft - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMTVLaWlUMkpGMGVnX002RlQtQVBaX04tNTd0ci0teGd1SUJaTkh1c25yYzM1OS0zYjMtTDRsbTdXUS1rU19GM3YyUnBBWU40X2xSMDdiSFpXdVc1dWVtaFFPd3ZDSVM5X1FoTWhKcDROMXF0aDdTUHJTRkpRbHVyVVo0aGZqOEZHeUJQYzFuaWRyYTFhNGZfNnl2RFByQlp2dWxOM3hyMkxVVDB3SmdlUA?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "16. Dec 2026"
+          "title": "Elektrifizierung der Weizer Bahn und Planung der Murtalbahn sind auf Schiene - Land Steiermark - Politik",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5fZXlxMVJYd3RTdkNWR1JFZVlmbEN6X1Q1cnRsRUJaUWwzR2psMnhjWGtLbThfUi1ydG5OTkFnMW1vMDQ2MHBFUFB2eGFtSUFDcFFWMGR3cUotSkM4QVpTeGlfd2pTT2VKeXBmM1czOE12cDg?oc=5",
+          "source": "Land Steiermark - Politik",
+          "date": "21. Dec 2026"
         },
         {
-          "title": "Probebohrung in St. Marein: Ziel in 4650 Metern Tiefe - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMVRaQjJOQ3I2V0dPSjRhN0cteW8ydG1wTzFIcldDTzZQS3BGLUVUN0lIU0RqR2ZydVJYVlpmTExoX2dlSE1jQW5LSjhpdm0ySzY0YUg3ZUJJNm9rejBMRG5PTWpXRDl1WHVRODRwTkVXNVhXeVZNOVh0dHJFRmd0Vmsxc2xFX2hEa2dGRnhkcDJsRVo5Y2ZyMGJLdGNiMzFqdHdINWRqVGJ3NWF0TDhJ?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "18. Dec 2026"
+          "title": "Bund und Land teilen 102,4 Millionen Euro für steirische Bahnen - nachrichten.jetzt",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZ01FR2xZd2NkdTNsTktwaHZUZndYdmp5Uk9wMU1lRFZUQnJnTWI0ZFlLeXM5eWJPeXJNeVhBSHNsN1JEV1NRc3dmLTFwQmY2ZmlvZVowYWZid0tZNElEOUV0Ujd1V1ZzaEVwcC1QOHNydmpuRTVyamJFNE9VOVVIZ3hHbkpvWlFVR3NZUW14SEtGcGFKX2xNdjFEclJWU0U?oc=5",
+          "source": "nachrichten.jetzt",
+          "date": "21. Dec 2026"
         }
       ]
     },
