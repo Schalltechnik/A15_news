@@ -1,18 +1,24 @@
 {
-  "generated": "21. December 2026, 08:47 UTC",
+  "generated": "22. December 2026, 08:48 UTC",
   "ai_provider": "Claude Haiku 4.5",
   "categories": {
     "energie": {
       "label": "Energie & Energiewende",
       "icon": "⚡",
       "color": "#1a5c38",
-      "summary": "Die Steiermark treibt ihre Energiewende durch ambitionierte Geothermieprojekte voran, insbesondere mit dem Projekt „Tiefenkraft\" bei Graz, bei dem die OMV in große Tiefen bohrt, um Fernwärme aus geothermischen Quellen zu erschließen. Parallel werden Maßnahmen wie der Steiermarkbonus 2027 für Heizungstausch umgesetzt, um die Bevölkerung beim Umstieg auf nachhaltige Wärmeversorgung zu unterstützen.",
+      "summary": "Die Steiermark treibt ihre Energiewende durch mehrere ambitionierte Projekte voran, insbesondere durch die Erschließung von Geothermie für die Fernwärmeversorgung in Graz und Probebohrungen in verschiedenen Regionen sowie den Ausbau von Photovoltaik-Anlagen wie dem neuen 12-Hektar-Park in Krottendorf. Parallel dazu werden Maßnahmen zur Steigerung der Energieeffizienz durch Heizungstausch-Förderungen umgesetzt, um die Abhängigkeit von fossilen Energieträgern zu reduzieren.",
       "items": [
         {
           "title": "Startschuss für Geothermieprojekt gefallen - steiermark.ORF.at",
           "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SSGRjT3RoUm9LLWF2ZjdPZXlUV2RXeFZIcHMycHNYa3RZUW43QjJuNXo3QzNJZHpwel9IRjhVaTh6MmJHZWgtRmF1cUtId3M5aWxKXw?oc=5",
           "source": "steiermark.ORF.at",
           "date": "18. Dec 2026"
+        },
+        {
+          "title": "Baustart für 12 Hektar großen PV-Park in Krottendorf - Elektrobranche",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRVFKLXVjRm1vWU9USWFMV3dyZnVJOUgyY3Zpa2d6WWdNOTh3MVl4VlpRYWhtdjByS1VmM0g4QlhaMHdaTFN6cGZfNFF1MzdjODVmZXIwODQ4Wm5UTEZxaUpDbjUyZ09oNldyZnhuMzlKM3RhSkdjZDkwQTYwUGdBVA?oc=5",
+          "source": "Elektrobranche",
+          "date": "21. Dec 2026"
         },
         {
           "title": "Geothermie für Graz - Fernwärme: Riesenbohrer „frisst“ sich in die Tiefe - Kronen Zeitung",
@@ -27,16 +33,16 @@
           "date": "18. Dec 2026"
         },
         {
+          "title": "Geothermieprojekt „Tiefenkraft“: OMV bohrt bei Graz - VOL.AT",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNd3ctN0lDNEt6TXRtY2lrMVpzamNocmdzYWhQbmUzclBVLUxQZUJtaEVFMTh0UzdmOUxGcFNMRmRfRFFGUTdBazhWYjhoRkpacEk2aXFiTnR2TG5HTkIzSDlpZ045NGluMXVhQzUzZWVKZFFnTUpIaHpDallueVFRQ1pSZ1lfU0k4OTQ4MjdB?oc=5",
+          "source": "VOL.AT",
+          "date": "18. Dec 2026"
+        },
+        {
           "title": "Aus für ORF-Landesabgabe beschlossen - steiermark.ORF.at",
           "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZbmhRNkU5ZktZV0VpelB2NDFoZ2J5cV9tOXBXLU5IZDR6QmJUS1Z0Vm9xaG5LTkxEZURWR3VkdUhWM3VMWEJYRDhpQlI4SEpNYV9WNg?oc=5",
           "source": "steiermark.ORF.at",
           "date": "15. Dec 2026"
-        },
-        {
-          "title": "Geothermieprojekt „Tiefenkraft“: OMV bohrt bei Graz - VOL.AT",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNd3ctN0lDNEt6TXRtY2lrMVpzamNocmdzYWhQbmUzclBVLUxQZUJtaEVFMTh0UzdmOUxGcFNMRmRfRFFGUTdBazhWYjhoRkpacEk2aXFiTnR2TG5HTkIzSDlpZ045NGluMXVhQzUzZWVKZFFnTUpIaHpDallueVFRQ1pSZ1lfU0k4OTQ4MjdB?oc=5",
-          "source": "VOL.AT",
-          "date": "19. Dec 2026"
         },
         {
           "title": "Probebohrung in St. Marein: Ziel in 4650 Metern Tiefe - Kleine Zeitung",
@@ -49,12 +55,6 @@
           "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaTduZ0RhTVNRTjFjbUQ5Z2dKRG5tVVBWaG9aY2NERllLakJBZi1xdGVPRXZNTDNNeW95aGdpYVdrNUZkYVAySmxiQlFTeHpBdmFfWlNXeXVaUVh1TkZ1WDNiTGVjbHVaazY3a2RQMGZIZWx5cDFXSDRkQkQ2eEpZNU52SFdMVEdzekZrb1VVOUM5bFVBRzRmMkJOMUxlcG11bUt1MQ?oc=5",
           "source": "wko.at",
           "date": "18. Dec 2026"
-        },
-        {
-          "title": "Heißes Wasser für Graz: Alles zum Geothermie-Projekt Tiefenkraft - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMTVLaWlUMkpGMGVnX002RlQtQVBaX04tNTd0ci0teGd1SUJaTkh1c25yYzM1OS0zYjMtTDRsbTdXUS1rU19GM3YyUnBBWU40X2xSMDdiSFpXdVc1dWVtaFFPd3ZDSVM5X1FoTWhKcDROMXF0aDdTUHJTRkpRbHVyVVo0aGZqOEZHeUJQYzFuaWRyYTFhNGZfNnl2RFByQlp2dWxOM3hyMkxVVDB3SmdlUA?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "16. Dec 2026"
         }
       ]
     },
@@ -62,19 +62,13 @@
       "label": "Wohnbau & Wohnförderung",
       "icon": "🏠",
       "color": "#c8102e",
-      "summary": "Die Alpine-Kolonie in Trofaiach zeigt seit über hundert Jahren, wie nachhaltiger und zukunftsorientierter Wohnbau in der Steiermark funktioniert. Die Dokumentation \"Mein Gemeindebau\" beleuchtet die Bedeutung von gemeinnützigem Wohnbau als wichtige Säule der Wohnversorgung.",
+      "summary": "Die Alpine-Kolonie in Trofaiach blickt auf eine über hundertjährige Geschichte als Wohnbausiedlung zurück und steht bis heute als Beispiel für nachhaltiges und zukunftsorientiertes Wohnen. Das Projekt zeigt, wie historische Wohnbautraditionen in der Steiermark bis in die Gegenwart hinein Bestand haben und weiterentwickelt werden.",
       "items": [
         {
           "title": "Alpine-Kolonie in Trofaiach: Ein Wohnbau mit Zukunft seit 1922 - Kleine Zeitung",
           "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcDNXV3c1QmhNN2lOeWlWa0Z0MDhuZ0kybEpvUFhFSk4zVzFCOGs2bHlNMzlQdWgzdW5TVFYxd3lxWnVRanQ1R1BzVUxTTzdoTTQ1LWdyRjZmVWtVc3ZJVTFkN01vOTlYM01nSHNXaXJQWHVaRWRnOGJhX0xrZzdRbUJOaDF3QjZ5ZjBWUXNSNmM2QnlPVVlEX0lMenZrVnk0VF8zcVZxOGZCaVE?oc=5",
           "source": "Kleine Zeitung",
           "date": "15. Dec 2026"
-        },
-        {
-          "title": "Mein Gemeindebau (Dokumentation): Montag, 21.12., 15:50, Puls 24 - tele.at",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1keVB0eTk0c2FxT1NiQVFUOTVZTFFCOFBxblc2VEZPSUZIQ3hNbURkOFc3VnpHSWdudGtrRjdkbmRVRTFlc0YwcU1SQUhSTmZwVlFwbGJvNWFVVVczTlRZMGd5M0I4QWdLMTFpc01WTnpUQ0k?oc=5",
-          "source": "tele.at",
-          "date": "14. Dec 2026"
         }
       ]
     },
@@ -82,13 +76,25 @@
       "label": "Technik & Normung",
       "icon": "🔧",
       "color": "#003399",
-      "summary": "Der Klimaschutz im Bauwesen erfordert einheitliche Standards ohne regionale Ausnahmeregelungen, um faire Wettbewerbsbedingungen zu schaffen. Der Steiermarkbonus 2027 unterstützt Hausbesitzer gezielt beim Heizungstausch und fördert damit die Umsetzung klimafreundlicher Heizungssysteme.",
+      "summary": "Die Steiermark forciert den Heizungstausch durch finanzielle Anreize wie den „Steiermarkbonus\", um die Klimaschutzziele im Bausektor zu erreichen. Dabei sollen einheitliche, faire Regelungen ohne regionale Sonderwege gelten, während Bildungseinrichtungen wie die traditionsreiche Ortweinschule weiterhin Fachkräfte für die Gebäudetechnik ausbilden.",
       "items": [
+        {
+          "title": "150 Jahre Ortweinschule - steiermark.ORF.at",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SMkNnMmlEN3duTXRxbEFSM0RidDJGTFNWa1hUWk14UHBCZlRCOHIxeWpCYXdVeGoxSThWbFRHWU1QQ3h1cWEzUjcxSkVuR005eFRsZW1YUW5jWHhLNmJv?oc=5",
+          "source": "steiermark.ORF.at",
+          "date": "15. Dec 2026"
+        },
         {
           "title": "Klimaschutz am Bau: Faire Spielregeln ohne Sonderwege - Report Verlag",
           "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTThhb0NHRi1jd3dYZFktY2JTQ1NPb2luT0sweE1RV0NwUkhDR3Z5VWs1cGlDZW03dDFfaWtJdDluWHhZd0xvOXhGalFQZURXNlA2bmhJaEdfelRBWGZ6MnZPMUlyb0tkaGtzc29ZNTZMNXAwMG1WRnJCQ3NOanJpUDlGOFdod9IBlAFBVV95cUxOMV9OUW9waWlZaHpiSzdBWE15Q0hPNFFwQUJ6OHFDU0NROWEwaFZ2OFI1cXdPTVNVWUE1bTNtVEJYNUNGbUlpNVAwWEk3Z054WF8tTmZ0clNtVW1xd09ITHdVbzhZQmxqWVVJb3ZnUGlOeXhuZFdscmwwR3hCZXl2TjBlajdya3UxTUp5RE9QU3RpdFZn?oc=5",
           "source": "Report Verlag",
           "date": "15. Dec 2026"
+        },
+        {
+          "title": "Heizungstausch soll mehr Fahrt aufnehmen – Landesregierung beschließt „Steiermarkbonus“ - Land Steiermark News Portal",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qNVB6LVNaeUo1MFVuU2QxRGFXM05qa2h3QUdXVGRlYjBzenM5MlhlTFVTN3ZTTU1CT2dUcUdncDNnVjlFd1hUeWVhVzJ2aWU1RzBNTVp1X1AwQldCcEd6MHl5Y1BnM1QtQm00Q2pKNA?oc=5",
+          "source": "Land Steiermark News Portal",
+          "date": "22. Dec 2026"
         },
         {
           "title": "Steiermarkbonus 2027 – Heizungstausch - wko.at",
@@ -102,7 +108,7 @@
       "label": "Klimaschutz & Nachhaltigkeit",
       "icon": "🌿",
       "color": "#1a6b3c",
-      "summary": "Die Steiermark intensiviert ihre Klimaschutzmaßnahmen durch massive Investitionen in die Bahnelektrifizierung und Geothermie, während Experten gleichzeitig warnen, dass Österreich seine Treibhausgasreduktion deutlich beschleunigen muss, um die Klimaziele zu erreichen. Parallel dazu fördern Initiativen wie „Green KAIT\" die nächste Generation von Nachhaltigkeitsinnovatoren, um langfristig grüne Lösungen in der Region zu verankern.",
+      "summary": "Die Steiermark intensiviert ihre Klimaschutzmaßnahmen durch konkrete Projekte wie die Elektrifizierung von Bahnen, Geothermievorhaben und einen Heizungsbonus, während gleichzeitig Schüler durch Initiativen wie \"Green KAIT\" zu innovativen Lösungen beitragen. Allerdings zeigen aktuelle Prognosen, dass Österreich und die Steiermark ihre Treibhausgasemissionen deutlich stärker reduzieren müssen, um ihre Klimaziele zu erreichen.",
       "items": [
         {
           "title": "Neue Prognose des Wegener Centers: Österreich muss Treibhausgase deutlich stärker reduzieren - MeinBezirk.at",
@@ -117,10 +123,22 @@
           "date": "17. Dec 2026"
         },
         {
+          "title": "Hohe Förderung: Stadtgemeinde Lienz wird zum Klima-Pionier - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWng3aE5ESVVlSlF6Z2hGMTRjeVE5S3E2Z01mRnAydHQ5dHd2NF93VkE1a0lRZFdTaFdZWTFSVVUtNlFRSHY4MjhlV3BsMmJTeVVXNEVhSHo5MWxGSFNxdU52cFhnNnVkd0RVaXcxTkVlZzhjMW1hTkVmRFFhcXJsdmpZWXl4dG4xTUpCYU1GY1ZXYm5FWVNGZ0xPRjRtQWhETUxHUlFrSQ?oc=5",
+          "source": "Kleine Zeitung",
+          "date": "16. Dec 2026"
+        },
+        {
           "title": "Startschuss für Geothermieprojekt gefallen - steiermark.ORF.at",
           "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SSGRjT3RoUm9LLWF2ZjdPZXlUV2RXeFZIcHMycHNYa3RZUW43QjJuNXo3QzNJZHpwel9IRjhVaTh6MmJHZWgtRmF1cUtId3M5aWxKXw?oc=5",
           "source": "steiermark.ORF.at",
           "date": "18. Dec 2026"
+        },
+        {
+          "title": "Heizungstausch soll mehr Fahrt aufnehmen – Landesregierung beschließt „Steiermarkbonus“ - Land Steiermark News Portal",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qNVB6LVNaeUo1MFVuU2QxRGFXM05qa2h3QUdXVGRlYjBzenM5MlhlTFVTN3ZTTU1CT2dUcUdncDNnVjlFd1hUeWVhVzJ2aWU1RzBNTVp1X1AwQldCcEd6MHl5Y1BnM1QtQm00Q2pKNA?oc=5",
+          "source": "Land Steiermark News Portal",
+          "date": "22. Dec 2026"
         },
         {
           "title": "Treibhausgas-Emissionen steigen 2026 laut Wifo leicht - Kleine Zeitung",
@@ -129,16 +147,16 @@
           "date": "17. Dec 2026"
         },
         {
-          "title": "Elektrifizierung der Weizer Bahn und Planung der Murtalbahn sind auf Schiene - Land Steiermark - Politik",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5fZXlxMVJYd3RTdkNWR1JFZVlmbEN6X1Q1cnRsRUJaUWwzR2psMnhjWGtLbThfUi1ydG5OTkFnMW1vMDQ2MHBFUFB2eGFtSUFDcFFWMGR3cUotSkM4QVpTeGlfd2pTT2VKeXBmM1czOE12cDg?oc=5",
-          "source": "Land Steiermark - Politik",
+          "title": "Murtalbahn und Weizer Bahn: Elektrifizierung und Dekarbonisierung geplant - MeinBezirk.at",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdWt6TkVPQXVhTGw5V1VaM2FOWFdTRG0yaUliSlItSXA0VVlhMGVJNHNVaEl2U2d2Qy1wTk9rc3lVVzVIRm5lNXdMQUlqY2NaWjRyRGdLejBRXzFBWXp5Tlc5aXFydDdkdzBkdEx3OWtrTkR6czNUZGwxT2ZhYnMtbGpQTng4dzBDUGlxRGVNR01fQy1xMVdtVnhNZ01HbjRjYXVweWZ3SQ?oc=5",
+          "source": "MeinBezirk.at",
           "date": "21. Dec 2026"
         },
         {
-          "title": "Bund und Land teilen 102,4 Millionen Euro für steirische Bahnen - nachrichten.jetzt",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZ01FR2xZd2NkdTNsTktwaHZUZndYdmp5Uk9wMU1lRFZUQnJnTWI0ZFlLeXM5eWJPeXJNeVhBSHNsN1JEV1NRc3dmLTFwQmY2ZmlvZVowYWZid0tZNElEOUV0Ujd1V1ZzaEVwcC1QOHNydmpuRTVyamJFNE9VOVVIZ3hHbkpvWlFVR3NZUW14SEtGcGFKX2xNdjFEclJWU0U?oc=5",
-          "source": "nachrichten.jetzt",
-          "date": "21. Dec 2026"
+          "title": "Über 100 Mio. Euro für steirische Bahnen freigegeben - steiermark.ORF.at",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5nWllDNFNoZXVfbTBHZ3BNaGtTOTF2ZnZseG9XdEt1MDNTSnd2SWViaHM2TDktWm53NGdVbktjczRGUWRVN0FuYUFqaDdMQi1ELWxENQ?oc=5",
+          "source": "steiermark.ORF.at",
+          "date": "22. Dec 2026"
         }
       ]
     },
