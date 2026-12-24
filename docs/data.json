@@ -1,12 +1,12 @@
 {
-  "generated": "23. December 2026, 08:43 UTC",
+  "generated": "24. December 2026, 08:45 UTC",
   "ai_provider": "Claude Haiku 4.5",
   "categories": {
     "energie": {
       "label": "Energie & Energiewende",
       "icon": "⚡",
       "color": "#1a5c38",
-      "summary": "Die Steiermark treibt ihre Energiewende durch mehrere ambitionierte Projekte voran, insbesondere durch Geothermiebohrungen bei Graz und St. Marein sowie den Bau großflächiger Photovoltaikanlagen wie dem 12-Hektar-PV-Park in Krottendorf. Diese Investitionen in erneuerbare Energiequellen sollen die Fernwärmeversorgung diversifizieren und die Stromproduktion aus Solarenergie erheblich ausbauen.",
+      "summary": "Die Steiermark treibt ihre Energiewende durch konkrete Großprojekte voran, insbesondere mit dem Startschuss für ein Geothermieprojekt zur Fernwärmeversorgung in Graz und dem Baustart eines 12 Hektar großen Photovoltaik-Parks in Krottendorf. Damit setzt das Bundesland auf eine diversifizierte Strategie zur Nutzung erneuerbarer Energiequellen und zur Dekarbonisierung der Wärmeversorgung.",
       "items": [
         {
           "title": "Startschuss für Geothermieprojekt gefallen - steiermark.ORF.at",
@@ -27,28 +27,16 @@
           "date": "18. Dec 2026"
         },
         {
-          "title": "Geothermieprojekt „Tiefenkraft“: OMV bohrt bei Graz - VOL.AT",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNd3ctN0lDNEt6TXRtY2lrMVpzamNocmdzYWhQbmUzclBVLUxQZUJtaEVFMTh0UzdmOUxGcFNMRmRfRFFGUTdBazhWYjhoRkpacEk2aXFiTnR2TG5HTkIzSDlpZ045NGluMXVhQzUzZWVKZFFnTUpIaHpDallueVFRQ1pSZ1lfU0k4OTQ4MjdB?oc=5",
-          "source": "VOL.AT",
-          "date": "18. Dec 2026"
-        },
-        {
           "title": "null - austria.com",
           "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNV2JBb1lOQjV2WUNWQkx5RVBaZFhzWHVpYTdKSzV2ekdBNk0zRjF4V096Wlh1SDI1ZjJVQlFOYl82dElBS3NHcjBmRTAxLWw1UzJfc3RnQUc3a3VNOEZrbVRpLWlHLU1sWEZuOGV3aTRncnB3dm9xVHk1c1dIc2V4a1hlajdDSFZRQnd5NmJCR0lpXzZORTQ0dlJROUdrQQ?oc=5",
           "source": "austria.com",
           "date": "18. Dec 2026"
         },
         {
-          "title": "Probebohrung in St. Marein: Ziel in 4650 Metern Tiefe - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMVRaQjJOQ3I2V0dPSjRhN0cteW8ydG1wTzFIcldDTzZQS3BGLUVUN0lIU0RqR2ZydVJYVlpmTExoX2dlSE1jQW5LSjhpdm0ySzY0YUg3ZUJJNm9rejBMRG5PTWpXRDl1WHVRODRwTkVXNVhXeVZNOVh0dHJFRmd0Vmsxc2xFX2hEa2dGRnhkcDJsRVo5Y2ZyMGJLdGNiMzFqdHdINWRqVGJ3NWF0TDhJ?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "18. Dec 2026"
-        },
-        {
           "title": "Gemeinde unter Schock - Tod durch Notstromgerät: Paar stirbt in Haus - Kronen Zeitung",
           "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1aLXRXSFNNRWZEU19qTDU4Y1cyaGluY00zYnNTRTFScVpadU03ZjdJbHhSd3BVTVp1MEVHaUo5bXpKdTZyQUZF?oc=5",
           "source": "Kronen Zeitung",
-          "date": "22. Dec 2026"
+          "date": "24. Dec 2026"
         },
         {
           "title": "Baum stürzt in Stromleitung: Großflächiger Stromausfall in Mürzsteg - 5 Minuten",
@@ -69,18 +57,18 @@
       "label": "Technik & Normung",
       "icon": "🔧",
       "color": "#003399",
-      "summary": "Die Steiermark hat ein millionenschweres Förderpaket für den Heizungstausch geschnürt, das ab 2027 jeden Haushalt mit 1.000 Euro Steiermarkbonus unterstützen soll, um den Umstieg auf moderne Heizsysteme zu beschleunigen. Dieses Anreizprogramm zielt darauf ab, die Sanierungsquote bei Heizungsanlagen deutlich zu erhöhen und damit die Energiewende im Wohnungsbestand voranzutreiben.",
+      "summary": "Die Steiermark führt ab 2027 ein neues Förderpaket mit einem \"Steiermarkbonus\" ein, das Haushalte mit 1.000 Euro beim Austausch alter Heizungssysteme unterstützen soll. Dieses Millionenpaket der Landesregierung zielt darauf ab, den Heizungstausch zu beschleunigen und damit die energetische Sanierung von Gebäuden voranzutreiben.",
       "items": [
-        {
-          "title": "Einbruch bei Heizungstausch: Steiermark macht Millionen locker - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTWNlT1dSbE5PYzBZYWlEdENRdzNlUnoyTGpNdjNMeGxVdlBNQlFyYWQ2Um9TRE1HZy1PUUdNTzZZamtNb3JqTS1HbE5paEZIVXI5SzFEYWczTjduUVE0dlk3SEhUZGtDYllqVVl6V1N0YTNYalVOYzJfTzFoSF9ubzU4U2tHTkN6dlo1aTVjaDFuTjZPSlIxRFZhM0FuQW9qanpHcVVmZjJHMlE?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "22. Dec 2026"
-        },
         {
           "title": "Neue Heizungsförderung in der Steiermark: Wer sich 1.000 Euro sichern kann - 5 Minuten",
           "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTUdyX0dZS1pxWmZEWGRYeTFsdHlKN2s1dzJCZzBCRTlFMU5wQ29DR0hJV2ZDSVVmclV4REMtSlVreWM4WHR2aHZMY2VDeDFmdlkybUtYWURmbDFpUTBaWUVqWnZsLXJZTkVDQWhxRHBoZUhPSXNhUVQza0pCS0pITnNjdWNlZnVwV3d1T1RHTXM0WFhiNjN4empsSVUwWFJid00td3VmUW1JRUFia0NrRFFRUWJveE02RUVJRg?oc=5",
           "source": "5 Minuten",
+          "date": "22. Dec 2026"
+        },
+        {
+          "title": "Heizungstausch soll mehr Fahrt aufnehmen – Landesregierung beschließt „Steiermarkbonus“ - Land Steiermark News Portal",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE40SzNvX1drczVkLUp5c1AxRVU4WEE0OFloZEpxQkdZR1YxbVJzbUJYM0pYZUVYZjNkd1pVdWFtN1JSb2lvcUpIbE1SSTl2LVc2RlEzcVFOSmk4TDRjN1NCbmtpeWlxV0dLNmRnNFJqdw?oc=5",
+          "source": "Land Steiermark News Portal",
           "date": "22. Dec 2026"
         },
         {
@@ -90,22 +78,22 @@
           "date": "18. Dec 2026"
         },
         {
+          "title": "Einbruch bei Heizungstausch: Steiermark macht Millionen locker - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTWNlT1dSbE5PYzBZYWlEdENRdzNlUnoyTGpNdjNMeGxVdlBNQlFyYWQ2Um9TRE1HZy1PUUdNTzZZamtNb3JqTS1HbE5paEZIVXI5SzFEYWczTjduUVE0dlk3SEhUZGtDYllqVVl6V1N0YTNYalVOYzJfTzFoSF9ubzU4U2tHTkN6dlo1aTVjaDFuTjZPSlIxRFZhM0FuQW9qanpHcVVmZjJHMlE?oc=5",
+          "source": "Kleine Zeitung",
+          "date": "22. Dec 2026"
+        },
+        {
           "title": "Steiermark schnürt Millionenpaket für den Tausch von Heizungen - Der Grazer",
           "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORVJmMlNQLWZ5dDRrQmh2VVdWbDhST29TdHRJblJOQUdmWFdkdzRJcHcwaEZZQnBMMkpNN2lGek1kX3BpVzhYNGJWYU5VdExjVzlIUXNZcU5uU2Y4ZHFsSTRZWGpzQ2VfVDg3TE41NEtpVy1OQ2tiVEwyUk13S1VNczhjU3JXNElJdjF1R09Fd2I?oc=5",
           "source": "Der Grazer",
-          "date": "22. Dec 2026"
+          "date": "20. Dec 2026"
         },
         {
-          "title": "Heizungstausch soll mehr Fahrt aufnehmen – Landesregierung beschließt „Steiermarkbonus“ - Land Steiermark - Politik",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIelNSdUN2RkU3Qk1xcnZ5djlPSVd6WTR3cEItQTUwQ3RMN1phV0toYWU3dGtaSDQ3N25yVlF1YTdpR3MwSWdKWk1NV1N6V2RXYlJzLTdHSXBrMmJKaEZUc3pmXy1iWm11WHhuQUVUUk42M3M?oc=5",
-          "source": "Land Steiermark - Politik",
-          "date": "22. Dec 2026"
-        },
-        {
-          "title": "1.000 Euro pro Haushalt: Neuer Förderbonus soll Heizungstausch in der Steiermark ankurbeln - MeinBezirk.at",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQR09VN1p0RGRzWnktX0lkODJxeGJfWWxYeU43QUlOdXcyWG82YlBRZEh2MU5LaWRPVGhBMjRVd1ByOV81enlPRDRCdWZFTURPUVYzTlhyb1VzZDhrX3E2NW9aZE1qVTZfS0FQZV9uWGpkVnZ5UlNJemJRa3JXOEhLRk5xVENidEljYTJiYnZOSk9RNGJhNkJHaV9nbFlZbXRGbWlGT0NOMUszQUhfaHkyM01nZFRnN3BqZmNzcS1WSQ?oc=5",
-          "source": "MeinBezirk.at",
-          "date": "22. Dec 2026"
+          "title": "1.000 Euro Bonus für den Austausch alter Heizungen ab 2027 - KOSMO | Eine starke Verbindung!",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaW9oUkhRc1FCRE1DSVdLUWhkTmJOYXhETzYxRXR2Vk85T0k0emZWVUw0TWl3S2E5Y01IbEpPNjF5Vi1BMHBVVW40dkJmT0hJVnlSZU5yVVdBR0JUd2cyMFZ4eVl0eDBZMHFlU25vZWp4aUtrd1NJMk1HLWxKcVZEekg0M3VVVm53?oc=5",
+          "source": "KOSMO | Eine starke Verbindung!",
+          "date": "23. Dec 2026"
         },
         {
           "title": "Steiermark bietet ab 2027 1.000 Euro für den Heizungstausch - nachrichten.jetzt",
@@ -114,9 +102,9 @@
           "date": "22. Dec 2026"
         },
         {
-          "title": "Supraleiter mit bislang höchster Temperatur entdeckt - derStandard.de",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdHVkN0FLaDdIcHV2ekxMbjlodDJDNkY0cmtVTDhtckNuSWpZMXUtdVdUY1duaGxoRi1kMkJYRTZLWG1nVTM4Y1RNQ3lSemxhNXNkTUZTNzdsMFRDNmZkXzlJYVFQNDFKTzBITWRKNlRVZzRtcTdPQTlBOFM4T1lYa0hqMjRKVU9PMldZcjdSUTJnRVcwdVRUZ3lWempPZ28zQXc?oc=5",
-          "source": "derStandard.de",
+          "title": "1.000 Euro pro Haushalt: Neuer Förderbonus soll Heizungstausch in der Steiermark ankurbeln - MeinBezirk.at",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQR09VN1p0RGRzWnktX0lkODJxeGJfWWxYeU43QUlOdXcyWG82YlBRZEh2MU5LaWRPVGhBMjRVd1ByOV81enlPRDRCdWZFTURPUVYzTlhyb1VzZDhrX3E2NW9aZE1qVTZfS0FQZV9uWGpkVnZ5UlNJemJRa3JXOEhLRk5xVENidEljYTJiYnZOSk9RNGJhNkJHaV9nbFlZbXRGbWlGT0NOMUszQUhfaHkyM01nZFRnN3BqZmNzcS1WSQ?oc=5",
+          "source": "MeinBezirk.at",
           "date": "22. Dec 2026"
         }
       ]
@@ -125,19 +113,13 @@
       "label": "Klimaschutz & Nachhaltigkeit",
       "icon": "🌿",
       "color": "#1a6b3c",
-      "summary": "Österreich und die Steiermark müssen ihre Treibhausgasemissionen deutlich schneller reduzieren, weshalb die Landesregierung mit umfangreichen Fördermaßnahmen wie dem „Steiermarkbonus\" für Heizungstausch, Geothermieprojekten und der Elektrifizierung von Bahnstrecken gegensteuert. Trotz dieser ambitionierten Klimaschutzmaßnahmen zeigen aktuelle Prognosen, dass die bisherigen Anstrengungen nicht ausreichen und die Emissionen teilweise noch ansteigen.",
+      "summary": "Die Steiermark intensiviert ihre Klimaschutzmaßnahmen durch konkrete Investitionen in die Wärmewende mit dem neuen \"Steiermarkbonus\" für Heizungstausch und die Erschließung von Geothermie, während gleichzeitig die Dekarbonisierung des Verkehrssektors durch die Elektrifizierung von Bahn strecken vorangetrieben wird. Allerdings zeigen aktuelle Prognosen des Wegener Centers, dass Österreich und damit auch die Steiermark ihre Treibhausgasreduktionsziele deutlich ambitionierter verfolgen müssen, um die erforderlichen Klimaziele zu erreichen.",
       "items": [
         {
           "title": "Neue Prognose des Wegener Centers: Österreich muss Treibhausgase deutlich stärker reduzieren - MeinBezirk.at",
           "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNc2c0VmtsSTVFWXRhVGhYd0VJeFZXS1JxN0lOZEVGOXlQb0cxeXp5Y0Rvdk11UnZjVzBkaGpYSHNRYzVzSkhCWTdCQW5HVWY3TDc3WXhQa3VoS0FlZjVWbHMtNi1fZ3pTUThyM1llbTVabjl6UUlabW1RZnBnMUZZMmlYTGlITUZJYWItOHo1WmNOY1pvX05mUGkycUZfdUphbnJqWUM1cm8wQkdOaEVscmFHZDF6M1l1MXc?oc=5",
           "source": "MeinBezirk.at",
           "date": "21. Dec 2026"
-        },
-        {
-          "title": "Hohe Förderung: Stadtgemeinde Lienz wird zum Klima-Pionier - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWng3aE5ESVVlSlF6Z2hGMTRjeVE5S3E2Z01mRnAydHQ5dHd2NF93VkE1a0lRZFdTaFdZWTFSVVUtNlFRSHY4MjhlV3BsMmJTeVVXNEVhSHo5MWxGSFNxdU52cFhnNnVkd0RVaXcxTkVlZzhjMW1hTkVmRFFhcXJsdmpZWXl4dG4xTUpCYU1GY1ZXYm5FWVNGZ0xPRjRtQWhETUxHUlFrSQ?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "16. Dec 2026"
         },
         {
           "title": "Startschuss für Geothermieprojekt gefallen - steiermark.ORF.at",
@@ -155,7 +137,7 @@
           "title": "Steiermark schnürt Millionenpaket für den Tausch von Heizungen - Der Grazer",
           "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORVJmMlNQLWZ5dDRrQmh2VVdWbDhST29TdHRJblJOQUdmWFdkdzRJcHcwaEZZQnBMMkpNN2lGek1kX3BpVzhYNGJWYU5VdExjVzlIUXNZcU5uU2Y4ZHFsSTRZWGpzQ2VfVDg3TE41NEtpVy1OQ2tiVEwyUk13S1VNczhjU3JXNElJdjF1R09Fd2I?oc=5",
           "source": "Der Grazer",
-          "date": "22. Dec 2026"
+          "date": "20. Dec 2026"
         },
         {
           "title": "Steiermark bietet ab 2027 1.000 Euro für den Heizungstausch - nachrichten.jetzt",
@@ -164,15 +146,21 @@
           "date": "22. Dec 2026"
         },
         {
-          "title": "Treibhausgas-Emissionen steigen 2026 laut Wifo leicht - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQU04N1Z0azQzM0VuV2Q3ZGs5aGplQjVMVjRNcmlyVkxMT0VFbHk2bXBkcW15aDMtc25pVzR2bFI3QXRNOHdRV3hjdHhwQjZHUU0yODVoR2I0OWlfc0dOVTNDemRUSGRkeDZTcUtSa3o1TUNIRkVrRnl1b3RreGNmRDNKa1VvQnFjeW1zdlNFWGdmbHBYcl9lR0pYd0Y?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "17. Dec 2026"
+          "title": "1.000 Euro Bonus für den Austausch alter Heizungen ab 2027 - KOSMO | Eine starke Verbindung!",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaW9oUkhRc1FCRE1DSVdLUWhkTmJOYXhETzYxRXR2Vk85T0k0emZWVUw0TWl3S2E5Y01IbEpPNjF5Vi1BMHBVVW40dkJmT0hJVnlSZU5yVVdBR0JUd2cyMFZ4eVl0eDBZMHFlU25vZWp4aUtrd1NJMk1HLWxKcVZEekg0M3VVVm53?oc=5",
+          "source": "KOSMO | Eine starke Verbindung!",
+          "date": "23. Dec 2026"
         },
         {
           "title": "Murtalbahn und Weizer Bahn: Elektrifizierung und Dekarbonisierung geplant - MeinBezirk.at",
           "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdWt6TkVPQXVhTGw5V1VaM2FOWFdTRG0yaUliSlItSXA0VVlhMGVJNHNVaEl2U2d2Qy1wTk9rc3lVVzVIRm5lNXdMQUlqY2NaWjRyRGdLejBRXzFBWXp5Tlc5aXFydDdkdzBkdEx3OWtrTkR6czNUZGwxT2ZhYnMtbGpQTng4dzBDUGlxRGVNR01fQy1xMVdtVnhNZ01HbjRjYXVweWZ3SQ?oc=5",
           "source": "MeinBezirk.at",
+          "date": "21. Dec 2026"
+        },
+        {
+          "title": "Elektrifizierung der Weizer Bahn und Planung der Murtalbahn sind auf Schiene - Land Steiermark News Portal",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5V3RiSU04UDMyM1ZEaHM2TkRCT2w2d1FkSlZWUFl2ejFaanlKVUVUSmp4OV9jX2RqWTA0dEtTeXVEQkE3azJMcEJFQnF4VHVHM1ViZElERFIwc08yVzVQTkMzTHh2WnpYMmxpU0tMdw?oc=5",
+          "source": "Land Steiermark News Portal",
           "date": "21. Dec 2026"
         }
       ]
@@ -181,8 +169,14 @@
       "label": "Förderungen",
       "icon": "💶",
       "color": "#7b4f12",
-      "summary": "Die Bundesregierung kürzt die Steuerförderung für Gebäudesanierungen, was Hausbesitzer und Investoren in der Steiermark bei ihren Renovierungsprojekten finanziell stärker belastet. Parallel dazu müssen sich Interessenten auf veränderte Förderbedingungen bei Energie- und Wohnbauförderungen einstellen, da die bisherige Unterstützungsintensität reduziert wird.",
+      "summary": "Die Bundesförderung für energetische Sanierungen wird durch eine Kürzung der Steuerrabatte reduziert, was Modernisierungsmaßnahmen weniger attraktiv macht. Diese Änderung betrifft sowohl Sanierungen als auch Neubauten und führt zu geringeren steuerlichen Anreizen für Bauherren und Eigentümer.",
       "items": [
+        {
+          "title": "Förderung energetische Sanierung und Neubau: Weniger Steuerrabatt für Modernisierungen - Stiftung Warentest",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVjVrOXdjSzY0WWtsajVOTXNfZWJRSXBLcHhUemc3SkhUWVhsNnJpdGY4NVpOeWZUOHpNRzBidmVqRTJVQ3lkeWJJdmFicEZnVXJodl9QR1o4amdoc1RpT052NG9EeHBRZF9IaDNQRHYxeHVhX1lzVzFhWGo2alFLemdiRkFrX1h4QjFXNUJ3?oc=5",
+          "source": "Stiftung Warentest",
+          "date": "21. Dec 2026"
+        },
         {
           "title": "Bundesrat: Steuerförderung für Sanierung wird gekürzt - Onetz",
           "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRGFjSVl2VzF3ZVRYUjk0cFFYUWpEZUEyZ0dzdXdNNk1YYjk4dzdKVEp6cFR5am5GcDdEeDc0TTBqZWZCQ2V1V1BPa3lvRFFqMGxkempabXoxeFdSX01rOUlQenNyQkhZN2s3M3VUS2JwUVZBYnJZellkU0R4Y210c3pwX2ZjZi1BUGhIblhFVGxnQjNCMjJtVnBtXzJiOU1jR1NtQTJR?oc=5",
