@@ -1,12 +1,12 @@
 {
-  "generated": "26. December 2026, 08:35 UTC",
+  "generated": "27. December 2026, 08:44 UTC",
   "ai_provider": "Claude Haiku 4.5",
   "categories": {
     "energie": {
       "label": "Energie & Energiewende",
       "icon": "⚡",
       "color": "#1a5c38",
-      "summary": "Ich kann diese Nachrichtentitel nicht sinnvoll zusammenfassen, da sie sich nicht auf Energiepolitik, erneuerbare Energiequellen, Energieversorgung oder Energieeffizienz in der Steiermark beziehen. Lediglich der zweite Titel erwähnt einen PV-Park, während die anderen beiden von einem Autounfall und einem Todesfall handeln, die keinen Bezug zur Energiewende haben.",
+      "summary": "Die Steiermark vorantreiben bei der Energiewende mit dem Baustart eines großflächigen Solarparks in Krottendorf, während gleichzeitig innovative Geothermieprojekte wie in Wien zeigen, wie erneuerbare Wärmequellen zukünftig tausende Haushalte versorgen können. Allerdings verdeutlichen Unfälle mit Notstromaggregaten die Notwendigkeit, bei der Energieversorgung auch auf Sicherheitsaspekte zu achten.",
       "items": [
         {
           "title": "Mit Auto in die eiskalte Mürz gestürzt - steiermark.ORF.at",
@@ -21,10 +21,16 @@
           "date": "21. Dec 2026"
         },
         {
+          "title": "Tiefengeothermie-Anlage in Wien soll 70.000 Haushalte wärmen - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOXNtcjczVnpxNzNOdlVZLUpzN2NUQk5IN1VMaUllcVdEUmctcFlGSmZmVkJUMERaN0pIcm92eUtCSlA5Umt5S25IdWJLM0RyaXNOeVUxanlxclpKclVqYzgwUGN3SXZldGZyWm1hRHh6TEYydUNPYWNkamZHVXBlMGlCekM1Vkp5Q1pWQUQ5LWJOTW5rSkFEY2NJWC12NWc?oc=5",
+          "source": "Kleine Zeitung",
+          "date": "22. Dec 2026"
+        },
+        {
           "title": "Gemeinde unter Schock - Tod durch Notstromgerät: Paar stirbt in Haus - Kronen Zeitung",
           "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1aLXRXSFNNRWZEU19qTDU4Y1cyaGluY00zYnNTRTFScVpadU03ZjdJbHhSd3BVTVp1MEVHaUo5bXpKdTZyQUZF?oc=5",
           "source": "Kronen Zeitung",
-          "date": "25. Dec 2026"
+          "date": "26. Dec 2026"
         }
       ]
     },
@@ -32,7 +38,7 @@
       "label": "Wohnbau & Wohnförderung",
       "icon": "🏠",
       "color": "#c8102e",
-      "summary": "Ich kann die Zusammenfassung leider nicht wie gewünscht erstellen, da die drei angegebenen Nachrichtentitel sich primär auf Wien und Österreich beziehen und nicht auf die Steiermark. Als Experte für steirische Wohnbauförderung kann ich nur auf Basis von Informationen zu steirischen Wohnbau- und Wohnförderungsthemen aussagekräftige Zusammenfassungen liefern.",
+      "summary": "Ich kann diese Aufgabe leider nicht vollständig erfüllen, da die angegebenen Nachrichtentitel sich primär auf Wien und den Wiener Gemeindebau beziehen und nicht auf die Steiermark. Als Experte für steirische Wohnbauförderung kann ich nur zu steirischen Themen sachkundig Stellung nehmen. Die Titel behandeln eine Rauchmelder-Nachrüstung in Wiener Gemeindebau-Wohnungen sowie Dokumentationsinhalte, die keine spezifischen Informationen zu steirischen Wohnbau- oder Fördermaßnahmen enthalten.",
       "items": [
         {
           "title": "Rauchmelder-Offensive im Wiener Gemeindebau: 26.000 Wohnungen nachgerüstet - 5 Minuten",
@@ -41,10 +47,10 @@
           "date": "26. Dec 2026"
         },
         {
-          "title": "Mein Gemeindebau - Österreich (S10/F111) im TV Programm: 07.01. - 21:20 - ATV - HÖRZU",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUG96TmpSVi1PTlo5dGRfWGxIaWhhUTEyYlp4bU12ODVfNm5zYjN4UXRrTkwtWDBOb0xiR2dKb1E5QUp6T0NJa0llU05LWTd2M0RkaDRSZl9TVDlDQU9qRFdiRnMwa3pmSWFmU2lJb1YwbngtNmpqTnJBYkJ0T3I3NjdQOA?oc=5",
-          "source": "HÖRZU",
-          "date": "24. Dec 2026"
+          "title": "Mein Gemeindebau - Österreich (Dokumentation): Donnerstag, 07.01., 21:20, ATV - tele.at",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPY0JxNldldThjV3VUNEhOUXdpQU5rYTZFd0ZtUlRQZHZuRkxQd2VfZmZJSTRBLW1hYlBjcTlaYUl1ZU42N09rUW1RdW9iUFNqNklSQmh2QUNfdFRvU3hGZXJHSmk1Y1BOQ2VJcENUUnRSTVVBMEQ4YmVuMDJfam9TREl3?oc=5",
+          "source": "tele.at",
+          "date": "25. Dec 2026"
         },
         {
           "title": "ATV - Die Reportage - tele.at",
@@ -58,7 +64,7 @@
       "label": "Technik & Normung",
       "icon": "🔧",
       "color": "#003399",
-      "summary": "Ab 2027 tritt in Österreich eine Solarpflicht in Kraft, während die Steiermark gleichzeitig mit einem neuen „Steiermarkbonus\" von 1.000 Euro pro Haushalt den Heizungstausch fördern will, um den Umstieg auf moderne Heizsysteme zu beschleunigen. Diese kombinierten Maßnahmen sollen die thermische Sanierung und die Nutzung erneuerbarer Energien im Gebäudebestand vorantreiben.",
+      "summary": "Die Steiermark fördert ab 2027 den Austausch alter Heizungsanlagen mit einem neuen Förderbonus von 1.000 Euro pro Haushalt, um den Umstieg von Öl- und Gasheizungen zu beschleunigen. Parallel dazu tritt 2027 eine Solarpflicht in Kraft, die Gebäude mit Solaranlagen ausstatten muss und damit die Energiewende im Baubereich vorantreibt.",
       "items": [
         {
           "title": "Solarpflicht startet 2027 - Handwerk + Bau",
@@ -73,15 +79,9 @@
           "date": "22. Dec 2026"
         },
         {
-          "title": "Heizungstausch soll mehr Fahrt aufnehmen – Landesregierung beschließt „Steiermarkbonus“ - Land Steiermark News Portal",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE40SzNvX1drczVkLUp5c1AxRVU4WEE0OFloZEpxQkdZR1YxbVJzbUJYM0pYZUVYZjNkd1pVdWFtN1JSb2lvcUpIbE1SSTl2LVc2RlEzcVFOSmk4TDRjN1NCbmtpeWlxV0dLNmRnNFJqdw?oc=5",
-          "source": "Land Steiermark News Portal",
-          "date": "22. Dec 2026"
-        },
-        {
-          "title": "Einbruch bei Heizungstausch: Steiermark macht Millionen locker - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTWNlT1dSbE5PYzBZYWlEdENRdzNlUnoyTGpNdjNMeGxVdlBNQlFyYWQ2Um9TRE1HZy1PUUdNTzZZamtNb3JqTS1HbE5paEZIVXI5SzFEYWczTjduUVE0dlk3SEhUZGtDYllqVVl6V1N0YTNYalVOYzJfTzFoSF9ubzU4U2tHTkN6dlo1aTVjaDFuTjZPSlIxRFZhM0FuQW9qanpHcVVmZjJHMlE?oc=5",
-          "source": "Kleine Zeitung",
+          "title": "Heizungstausch soll mehr Fahrt aufnehmen – Landesregierung beschließt „Steiermarkbonus“ - Land Steiermark - Politik",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIelNSdUN2RkU3Qk1xcnZ5djlPSVd6WTR3cEItQTUwQ3RMN1phV0toYWU3dGtaSDQ3N25yVlF1YTdpR3MwSWdKWk1NV1N6V2RXYlJzLTdHSXBrMmJKaEZUc3pmXy1iWm11WHhuQUVUUk42M3M?oc=5",
+          "source": "Land Steiermark - Politik",
           "date": "22. Dec 2026"
         },
         {
@@ -101,6 +101,12 @@
           "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQR09VN1p0RGRzWnktX0lkODJxeGJfWWxYeU43QUlOdXcyWG82YlBRZEh2MU5LaWRPVGhBMjRVd1ByOV81enlPRDRCdWZFTURPUVYzTlhyb1VzZDhrX3E2NW9aZE1qVTZfS0FQZV9uWGpkVnZ5UlNJemJRa3JXOEhLRk5xVENidEljYTJiYnZOSk9RNGJhNkJHaV9nbFlZbXRGbWlGT0NOMUszQUhfaHkyM01nZFRnN3BqZmNzcS1WSQ?oc=5",
           "source": "MeinBezirk.at",
           "date": "22. Dec 2026"
+        },
+        {
+          "title": "Absage an Öl und Gas - Millionenpaket soll Tausch von Heizungen befeuern - Kronen Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1aVDVnak1nWE5UekVJRVdybFhVYnFpOF9qWFJqVDdUS0FyNkw2MC1oQVJVQVN5X3JGc2pfRndYVlFkQQ?oc=5",
+          "source": "Kronen Zeitung",
+          "date": "22. Dec 2026"
         }
       ]
     },
@@ -108,7 +114,7 @@
       "label": "Klimaschutz & Nachhaltigkeit",
       "icon": "🌿",
       "color": "#1a6b3c",
-      "summary": "Österreich und die Steiermark müssen ihre Anstrengungen zur Treibhausgasreduktion deutlich intensivieren, um ihre Klimaziele zu erreichen und wirtschaftliche Konsequenzen zu vermeiden. Mit Maßnahmen wie der geplanten Förderung von Heizungstausch ab 2027 werden erste konkrete Schritte zur Dekarbonisierung eingeleitet, doch diese reichen bei weitem nicht aus, um den notwendigen Wandel zu bewältigen.",
+      "summary": "Österreich und die Steiermark müssen ihre Treibhausgasemissionen deutlich schneller reduzieren, um Klimaziele zu erreichen und hohe Kosten zu vermeiden, wobei Verzögerungen beim Klimaschutz erhebliche wirtschaftliche Konsequenzen haben könnten. Die Steiermark investiert massiv in Dekarbonisierung durch über 100 Millionen Euro für die Elektrifizierung von Bahn-Infrastruktur sowie durch Förderungen für Heizungstausch ab 2027, um den Verkehrs- und Wärmesektor nachhaltiger zu gestalten.",
       "items": [
         {
           "title": "Neue Prognose des Wegener Centers: Österreich muss Treibhausgase deutlich stärker reduzieren - MeinBezirk.at",
@@ -127,6 +133,36 @@
           "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdnY1blpIMnYwYTB1Q2c0cDNEMVBObF9Zak5VVVVuUVZjWVluSGNqRGVjbTFoZWx5V1d5a1hxdnhLVkZjQk1zdWd5UUtzWWljM2ZaVWxIWi1qRnhvMjJiQ2RDc1U0b19KdXA0N3g0aG9sMDVJQ2haZFlvdlR1THFGd3BrdTZROGRqdWFETGJpTnhKVUk0d1VQMlJVaw?oc=5",
           "source": "nachrichten.jetzt",
           "date": "22. Dec 2026"
+        },
+        {
+          "title": "Murtalbahn und Weizer Bahn: Elektrifizierung und Dekarbonisierung geplant - MeinBezirk.at",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdWt6TkVPQXVhTGw5V1VaM2FOWFdTRG0yaUliSlItSXA0VVlhMGVJNHNVaEl2U2d2Qy1wTk9rc3lVVzVIRm5lNXdMQUlqY2NaWjRyRGdLejBRXzFBWXp5Tlc5aXFydDdkdzBkdEx3OWtrTkR6czNUZGwxT2ZhYnMtbGpQTng4dzBDUGlxRGVNR01fQy1xMVdtVnhNZ01HbjRjYXVweWZ3SQ?oc=5",
+          "source": "MeinBezirk.at",
+          "date": "21. Dec 2026"
+        },
+        {
+          "title": "Elektrifizierung der Weizer Bahn und Planung der Murtalbahn sind auf Schiene - Land Steiermark News Portal",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5V3RiSU04UDMyM1ZEaHM2TkRCT2w2d1FkSlZWUFl2ejFaanlKVUVUSmp4OV9jX2RqWTA0dEtTeXVEQkE3azJMcEJFQnF4VHVHM1ViZElERFIwc08yVzVQTkMzTHh2WnpYMmxpU0tMdw?oc=5",
+          "source": "Land Steiermark News Portal",
+          "date": "21. Dec 2026"
+        },
+        {
+          "title": "Über 100 Mio. Euro für steirische Bahnen freigegeben - steiermark.ORF.at",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5nWllDNFNoZXVfbTBHZ3BNaGtTOTF2ZnZseG9XdEt1MDNTSnd2SWViaHM2TDktWm53NGdVbktjczRGUWRVN0FuYUFqaDdMQi1ELWxENQ?oc=5",
+          "source": "steiermark.ORF.at",
+          "date": "22. Dec 2026"
+        },
+        {
+          "title": "102 Millionen Euro für Weizer Bahn und Murtalbahn - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbWVoeGZmdnVfYlBuSXg1ZFBHMHRrQUc5Sk1YYUU5TlcxVmpWVlZ4WHVrZHR2RkJ0bXEydWNydk1YbzZ1SFBvZnVQZGVkZGNIRFc0LU1KbU1KV1VPQ2s0eFo4QjJESVl3Y0pLWkF3VVVXQVdOX2xmWVdOYWtoTGtuYlVYbC1MdXJPUXJiU1RVdHljTjNIaWdYcmV2ODg?oc=5",
+          "source": "Kleine Zeitung",
+          "date": "21. Dec 2026"
+        },
+        {
+          "title": "Bund und Land teilen 102,4 Millionen Euro für steirische Bahnen - nachrichten.jetzt",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZ01FR2xZd2NkdTNsTktwaHZUZndYdmp5Uk9wMU1lRFZUQnJnTWI0ZFlLeXM5eWJPeXJNeVhBSHNsN1JEV1NRc3dmLTFwQmY2ZmlvZVowYWZid0tZNElEOUV0Ujd1V1ZzaEVwcC1QOHNydmpuRTVyamJFNE9VOVVIZ3hHbkpvWlFVR3NZUW14SEtGcGFKX2xNdjFEclJWU0U?oc=5",
+          "source": "nachrichten.jetzt",
+          "date": "21. Dec 2026"
         }
       ]
     },
@@ -134,8 +170,20 @@
       "label": "Förderungen",
       "icon": "💶",
       "color": "#7b4f12",
-      "summary": "Der Klimabonus wird von vielen Österreichern verspätet in Anspruch genommen, was zu Verzögerungen bei der Auszahlung führt, während gleichzeitig die Steuervergünstigungen für energetische Sanierungen und Neubauten reduziert werden und damit die Förderung von Modernisierungsmaßnahmen weniger attraktiv wird.",
+      "summary": "Betrüger nutzen gefälschte Klimabonus-SMS, um Österreicher um ihre Bankdaten zu bringen, während legitime Klimabonus-Empfänger teilweise zu spät ihre Auszahlungen abholen. Die Förderungen für energetische Sanierungen und Neubauten werden durch reduzierte Steuerrabatte für Modernisierungen weniger attraktiv gestaltet.",
       "items": [
+        {
+          "title": "Warnung vor Klimabonus-SMS: Statt 400 Euro droht ein leeres Bankkonto - 5 Minuten",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSTV6WGd6ZHpDMVQyR0VtWHkxUlp0YUl0QkpqN1R3NkNxZWZ1NHVIWjh2dTlHYVluYmk0VjQtOGtDTjdpXy1JRlloeE5iczJWZE5HS1g3M0o2YWxFVDFIU3hJR0N2dDY2RTBsUWZQcWpLa0NqVDR2VDU0QXRsUllJS2hpQktUN2NkMkc3MlEtTGp5eExjeU9sOGNxZTYwQWFMMmstYUh3ZmEzLS1rd0dNOEdrQWVIdw?oc=5",
+          "source": "5 Minuten",
+          "date": "27. Dec 2026"
+        },
+        {
+          "title": "Neue Masche: Klimabonus-SMS räumt dein Konto leer - oe24",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMHZWeERHWGNHbkZKbllwZGpyZTU4QVE2QUdyTXJHS2xGcVVQMTM2ZnVjbzBHamd5WHhvZlUxUllXT2NtLVFMcy1Qa0g2VDY3WlVtUV8xRWcwZDNPNlRPZ2JwWk5nZWdlcEpDeVhYZTd3REdPMXlPdUE5ZUR4dDgxay04ZURhQ2RJ0gGOAUFVX3lxTE1PT2VBOHhWUDlleWdHNjlvcEhJX28zNTliNlYwQkQ0XzZsb0lSZzExUmJxMmI3QWZzR3k0OGlQMXFUdmtwdkt1ckdRblRVcVNtTVprdkdtdkxoNVAwSTRleFlyZl8teEE5MFlNQ3hnWk5ZMTJPNjQycm9Kel85NmhTcHFlZ09qa1BqcGtfaGc?oc=5",
+          "source": "oe24",
+          "date": "27. Dec 2026"
+        },
         {
           "title": "Klimabonus: Hunderte Österreicher haben sich 2026 verspätet ihr Geld geholt - 5 Minuten",
           "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQanZIVVZhbkFYQUFiUHhBZDdMdWllTl92Y2FiX3hNTko2QkFMR3J4STZoa1lHX0NKbDZId2VRVWp4WkxoZmFLSzIyU0FEZ3dnc0JXZXJ4WHpxWTdkc2xxTWlxRGdWUWxVYjBlVnNkcVB0X2czV3ZQaW9ibmwtVF80Y3E1bmFEaU9TSVo5LTl5Sl9pVVRkYXBOcUxyc0l4WGdKcXdLTXhXd1Y0SVljQkIxMF9CdmNIakNlRUV3SEFUOEg?oc=5",
