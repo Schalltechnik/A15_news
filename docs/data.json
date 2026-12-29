@@ -1,12 +1,12 @@
 {
-  "generated": "28. December 2026, 09:43 UTC",
+  "generated": "29. December 2026, 09:26 UTC",
   "ai_provider": "Claude Haiku 4.5",
   "categories": {
     "energie": {
       "label": "Energie & Energiewende",
       "icon": "⚡",
       "color": "#1a5c38",
-      "summary": "Ich kann diese Nachrichtentitel nicht sinnvoll zusammenfassen, da sie keine relevanten Informationen zur Energiepolitik, erneuerbaren Energiequellen, Energieversorgung oder Energieeffizienz in der Steiermark enthalten. Lediglich der zweite Titel bezieht sich auf Solarenergie, während die anderen beiden von Verkehrsunfällen und einem Todesfall handeln.",
+      "summary": "Ich kann diese Nachrichtentitel nicht sinnvoll zusammenfassen, da sie keinen erkennbaren Bezug zur steirischen Energiepolitik und Energiewende haben. Der erste Titel behandelt einen Verkehrsunfall, der zweite beschreibt ein Wiener Geothermieprojekt außerhalb der Steiermark, und der dritte berichtet von einem tragischen Unfall mit einem Notstromgerät – zusammen ergeben diese Meldungen keine kohärente Aussage zur steirischen Energieversorgung oder Energieeffizienz.",
       "items": [
         {
           "title": "Mit Auto in die eiskalte Mürz gestürzt - steiermark.ORF.at",
@@ -15,10 +15,10 @@
           "date": "25. Dec 2026"
         },
         {
-          "title": "Baustart für 12 Hektar großen PV-Park in Krottendorf - Elektrobranche",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRVFKLXVjRm1vWU9USWFMV3dyZnVJOUgyY3Zpa2d6WWdNOTh3MVl4VlpRYWhtdjByS1VmM0g4QlhaMHdaTFN6cGZfNFF1MzdjODVmZXIwODQ4Wm5UTEZxaUpDbjUyZ09oNldyZnhuMzlKM3RhSkdjZDkwQTYwUGdBVA?oc=5",
-          "source": "Elektrobranche",
-          "date": "21. Dec 2026"
+          "title": "Tiefengeothermie-Anlage in Wien soll 70.000 Haushalte wärmen - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOXNtcjczVnpxNzNOdlVZLUpzN2NUQk5IN1VMaUllcVdEUmctcFlGSmZmVkJUMERaN0pIcm92eUtCSlA5Umt5S25IdWJLM0RyaXNOeVUxanlxclpKclVqYzgwUGN3SXZldGZyWm1hRHh6TEYydUNPYWNkamZHVXBlMGlCekM1Vkp5Q1pWQUQ5LWJOTW5rSkFEY2NJWC12NWc?oc=5",
+          "source": "Kleine Zeitung",
+          "date": "22. Dec 2026"
         },
         {
           "title": "Gemeinde unter Schock - Tod durch Notstromgerät: Paar stirbt in Haus - Kronen Zeitung",
@@ -32,8 +32,14 @@
       "label": "Wohnbau & Wohnförderung",
       "icon": "🏠",
       "color": "#c8102e",
-      "summary": "Graz zeigt sich im österreichischen Immobilienmarkt mit vergleichsweise moderaten Preisen als attraktiver Wohnstandort, während in Wien die Modernisierung des Gemeindebaus durch großflächige Rauchmelder-Nachrüstungen vorangetrieben wird, um die Sicherheitsstandards in sozialen Wohnbauten zu erhöhen.",
+      "summary": "Der Wiener Gemeindebau genießt international große Anerkennung und wird durch kontinuierliche Modernisierungsmaßnahmen wie die Ausstattung mit Rauchmeldern weiterentwickelt, während Graz im österreichischen Immobilienpreisvergleich eine günstigere und damit attraktivere Position einnimmt. Diese Entwicklungen unterstreichen die Bedeutung von qualitativem sozialem Wohnbau und leistbarem Wohnen in Österreich.",
       "items": [
+        {
+          "title": "Warum der Wiener Gemeindebau weltweit auf großes Interesse stößt - 5 Minuten",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR1BtQWdrUk9CYWVNaHhOREFDZWs3WEljSDdVQm45Tm04ZTdLLUNEUmthZEFHVGFUSy1vbUd4X0dCQlpOSmhMdG44YmxzSnE5OVBNUThPTjQySnh4OUFBUkVFVHdvb0JSbUVmUU5BdEwtanRvT0oxaEwwWHhqQWVEaHBwUmdhWWtnQ1RXWjJHQ2dhTzZtQWtLQVoyR2N4aDFVTUhOQjdkVEdCUG8?oc=5",
+          "source": "5 Minuten",
+          "date": "29. Dec 2026"
+        },
         {
           "title": "Immobilienpreise: Warum Graz im Österreichvergleich gut abschneidet - 5 Minuten",
           "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYlNmbngyeFhKUTM1b3drVmF3NmVURUU1R1FxeUxHQ0NHeVlldWFOV0pObHQwWHl2cVIxc0VORUhFa1hQdWJoa3B1WVBSLUhHaWhEQU1KLVJBV0k3anQ1WGFVM1M2OFpRY0pTOWxvelJWbFhqMHFzMjVZWENUUS1oeTZoUVdnVTdURVMwdkNnVjhrNFZVWEJPZ0RpalRDTThmeHBDZWl6Mk9JUDVGVm9ud19ITQ?oc=5",
@@ -64,7 +70,7 @@
       "label": "Technik & Normung",
       "icon": "🔧",
       "color": "#003399",
-      "summary": "Ab 2027 tritt in Österreich eine Solarpflicht in Kraft, während die Steiermark gleichzeitig einen „Steiermarkbonus\" von 1.000 Euro pro Haushalt einführt, um den Austausch alter Heizungssysteme zu beschleunigen. Diese kombinierten Maßnahmen sollen den Umstieg auf erneuerbare Energien und moderne Heizungstechnologien massiv vorantreiben.",
+      "summary": "Ab 2027 tritt in Österreich eine Solarpflicht in Kraft, während gleichzeitig ein Förderbonus von 1.000 Euro pro Haushalt den Austausch von Öl- und Gasheizungen durch moderne Heizsysteme wie Wärmepumpen oder Tiefenwärmeanlagen beschleunigen soll. Diese Maßnahmen zielen darauf ab, die Gebäudetechnik klimafreundlicher zu gestalten und den Umstieg von fossilen Energieträgern zu erneuerbaren Energiequellen zu forcieren.",
       "items": [
         {
           "title": "Solarpflicht startet 2027 - Handwerk + Bau",
@@ -73,34 +79,28 @@
           "date": "23. Dec 2026"
         },
         {
-          "title": "Neue Heizungsförderung in der Steiermark: Wer sich 1.000 Euro sichern kann - 5 Minuten",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTUdyX0dZS1pxWmZEWGRYeTFsdHlKN2s1dzJCZzBCRTlFMU5wQ29DR0hJV2ZDSVVmclV4REMtSlVreWM4WHR2aHZMY2VDeDFmdlkybUtYWURmbDFpUTBaWUVqWnZsLXJZTkVDQWhxRHBoZUhPSXNhUVQza0pCS0pITnNjdWNlZnVwV3d1T1RHTXM0WFhiNjN4empsSVUwWFJid00td3VmUW1JRUFia0NrRFFRUWJveE02RUVJRg?oc=5",
-          "source": "5 Minuten",
-          "date": "22. Dec 2026"
-        },
-        {
-          "title": "Heizungstausch soll mehr Fahrt aufnehmen – Landesregierung beschließt „Steiermarkbonus“ - Kommunikation - Land Steiermark",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1oRXhWbGM5c21ybGZZVTl5WjR2WUJjVVFhUDF4YU1yWGJMRUZNNHpKcTU5Ny0zcnVOVU05THhMcmxWVDM3TlVBWWlTQWRna05GaFVtYUhYOGRzdmF3bjN5TjhBSFpKMVhKYjFtT2txa2dZZW5SYWNXWQ?oc=5",
-          "source": "Kommunikation - Land Steiermark",
-          "date": "22. Dec 2026"
-        },
-        {
           "title": "1.000 Euro Bonus für den Austausch alter Heizungen ab 2027 - KOSMO | Eine starke Verbindung!",
           "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaW9oUkhRc1FCRE1DSVdLUWhkTmJOYXhETzYxRXR2Vk85T0k0emZWVUw0TWl3S2E5Y01IbEpPNjF5Vi1BMHBVVW40dkJmT0hJVnlSZU5yVVdBR0JUd2cyMFZ4eVl0eDBZMHFlU25vZWp4aUtrd1NJMk1HLWxKcVZEekg0M3VVVm53?oc=5",
           "source": "KOSMO | Eine starke Verbindung!",
           "date": "23. Dec 2026"
         },
         {
-          "title": "Steiermark bietet ab 2027 1.000 Euro für den Heizungstausch - nachrichten.jetzt",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdnY1blpIMnYwYTB1Q2c0cDNEMVBObF9Zak5VVVVuUVZjWVluSGNqRGVjbTFoZWx5V1d5a1hxdnhLVkZjQk1zdWd5UUtzWWljM2ZaVWxIWi1qRnhvMjJiQ2RDc1U0b19KdXA0N3g0aG9sMDVJQ2haZFlvdlR1THFGd3BrdTZROGRqdWFETGJpTnhKVUk0d1VQMlJVaw?oc=5",
-          "source": "nachrichten.jetzt",
-          "date": "22. Dec 2026"
-        },
-        {
           "title": "1.000 Euro pro Haushalt: Neuer Förderbonus soll Heizungstausch in der Steiermark ankurbeln - MeinBezirk.at",
           "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQR09VN1p0RGRzWnktX0lkODJxeGJfWWxYeU43QUlOdXcyWG82YlBRZEh2MU5LaWRPVGhBMjRVd1ByOV81enlPRDRCdWZFTURPUVYzTlhyb1VzZDhrX3E2NW9aZE1qVTZfS0FQZV9uWGpkVnZ5UlNJemJRa3JXOEhLRk5xVENidEljYTJiYnZOSk9RNGJhNkJHaV9nbFlZbXRGbWlGT0NOMUszQUhfaHkyM01nZFRnN3BqZmNzcS1WSQ?oc=5",
           "source": "MeinBezirk.at",
           "date": "22. Dec 2026"
+        },
+        {
+          "title": "Absage an Öl und Gas - Millionenpaket soll Tausch von Heizungen befeuern - Kronen Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1aVDVnak1nWE5UekVJRVdybFhVYnFpOF9qWFJqVDdUS0FyNkw2MC1oQVJVQVN5X3JGc2pfRndYVlFkQQ?oc=5",
+          "source": "Kronen Zeitung",
+          "date": "22. Dec 2026"
+        },
+        {
+          "title": "Es ist leichter, nach Öl und Gas als nach Tiefenwärme zu bohren – an der Technik liegt das nicht - derStandard.de",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNb19jX1RGOEMzc1c4dnMzdm5UU2N5VzV1OEhhb3c2c1VDX3JkbFNaWTRnTzdKMkF4OFFQWTlqYjh3akc5U2tYdHd6UE01UVZXemtnc0FKbG9kOFJPY205RHgxTTQ3YmhBQ1JpUXV2RUZIQ244UjVoQUZ0VmlRNFlrTE1lcDdtQmJ5Qm1hTWlfQ3dQSWpaWU01dFRkbVNmMW1Ya2I0MF9aT2JkZnNVSTNJd3g0Sks5cDVia2JuVFM1aWtqQ1pZZFhDczNxX1dmM3E5TkhpeXVHcE1mdw?oc=5",
+          "source": "derStandard.de",
+          "date": "28. Dec 2026"
         }
       ]
     },
@@ -108,33 +108,14 @@
       "label": "Klimaschutz & Nachhaltigkeit",
       "icon": "🌿",
       "color": "#1a6b3c",
-      "summary": "Österreich und die Steiermark verschärfen ihre Klimaschutzanstrengungen durch konkrete Maßnahmen wie Förderungen für Heizungstausche ab 2027 und massive Investitionen in den öffentlichen Nahverkehr, müssen aber insgesamt schneller handeln, um teure Strafzahlungen für verfehlte Klimaziele zu vermeiden. Diese Investitionen in erneuerbare Wärmequellen und klimafreundliche Mobilität sind zentrale Bausteine der steirischen Nachhaltigkeitsstrategie zur CO2-Reduktion.",
-      "items": [
-        {
-          "title": "Österreich hinkt beim Klimaschutz hinterher: Das könnte teuer werden - 5 Minuten",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUDRJVzFONjI3OGpFbDR6elluWjBYQmFIcU91ZXNzdkFubjJ6OFFlWmtGYnpQa2lCSFFheWQ5b2VVdzhtWmh0a0loa1lGN2dwV205aFFzSUY4N0IxQ20tZE5WSUwwUWFIOW1JQWRfdnRWazdOcjJjS0MwUGxFNmUwMGNjTldwbVZZTVlXbzdfRE4zTHRTeW1CZFdfdkltVVVzU19RVUkxSEhZSzlvbFE?oc=5",
-          "source": "5 Minuten",
-          "date": "25. Dec 2026"
-        },
-        {
-          "title": "Steiermark bietet ab 2027 1.000 Euro für den Heizungstausch - nachrichten.jetzt",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdnY1blpIMnYwYTB1Q2c0cDNEMVBObF9Zak5VVVVuUVZjWVluSGNqRGVjbTFoZWx5V1d5a1hxdnhLVkZjQk1zdWd5UUtzWWljM2ZaVWxIWi1qRnhvMjJiQ2RDc1U0b19KdXA0N3g0aG9sMDVJQ2haZFlvdlR1THFGd3BrdTZROGRqdWFETGJpTnhKVUk0d1VQMlJVaw?oc=5",
-          "source": "nachrichten.jetzt",
-          "date": "22. Dec 2026"
-        },
-        {
-          "title": "Über 100 Mio. Euro für steirische Bahnen freigegeben - steiermark.ORF.at",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5nWllDNFNoZXVfbTBHZ3BNaGtTOTF2ZnZseG9XdEt1MDNTSnd2SWViaHM2TDktWm53NGdVbktjczRGUWRVN0FuYUFqaDdMQi1ELWxENQ?oc=5",
-          "source": "steiermark.ORF.at",
-          "date": "22. Dec 2026"
-        }
-      ]
+      "summary": "Keine aktuellen Meldungen der letzten 7 Tage gefunden.",
+      "items": []
     },
     "foerderungen": {
       "label": "Förderungen",
       "icon": "💶",
       "color": "#7b4f12",
-      "summary": "Betrüger nutzen gefälschte Klimabonus-SMS, um Österreicher um ihr Bankgeld zu bringen, während die legitime Klimabonusauszahlung 2027 abgeschafft wird und nur noch Nachzügler aus 2026 ihre ausstehenden Beträge abholen können. Bürger sollten vor betrügerischen SMS-Nachrichten zum Klimabonus gewarnt sein und ausschließlich offizielle Kanäle für Informationen zur Auszahlung nutzen.",
+      "summary": "Betrüger nutzen gefälschte Klimabonus-SMS, um Österreicher um ihre Bankdaten zu bringen und ihre Konten zu leeren, weshalb vor dieser Masche dringend gewarnt wird. Der Klimabonus wird 2027 abgeschafft, doch Personen, die die Frist verpasst haben, können ihre ausstehenden Beträge noch abholen, wobei die genauen Bedingungen je nach Bundesland wie Wien unterschiedlich ausfallen.",
       "items": [
         {
           "title": "Warnung vor Klimabonus-SMS: Statt 400 Euro droht ein leeres Bankkonto - 5 Minuten",
@@ -149,16 +130,16 @@
           "date": "27. Dec 2026"
         },
         {
-          "title": "Wer den Klimabonus 2027 trotz Abschaffung noch bekommt: Beträge für Wien, Antrag, Frist und Auszahlung - wientoday.at",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQclFjMXNZZVBYTHloVWZ2V1BqUFlOMk5sc09fak1PLS00dVpfQjJBRTdmVTZoVWxWOE1oZ3N3ODhwbGlORWMyWGw1M1NEM01hUk5BZXNVbll2NG1HYURld0gxLXJoQ1JXR3NTQUEydDdQMUlUM3BYQjJoT2VxNldKNTVzMmg?oc=5",
-          "source": "wientoday.at",
-          "date": "27. Dec 2026"
-        },
-        {
           "title": "Klimabonus: Hunderte Österreicher haben sich 2026 verspätet ihr Geld geholt - 5 Minuten",
           "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQanZIVVZhbkFYQUFiUHhBZDdMdWllTl92Y2FiX3hNTko2QkFMR3J4STZoa1lHX0NKbDZId2VRVWp4WkxoZmFLSzIyU0FEZ3dnc0JXZXJ4WHpxWTdkc2xxTWlxRGdWUWxVYjBlVnNkcVB0X2czV3ZQaW9ibmwtVF80Y3E1bmFEaU9TSVo5LTl5Sl9pVVRkYXBOcUxyc0l4WGdKcXdLTXhXd1Y0SVljQkIxMF9CdmNIakNlRUV3SEFUOEg?oc=5",
           "source": "5 Minuten",
           "date": "25. Dec 2026"
+        },
+        {
+          "title": "Wer den Klimabonus 2027 trotz Abschaffung noch bekommt: Beträge für Wien, Antrag, Frist und Auszahlung - wientoday.at",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQclFjMXNZZVBYTHloVWZ2V1BqUFlOMk5sc09fak1PLS00dVpfQjJBRTdmVTZoVWxWOE1oZ3N3ODhwbGlORWMyWGw1M1NEM01hUk5BZXNVbll2NG1HYURld0gxLXJoQ1JXR3NTQUEydDdQMUlUM3BYQjJoT2VxNldKNTVzMmg?oc=5",
+          "source": "wientoday.at",
+          "date": "27. Dec 2026"
         }
       ]
     }
