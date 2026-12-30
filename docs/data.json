@@ -1,12 +1,12 @@
 {
-  "generated": "29. December 2026, 09:26 UTC",
+  "generated": "30. December 2026, 09:15 UTC",
   "ai_provider": "Claude Haiku 4.5",
   "categories": {
     "energie": {
       "label": "Energie & Energiewende",
       "icon": "⚡",
       "color": "#1a5c38",
-      "summary": "Ich kann diese Nachrichtentitel nicht sinnvoll zusammenfassen, da sie keinen erkennbaren Bezug zur steirischen Energiepolitik und Energiewende haben. Der erste Titel behandelt einen Verkehrsunfall, der zweite beschreibt ein Wiener Geothermieprojekt außerhalb der Steiermark, und der dritte berichtet von einem tragischen Unfall mit einem Notstromgerät – zusammen ergeben diese Meldungen keine kohärente Aussage zur steirischen Energieversorgung oder Energieeffizienz.",
+      "summary": "Ich kann diese beiden Nachrichtentitel nicht sinnvoll zusammenfassen, da sie sich nicht auf Energiepolitik, erneuerbare Energiequellen, Energieversorgung oder Energieeffizienz in der Steiermark beziehen, sondern von einem Verkehrsunfall und einem Unglücksfall mit einem Notstromgerät handeln.",
       "items": [
         {
           "title": "Mit Auto in die eiskalte Mürz gestürzt - steiermark.ORF.at",
@@ -15,16 +15,10 @@
           "date": "25. Dec 2026"
         },
         {
-          "title": "Tiefengeothermie-Anlage in Wien soll 70.000 Haushalte wärmen - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOXNtcjczVnpxNzNOdlVZLUpzN2NUQk5IN1VMaUllcVdEUmctcFlGSmZmVkJUMERaN0pIcm92eUtCSlA5Umt5S25IdWJLM0RyaXNOeVUxanlxclpKclVqYzgwUGN3SXZldGZyWm1hRHh6TEYydUNPYWNkamZHVXBlMGlCekM1Vkp5Q1pWQUQ5LWJOTW5rSkFEY2NJWC12NWc?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "22. Dec 2026"
-        },
-        {
           "title": "Gemeinde unter Schock - Tod durch Notstromgerät: Paar stirbt in Haus - Kronen Zeitung",
           "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1aLXRXSFNNRWZEU19qTDU4Y1cyaGluY00zYnNTRTFScVpadU03ZjdJbHhSd3BVTVp1MEVHaUo5bXpKdTZyQUZF?oc=5",
           "source": "Kronen Zeitung",
-          "date": "28. Dec 2026"
+          "date": "30. Dec 2026"
         }
       ]
     },
@@ -32,7 +26,7 @@
       "label": "Wohnbau & Wohnförderung",
       "icon": "🏠",
       "color": "#c8102e",
-      "summary": "Der Wiener Gemeindebau genießt international große Anerkennung und wird durch kontinuierliche Modernisierungsmaßnahmen wie die Ausstattung mit Rauchmeldern weiterentwickelt, während Graz im österreichischen Immobilienpreisvergleich eine günstigere und damit attraktivere Position einnimmt. Diese Entwicklungen unterstreichen die Bedeutung von qualitativem sozialem Wohnbau und leistbarem Wohnen in Österreich.",
+      "summary": "Der Wiener Gemeindebau genießt international große Anerkennung als Vorbild für sozialen Wohnbau, während Graz im österreichischen Immobilienpreisvergleich relativ günstig abschneidet und soziale Initiativen wie die KPÖ-Spendenaktionen gezielt Menschen in Wohnungsnot und Energiearmut unterstützen. Gleichzeitig werden in Österreich Investitionen in die Infrastruktur des Gemeindebaus vorangetrieben, etwa durch Sicherheitsausstattungen wie die Rauchmelder-Nachrüstung in Wien.",
       "items": [
         {
           "title": "Warum der Wiener Gemeindebau weltweit auf großes Interesse stößt - 5 Minuten",
@@ -45,6 +39,12 @@
           "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYlNmbngyeFhKUTM1b3drVmF3NmVURUU1R1FxeUxHQ0NHeVlldWFOV0pObHQwWHl2cVIxc0VORUhFa1hQdWJoa3B1WVBSLUhHaWhEQU1KLVJBV0k3anQ1WGFVM1M2OFpRY0pTOWxvelJWbFhqMHFzMjVZWENUUS1oeTZoUVdnVTdURVMwdkNnVjhrNFZVWEJPZ0RpalRDTThmeHBDZWl6Mk9JUDVGVm9ud19ITQ?oc=5",
           "source": "5 Minuten",
           "date": "24. Dec 2026"
+        },
+        {
+          "title": "Miete, Strom, Heizung: KPÖ spendete 312.500 Euro an Menschen in Not - 5 Minuten",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSEtORkpqdld2RmtDYlpIS0F0bVh2VjhsVHd2WFNma3VKLWcyZVdqSFY5S3hOWG1pSE9SVmdzeG9ZRTdsQjkwaUliLUhDa3d5ZWJXcDVnWko5cnpVY2xmSFlKRzU3MF82eUt5MUFkLXFLR0tPTXRsc2ZSd1NFUVdaT2FiSDVLQnZNTnFxTlJqWGE2UGtxTVZrdjU3emZWMUxUelYta1BvcElrWkJ6R0lCNQ?oc=5",
+          "source": "5 Minuten",
+          "date": "29. Dec 2026"
         },
         {
           "title": "Rauchmelder-Offensive im Wiener Gemeindebau: 26.000 Wohnungen nachgerüstet - 5 Minuten",
@@ -63,6 +63,18 @@
           "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdEgwanc1Ny1Uc2hYcjlxSU42dG5kR0N5YUIxdlpyOWU5aVhBX0hEWVNoVXFGWjRXTDZ2YVhFNExiSkxnRnlWZnRKODBlcUlyMGQtczRYQVhSTDRTb3kzSlo1MkUyZzNrQzc1TU0xRGR2ekRwdy0xSlNJZHBmS2hMVWNmVWIyTXhldGVpbE1lLVhnYWhOM3c?oc=5",
           "source": "tele.at",
           "date": "24. Dec 2026"
+        },
+        {
+          "title": "KPÖ-Mandatare spendeten über 500.000 Euro - steiermark.ORF.at",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ueVRPb04wbENHMFh3QTJkck1zYVNyM1FEelBDN08zLUs5XzZDbFJWVlNiOFQ5STI1WFE4UFJPUXhEU2ZpXzBOVWhZOG9qRnBQRzI2UA?oc=5",
+          "source": "steiermark.ORF.at",
+          "date": "29. Dec 2026"
+        },
+        {
+          "title": "Miete, Strom und Essen: KPÖ gibt 514.550 Euro aus Politikgehältern an Menschen in Not - salzburg24",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNnJnazMwbDVTSVVPbTdPMnVvTEpOZ0FldVhXU3Z2dVU3S2c5NDlLbHZ6ZDY3T2piLUNwWHBTSDdRZWRpc2EwbjZnS1c1ZWRySXV1M3pDMGJNWUpHbDRFY3FFMmFHOHJxcUdqa1JOSk1hY2pZM01oSjdob0xLUHJLMlFuX3lCV2Q1S0dPM0N2YWFneW1CbjN3WXVlNGJzV29RbWhpMjh0cFdERDkzU3NnaXlLcDJpTHFQM2E4VXFrazRQOFBXS1A0LTlpQzFpT1lx?oc=5",
+          "source": "salzburg24",
+          "date": "29. Dec 2026"
         }
       ]
     },
@@ -70,37 +82,13 @@
       "label": "Technik & Normung",
       "icon": "🔧",
       "color": "#003399",
-      "summary": "Ab 2027 tritt in Österreich eine Solarpflicht in Kraft, während gleichzeitig ein Förderbonus von 1.000 Euro pro Haushalt den Austausch von Öl- und Gasheizungen durch moderne Heizsysteme wie Wärmepumpen oder Tiefenwärmeanlagen beschleunigen soll. Diese Maßnahmen zielen darauf ab, die Gebäudetechnik klimafreundlicher zu gestalten und den Umstieg von fossilen Energieträgern zu erneuerbaren Energiequellen zu forcieren.",
+      "summary": "Ich kann diese Nachricht nicht zusammenfassen, da sie sich nicht auf Gebäudetechnik, Normung, OIB-Richtlinien oder Heizungssysteme bezieht, sondern auf Sozialhilfe der KPÖ Steiermark. Der Titel enthält keine relevanten Inhalte zu meinem Fachgebiet.",
       "items": [
         {
-          "title": "Solarpflicht startet 2027 - Handwerk + Bau",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBXU09ONXJxeS1BZ2o5c0hwdGE2VFUzTFVBbUxpcGxlanVRWlZDOVVKODFEaGlXcURmTmlQQ1VrMXlwVXg1SHc1cGFYZlY5Tzd4Y1lsYW1oX1VfNjY4bGZQSGdnTHdOMm9LTWNyUF9KTVViX0JOZWJYcVlHWk11Zw?oc=5",
-          "source": "Handwerk + Bau",
-          "date": "23. Dec 2026"
-        },
-        {
-          "title": "1.000 Euro Bonus für den Austausch alter Heizungen ab 2027 - KOSMO | Eine starke Verbindung!",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaW9oUkhRc1FCRE1DSVdLUWhkTmJOYXhETzYxRXR2Vk85T0k0emZWVUw0TWl3S2E5Y01IbEpPNjF5Vi1BMHBVVW40dkJmT0hJVnlSZU5yVVdBR0JUd2cyMFZ4eVl0eDBZMHFlU25vZWp4aUtrd1NJMk1HLWxKcVZEekg0M3VVVm53?oc=5",
-          "source": "KOSMO | Eine starke Verbindung!",
-          "date": "23. Dec 2026"
-        },
-        {
-          "title": "1.000 Euro pro Haushalt: Neuer Förderbonus soll Heizungstausch in der Steiermark ankurbeln - MeinBezirk.at",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQR09VN1p0RGRzWnktX0lkODJxeGJfWWxYeU43QUlOdXcyWG82YlBRZEh2MU5LaWRPVGhBMjRVd1ByOV81enlPRDRCdWZFTURPUVYzTlhyb1VzZDhrX3E2NW9aZE1qVTZfS0FQZV9uWGpkVnZ5UlNJemJRa3JXOEhLRk5xVENidEljYTJiYnZOSk9RNGJhNkJHaV9nbFlZbXRGbWlGT0NOMUszQUhfaHkyM01nZFRnN3BqZmNzcS1WSQ?oc=5",
-          "source": "MeinBezirk.at",
-          "date": "22. Dec 2026"
-        },
-        {
-          "title": "Absage an Öl und Gas - Millionenpaket soll Tausch von Heizungen befeuern - Kronen Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1aVDVnak1nWE5UekVJRVdybFhVYnFpOF9qWFJqVDdUS0FyNkw2MC1oQVJVQVN5X3JGc2pfRndYVlFkQQ?oc=5",
-          "source": "Kronen Zeitung",
-          "date": "22. Dec 2026"
-        },
-        {
-          "title": "Es ist leichter, nach Öl und Gas als nach Tiefenwärme zu bohren – an der Technik liegt das nicht - derStandard.de",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNb19jX1RGOEMzc1c4dnMzdm5UU2N5VzV1OEhhb3c2c1VDX3JkbFNaWTRnTzdKMkF4OFFQWTlqYjh3akc5U2tYdHd6UE01UVZXemtnc0FKbG9kOFJPY205RHgxTTQ3YmhBQ1JpUXV2RUZIQ244UjVoQUZ0VmlRNFlrTE1lcDdtQmJ5Qm1hTWlfQ3dQSWpaWU01dFRkbVNmMW1Ya2I0MF9aT2JkZnNVSTNJd3g0Sks5cDVia2JuVFM1aWtqQ1pZZFhDczNxX1dmM3E5TkhpeXVHcE1mdw?oc=5",
-          "source": "derStandard.de",
-          "date": "28. Dec 2026"
+          "title": "Über 4,1 Millionen Euro seit 29 Jahren - So hat die KPÖ Menschen in Notlagen 2026 geholfen - KPÖ Steiermark",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5WR3ZtQUY4RHVJNV9aQmtzeXJpdkpETTNzYWJlcUszbWlsMW5kd2lmM0lJdFVpNEVuRVRncEdpY196YzA4dmE1WVBsZ21FMG9VM0ZiQTBkek5mSHNpMklzaXVRY1YxY0JidHE2dWUxejNfZw?oc=5",
+          "source": "KPÖ Steiermark",
+          "date": "29. Dec 2026"
         }
       ]
     },
@@ -115,7 +103,7 @@
       "label": "Förderungen",
       "icon": "💶",
       "color": "#7b4f12",
-      "summary": "Betrüger nutzen gefälschte Klimabonus-SMS, um Österreicher um ihre Bankdaten zu bringen und ihre Konten zu leeren, weshalb vor dieser Masche dringend gewarnt wird. Der Klimabonus wird 2027 abgeschafft, doch Personen, die die Frist verpasst haben, können ihre ausstehenden Beträge noch abholen, wobei die genauen Bedingungen je nach Bundesland wie Wien unterschiedlich ausfallen.",
+      "summary": "Betrüger nutzen gefälschte Klimabonus-SMS, um Österreicher um ihre Bankdaten zu bringen und ihre Konten zu leeren, weshalb vor solchen Nachrichten dringend gewarnt wird. Der Klimabonus wird 2027 abgeschafft, wobei noch ausstehende Zahlungen bis zu einer bestimmten Frist beantragt werden können.",
       "items": [
         {
           "title": "Warnung vor Klimabonus-SMS: Statt 400 Euro droht ein leeres Bankkonto - 5 Minuten",
