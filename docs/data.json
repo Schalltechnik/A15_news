@@ -1,5 +1,5 @@
 {
-  "generated": "31. December 2026, 09:19 UTC",
+  "generated": "01. January 2027, 09:41 UTC",
   "ai_provider": "Claude Haiku 4.5",
   "categories": {
     "energie": {
@@ -18,7 +18,7 @@
           "title": "Gemeinde unter Schock - Tod durch Notstromgerät: Paar stirbt in Haus - Kronen Zeitung",
           "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1aLXRXSFNNRWZEU19qTDU4Y1cyaGluY00zYnNTRTFScVpadU03ZjdJbHhSd3BVTVp1MEVHaUo5bXpKdTZyQUZF?oc=5",
           "source": "Kronen Zeitung",
-          "date": "30. Dec 2026"
+          "date": "1. Jan 2027"
         }
       ]
     },
@@ -26,7 +26,7 @@
       "label": "Wohnbau & Wohnförderung",
       "icon": "🏠",
       "color": "#c8102e",
-      "summary": "Die Steiermark investiert 2027 vier Millionen Euro in barrierefreies Wohnen, während gleichzeitig soziale Initiativen wie die KPÖ-Spenden über 500.000 Euro zur Unterstützung von Menschen in Wohnnotsituationen bereitstellen. Graz positioniert sich im österreichischen Immobilienmarkt vorteilhaft, wobei das Wiener Gemeindebau-Modell international als Vorbild für nachhaltigen und sozialen Wohnbau wahrgenommen wird.",
+      "summary": "Die Steiermark investiert verstärkt in barrierefreies Wohnen mit vier Millionen Euro Förderung für 2027, während gleichzeitig soziale Initiativen wie die KPÖ-Spendenaktionen zeigen, dass viele Menschen in der Region mit steigenden Wohn-, Energie- und Lebenshaltungskosten kämpfen. Der internationale Erfolg des Wiener Gemeindebaus verdeutlicht das Potenzial von öffentlichem Wohnbau als Lösungsmodell für leistbare und qualitätsvolle Wohnversorgung.",
       "items": [
         {
           "title": "Fördertopf 2027: Vier Millionen Euro für barrierefreies Wohnen in Steiermark - MeinBezirk.at",
@@ -41,12 +41,6 @@
           "date": "29. Dec 2026"
         },
         {
-          "title": "Immobilienpreise: Warum Graz im Österreichvergleich gut abschneidet - 5 Minuten",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYlNmbngyeFhKUTM1b3drVmF3NmVURUU1R1FxeUxHQ0NHeVlldWFOV0pObHQwWHl2cVIxc0VORUhFa1hQdWJoa3B1WVBSLUhHaWhEQU1KLVJBV0k3anQ1WGFVM1M2OFpRY0pTOWxvelJWbFhqMHFzMjVZWENUUS1oeTZoUVdnVTdURVMwdkNnVjhrNFZVWEJPZ0RpalRDTThmeHBDZWl6Mk9JUDVGVm9ud19ITQ?oc=5",
-          "source": "5 Minuten",
-          "date": "24. Dec 2026"
-        },
-        {
           "title": "Miete, Strom, Heizung: KPÖ spendete 312.500 Euro an Menschen in Not - 5 Minuten",
           "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSEtORkpqdld2RmtDYlpIS0F0bVh2VjhsVHd2WFNma3VKLWcyZVdqSFY5S3hOWG1pSE9SVmdzeG9ZRTdsQjkwaUliLUhDa3d5ZWJXcDVnWko5cnpVY2xmSFlKRzU3MF82eUt5MUFkLXFLR0tPTXRsc2ZSd1NFUVdaT2FiSDVLQnZNTnFxTlJqWGE2UGtxTVZrdjU3emZWMUxUelYta1BvcElrWkJ6R0lCNQ?oc=5",
           "source": "5 Minuten",
@@ -59,21 +53,15 @@
           "date": "26. Dec 2026"
         },
         {
-          "title": "Mein Gemeindebau - Österreich (Dokumentation): Donnerstag, 07.01., 21:20, ATV - tele.at",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPY0JxNldldThjV3VUNEhOUXdpQU5rYTZFd0ZtUlRQZHZuRkxQd2VfZmZJSTRBLW1hYlBjcTlaYUl1ZU42N09rUW1RdW9iUFNqNklSQmh2QUNfdFRvU3hGZXJHSmk1Y1BOQ2VJcENUUnRSTVVBMEQ4YmVuMDJfam9TREl3?oc=5",
-          "source": "tele.at",
-          "date": "25. Dec 2026"
-        },
-        {
-          "title": "ATV - Die Reportage - tele.at",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdEgwanc1Ny1Uc2hYcjlxSU42dG5kR0N5YUIxdlpyOWU5aVhBX0hEWVNoVXFGWjRXTDZ2YVhFNExiSkxnRnlWZnRKODBlcUlyMGQtczRYQVhSTDRTb3kzSlo1MkUyZzNrQzc1TU0xRGR2ekRwdy0xSlNJZHBmS2hMVWNmVWIyTXhldGVpbE1lLVhnYWhOM3c?oc=5",
-          "source": "tele.at",
-          "date": "24. Dec 2026"
-        },
-        {
           "title": "KPÖ-Mandatare spendeten über 500.000 Euro - steiermark.ORF.at",
           "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ueVRPb04wbENHMFh3QTJkck1zYVNyM1FEelBDN08zLUs5XzZDbFJWVlNiOFQ5STI1WFE4UFJPUXhEU2ZpXzBOVWhZOG9qRnBQRzI2UA?oc=5",
           "source": "steiermark.ORF.at",
+          "date": "29. Dec 2026"
+        },
+        {
+          "title": "Miete, Strom und Essen: KPÖ gibt 514.550 Euro aus Politikgehältern an Menschen in Not - salzburg24",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNnJnazMwbDVTSVVPbTdPMnVvTEpOZ0FldVhXU3Z2dVU3S2c5NDlLbHZ6ZDY3T2piLUNwWHBTSDdRZWRpc2EwbjZnS1c1ZWRySXV1M3pDMGJNWUpHbDRFY3FFMmFHOHJxcUdqa1JOSk1hY2pZM01oSjdob0xLUHJLMlFuX3lCV2Q1S0dPM0N2YWFneW1CbjN3WXVlNGJzV29RbWhpMjh0cFdERDkzU3NnaXlLcDJpTHFQM2E4VXFrazRQOFBXS1A0LTlpQzFpT1lx?oc=5",
+          "source": "salzburg24",
           "date": "29. Dec 2026"
         }
       ]
@@ -82,7 +70,7 @@
       "label": "Technik & Normung",
       "icon": "🔧",
       "color": "#003399",
-      "summary": "Im Jahr 2026 wurden in Österreich über 52.500 Haushalte aktiv, um ihre Heizsysteme durch Kesseltausch zu modernisieren und damit den aktuellen Anforderungen an Energieeffizienz und Nachhaltigkeit gerecht zu werden. Diese massive Umstiegsbewegung zu neuen Heizlösungen reflektiert die zunehmende Bedeutung von zeitgemäßer Gebäudetechnik und der Einhaltung moderner Baustandards in Österreich.",
+      "summary": "Im Jahr 2026 unterstützte die KPÖ Steiermark Menschen in Notlagen mit über 4,1 Millionen Euro aus ihrem langjährigen Hilfsfonds, während gleichzeitig österreichweit 52.500 Haushalte ihre Heizsysteme durch Kesseltausch modernisierten. Diese Entwicklungen zeigen sowohl das soziale Engagement bei der Bewältigung von Notlagen als auch die fortschreitende Energiewende im Heizungssektor durch den Wechsel zu effizienteren Heizsystemen.",
       "items": [
         {
           "title": "Über 4,1 Millionen Euro seit 29 Jahren - So hat die KPÖ Menschen in Notlagen 2026 geholfen - KPÖ Steiermark",
@@ -109,7 +97,7 @@
       "label": "Förderungen",
       "icon": "💶",
       "color": "#7b4f12",
-      "summary": "Die Steiermark stellt 2027 vier Millionen Euro für barrierefreies Wohnen zur Verfügung, während der Klimabonus trotz Abschaffung noch unter bestimmten Bedingungen ausbezahlt wird. Verbraucher sollten sich vor betrügerischen Klimabonus-SMS in Acht nehmen, die auf leere Bankkonten abzielen.",
+      "summary": "Die Steiermark stellt 2027 vier Millionen Euro für barrierefreies Wohnen zur Verfügung, während der Klimabonus trotz Abschaffung noch unter bestimmten Bedingungen ausbezahlt wird. Verbraucher sollten vor betrügerischen Klimabonus-SMS warnen, die zu Kontoleerungen führen können.",
       "items": [
         {
           "title": "Fördertopf 2027: Vier Millionen Euro für barrierefreies Wohnen in Steiermark - MeinBezirk.at",
